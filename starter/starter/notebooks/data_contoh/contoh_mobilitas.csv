@@ -1,0 +1,501 @@
+id_responden,no_hp,jenis_kelamin,umur,pekerjaan,kecamatan_asal,kecamatan_tujuan,maksud_perjalanan,jam_berangkat,moda,jarak_km,durasi_menit,biaya_rp,frekuensi_per_minggu
+990304903,086245179174,P,36,Karyawan,Buahbatu,Andir,Belanja,13,Motor Pribadi,6.7,17,2500,1
+997648773,085869880451,L,38,Karyawan,Lengkong,Sumur Bandung,Bekerja,8,Bus Trans Metro,2.0,12,5000,6
+995264371,086247286739,P,28,Karyawan,Lengkong,Coblong,Bekerja,8,Motor Pribadi,3.6,12,1500,5
+997473228,080554904773,L,30,Wiraswasta,Bandung Kulon,Lengkong,Bekerja,6,Mobil Pribadi,8.0,35,9000,4
+990546831,089740752486,L,37,Wiraswasta,Babakan Ciparay,Bandung Kulon,Bekerja,6,Mobil Pribadi,1.6,8,2000,6
+992448047,088133639811,P,33,Karyawan,Babakan Ciparay,Lengkong,Bekerja,7,Sepeda/Jalan,10.1,91,0,5
+999675721,088844991116,L,23,Karyawan,Regol,Buahbatu,Bekerja,6,KRL/Kereta,7.8,23,5000,4
+992830597,083996479101,P,23,Karyawan,Coblong,Bojongloa Kaler,Bekerja,8,Ojek Daring,1.8,8,4500,6
+997707736,082769826175,L,43,Karyawan,Coblong,Dayeuhkolot,Bekerja,6,Motor Pribadi,2.9,10,1000,5
+990140966,087514639535,L,33,Ibu Rumah Tangga,Bojongloa Kaler,Cicendo,Belanja,16,Mobil Pribadi,7.4,31,8000,1
+995578270,083616360255,L,15,Pelajar/Mahasiswa,Batununggal,Sumur Bandung,Sekolah/Kuliah,6,Angkot,17.3,143,10500,4
+990077230,087783641377,P,43,Ibu Rumah Tangga,Kiaracondong,Regol,Berobat,11,Motor Pribadi,9.9,25,3500,1
+998790954,080470667041,P,46,Karyawan,Bandung Kulon,Regol,Belanja,7,Motor Pribadi,4.0,12,1500,2
+993320975,080367858599,P,43,Pensiunan,Cibiru,Sumur Bandung,Berobat,11,Ojek Daring,7.8,27,20500,1
+997152108,080719820150,L,38,Karyawan,Antapani,Bandung Kulon,Bekerja,7,Motor Pribadi,15.0,48,5000,4
+999928052,080326145496,P,48,Wiraswasta,Kiaracondong,Coblong,Bekerja,5,Motor Pribadi,12.0,30,4000,6
+996404218,083872073530,P,19,Karyawan,Buahbatu,Cibiru,Bekerja,6,Motor Pribadi,10.3,39,3500,5
+996727789,086912077371,P,65,Pensiunan,Coblong,Andir,Sosial,9,Bus Trans Metro,10.6,35,5000,3
+999096009,085697998736,L,34,Karyawan,Coblong,Regol,Bekerja,6,Motor Pribadi,15.1,61,5500,6
+992958219,080547150330,L,18,Pelajar/Mahasiswa,Sukajadi,Regol,Sekolah/Kuliah,7,Ojek Daring,9.3,39,24000,5
+990857152,084353687252,P,32,Karyawan,Buahbatu,Arcamanik,Bekerja,6,Bus Trans Metro,7.2,44,5000,4
+997570251,080617083335,L,43,Karyawan,Kiaracondong,Cimahi Tengah,Bekerja,9,Mobil Pribadi,11.3,47,12500,4
+998613831,083717847839,L,31,Karyawan,Regol,Babakan Ciparay,Lainnya,10,Mobil Pribadi,8.7,22,9500,3
+994369679,083297801378,L,31,Karyawan,Ujungberung,Cidadap,Bekerja,7,Motor Pribadi,2.8,12,1000,5
+990929038,081568876734,P,16,Karyawan,Bojongsoang,Regol,Bekerja,6,Ojek Daring,5.9,21,15500,6
+998746306,081167575816,L,35,Karyawan,Dayeuhkolot,Regol,Lainnya,10,Angkot,1.1,4,500,3
+992526798,084875171140,L,18,Pelajar/Mahasiswa,Ujungberung,Andir,Sekolah/Kuliah,6,Motor Pribadi,3.8,10,1500,5
+998637897,087484879328,L,20,Pelajar/Mahasiswa,Buahbatu,Cidadap,Sekolah/Kuliah,8,Motor Pribadi,4.2,17,1500,4
+993133987,087446661640,L,47,Pensiunan,Coblong,Sumur Bandung,Sosial,14,Motor Pribadi,14.6,50,5000,1
+991575189,088970459271,L,47,Karyawan,Kiaracondong,Bandung Wetan,Belanja,11,Motor Pribadi,2.7,8,1000,1
+999088820,081767293127,L,27,Karyawan,Cicendo,Cidadap,Bekerja,7,Motor Pribadi,4.6,14,1500,6
+996713773,089708359943,P,41,Ibu Rumah Tangga,Cibiru,Sukajadi,Berobat,15,Motor Pribadi,9.1,25,3000,1
+996837823,083527153613,P,17,Pelajar/Mahasiswa,Antapani,Dayeuhkolot,Sekolah/Kuliah,6,KRL/Kereta,3.1,8,5000,5
+990535977,083711314840,L,17,Pelajar/Mahasiswa,Lengkong,Lengkong,Sekolah/Kuliah,7,Bus Trans Metro,4.3,26,5000,5
+994110246,084338782554,P,50,Karyawan,Antapani,Regol,Bekerja,8,Motor Pribadi,17.0,55,6000,5
+994151373,082471356801,L,40,Karyawan,Ujungberung,Sumur Bandung,Bekerja,5,Motor Pribadi,8.6,25,3000,5
+993068855,088911394162,L,50,PNS,Bandung Wetan,Regol,Bekerja,6,KRL/Kereta,17.4,52,5000,6
+996612042,082541472313,L,40,Wiraswasta,Kiaracondong,Sumur Bandung,Bekerja,7,Motor Pribadi,3.4,16,1000,5
+999738265,082373694678,P,15,Pelajar/Mahasiswa,Coblong,Buahbatu,Sekolah/Kuliah,7,Bus Trans Metro,2.9,13,5000,6
+993200361,089485224651,L,15,Pelajar/Mahasiswa,Bandung Kulon,Ujungberung,Sekolah/Kuliah,6,Angkot,5.3,39,3000,4
+992236680,088874305963,L,32,Ibu Rumah Tangga,Sukajadi,Batununggal,Sosial,10,Ojek Daring,2.4,8,6000,3
+996135728,089605324856,P,15,Pelajar/Mahasiswa,Buahbatu,Bandung Wetan,Sekolah/Kuliah,8,Bus Trans Metro,8.3,48,5000,6
+998907254,081603814380,P,33,Karyawan,Bandung Wetan,Babakan Ciparay,Belanja,11,Bus Trans Metro,9.0,40,5000,2
+999432925,088222133009,L,39,Wiraswasta,Buahbatu,Lengkong,Belanja,15,Bus Trans Metro,0.8,3,5000,2
+993357380,081324204011,P,51,Karyawan,Buahbatu,Bandung Kulon,Bekerja,6,Ojek Daring,15.8,57,41000,5
+997700478,082016432398,P,42,Wiraswasta,Arcamanik,Cibiru,Bekerja,5,Motor Pribadi,2.2,5,1000,4
+992365449,080612779542,L,31,Ibu Rumah Tangga,Ujungberung,Antapani,Belanja,9,Bus Trans Metro,1.7,9,5000,2
+995668136,083139413701,L,18,Pelajar/Mahasiswa,Coblong,Lengkong,Sekolah/Kuliah,9,Motor Pribadi,3.3,7,1000,6
+997696570,086153991733,P,42,Karyawan,Kiaracondong,Bandung Kulon,Bekerja,6,Motor Pribadi,11.6,44,4000,5
+997448663,089071632644,L,23,Karyawan,Coblong,Kiaracondong,Bekerja,6,Mobil Pribadi,21.4,99,23500,6
+992062037,084301907646,P,26,Ibu Rumah Tangga,Batununggal,Regol,Belanja,11,Ojek Daring,24.0,69,62500,3
+996876989,082706683027,P,44,Pensiunan,Batununggal,Babakan Ciparay,Belanja,15,Motor Pribadi,7.1,22,2500,2
+991525910,086181403231,P,33,Karyawan,Sukajadi,Sumur Bandung,Lainnya,8,Motor Pribadi,2.0,8,500,3
+999517152,088277669589,L,19,Pelajar/Mahasiswa,Cimahi Tengah,Lengkong,Sekolah/Kuliah,5,Motor Pribadi,4.4,11,1500,6
+992595614,086085167777,P,18,Pelajar/Mahasiswa,Buahbatu,Lengkong,Sekolah/Kuliah,7,Motor Pribadi,4.0,16,1500,6
+992283436,086489640923,L,44,PNS,Kiaracondong,Sumur Bandung,Belanja,12,Bus Trans Metro,11.0,33,5000,3
+993349962,088933090139,L,55,Wiraswasta,Coblong,Buahbatu,Bekerja,7,Ojek Daring,2.9,9,7500,4
+996475190,089752636849,P,58,Ibu Rumah Tangga,Antapani,Bandung Kulon,Belanja,10,Angkot,4.0,17,2500,3
+994263742,084542512816,P,23,Karyawan,Buahbatu,Bojongsoang,Belanja,10,Ojek Daring,3.2,10,8500,3
+992178917,087481353575,P,44,Wiraswasta,Antapani,Dayeuhkolot,Bekerja,7,Bus Trans Metro,19.7,83,5000,5
+990160621,080545290146,P,40,Ibu Rumah Tangga,Cicendo,Bandung Kulon,Sosial,14,Motor Pribadi,3.3,12,1000,1
+995654550,088488366473,L,52,Wiraswasta,Coblong,Sumur Bandung,Bekerja,8,Motor Pribadi,3.1,12,1000,4
+995907478,083724179632,L,21,Pelajar/Mahasiswa,Sukajadi,Buahbatu,Sekolah/Kuliah,8,Angkot,4.0,19,2500,4
+994141927,085564152266,L,38,Wiraswasta,Coblong,Regol,Bekerja,8,Ojek Daring,6.3,29,16500,4
+995468304,088837234992,P,27,Karyawan,Bandung Kulon,Regol,Bekerja,6,Motor Pribadi,2.1,9,500,5
+990884283,086181876335,L,35,Karyawan,Cidadap,Sumur Bandung,Bekerja,7,Ojek Daring,2.8,11,7500,5
+992808185,080002705621,L,16,Pelajar/Mahasiswa,Sumur Bandung,Dayeuhkolot,Sekolah/Kuliah,9,Angkot,4.2,16,2500,4
+997252150,084486753201,L,30,Karyawan,Cibiru,Coblong,Bekerja,7,Motor Pribadi,0.8,3,500,4
+993329743,088203840270,P,39,Karyawan,Andir,Coblong,Bekerja,7,Motor Pribadi,20.4,96,7000,5
+995101715,087773421288,P,33,Karyawan,Antapani,Cidadap,Belanja,12,Motor Pribadi,6.7,19,2500,2
+999456018,083623943916,L,45,Karyawan,Lengkong,Andir,Bekerja,6,Mobil Pribadi,5.4,32,6000,5
+990203895,085432557311,P,25,Karyawan,Babakan Ciparay,Sumur Bandung,Bekerja,6,Sepeda/Jalan,9.7,74,0,6
+998447953,081553014165,P,36,Karyawan,Kiaracondong,Coblong,Bekerja,8,Angkot,6.3,46,4000,4
+993872280,089024493298,P,35,PNS,Sumur Bandung,Kiaracondong,Bekerja,6,Bus Trans Metro,7.8,38,5000,5
+994666165,085386700494,P,51,Wiraswasta,Batununggal,Bandung Kulon,Bekerja,7,KRL/Kereta,1.5,4,5000,6
+998585641,089784699601,P,40,Karyawan,Dayeuhkolot,Sumur Bandung,Bekerja,8,Motor Pribadi,5.2,22,2000,4
+997684193,084362225833,L,18,Pelajar/Mahasiswa,Buahbatu,Antapani,Sekolah/Kuliah,7,Motor Pribadi,4.4,15,1500,6
+991419730,088597321446,L,18,Pelajar/Mahasiswa,Dayeuhkolot,Lengkong,Sekolah/Kuliah,7,Bus Trans Metro,1.9,9,5000,5
+993530426,084507052340,P,15,Karyawan,Antapani,Coblong,Bekerja,7,Angkot,1.6,10,1000,6
+994407967,087467885767,P,27,PNS,Coblong,Sumur Bandung,Lainnya,8,Angkot,10.4,61,6000,2
+994445175,089412790542,P,36,Ibu Rumah Tangga,Bojongsoang,Regol,Belanja,6,Motor Pribadi,15.7,76,5500,1
+992306097,085975227458,L,24,Karyawan,Bandung Wetan,Coblong,Bekerja,7,Angkot,5.8,27,3500,5
+993125143,081089414901,L,35,Wiraswasta,Dayeuhkolot,Coblong,Lainnya,12,Motor Pribadi,8.5,26,3000,1
+995304233,083958953849,P,23,Pensiunan,Cibiru,Cimahi Tengah,Lainnya,12,Ojek Daring,7.2,23,18500,3
+996038477,084538685424,L,20,Pelajar/Mahasiswa,Antapani,Babakan Ciparay,Sekolah/Kuliah,6,KRL/Kereta,11.1,27,5000,4
+992520649,080188747917,P,45,Wiraswasta,Sukajadi,Lengkong,Bekerja,9,Ojek Daring,1.3,4,3500,6
+994010765,084133810590,P,30,Wiraswasta,Bandung Kulon,Kiaracondong,Bekerja,6,Bus Trans Metro,16.5,82,5000,4
+992385671,089598649272,P,33,Karyawan,Lengkong,Regol,Bekerja,7,Motor Pribadi,1.0,4,500,4
+993752779,085537970425,L,39,Ibu Rumah Tangga,Batununggal,Regol,Berobat,12,Bus Trans Metro,0.8,3,5000,3
+991321576,089373615278,L,36,Karyawan,Kiaracondong,Bandung Wetan,Bekerja,7,Motor Pribadi,6.1,19,2000,6
+996318958,081907453816,L,30,Pensiunan,Regol,Sumur Bandung,Berobat,9,Ojek Daring,18.4,52,48000,1
+993593599,086793987369,P,47,Karyawan,Bandung Wetan,Bandung Kulon,Bekerja,7,Motor Pribadi,6.8,23,2500,4
+993843748,084704570922,P,51,Karyawan,Ujungberung,Lengkong,Bekerja,6,Mobil Pribadi,6.2,40,7000,5
+999045858,084900821975,P,36,Karyawan,Cicendo,Cidadap,Bekerja,7,Motor Pribadi,1.9,9,500,6
+991528096,086431951626,L,35,Karyawan,Bojongsoang,Coblong,Bekerja,6,Motor Pribadi,24.4,87,8500,5
+990142940,087820422811,P,30,Wiraswasta,Bandung Wetan,Sukajadi,Lainnya,13,Mobil Pribadi,8.9,32,10000,3
+994846978,086185180665,L,22,Pelajar/Mahasiswa,Lengkong,Ujungberung,Sekolah/Kuliah,7,Bus Trans Metro,11.8,65,5000,4
+994702992,086243198230,P,29,Karyawan,Antapani,Bandung Wetan,Bekerja,6,Motor Pribadi,2.6,11,1000,6
+995144967,087954048424,L,32,PNS,Antapani,Bojongsoang,Bekerja,7,KRL/Kereta,8.3,24,5000,6
+996986893,084491249188,P,41,PNS,Antapani,Babakan Ciparay,Bekerja,7,Ojek Daring,3.3,11,8500,6
+990563392,085239449925,L,43,Ibu Rumah Tangga,Cibiru,Regol,Sosial,15,Motor Pribadi,6.9,17,2500,2
+994410476,084069066916,L,15,Pelajar/Mahasiswa,Sumur Bandung,Andir,Sekolah/Kuliah,7,Ojek Daring,4.1,16,10500,4
+995403499,084778626485,L,15,Pelajar/Mahasiswa,Sumur Bandung,Antapani,Sekolah/Kuliah,7,Angkot,4.3,28,2500,5
+990384199,086902513298,L,15,Pelajar/Mahasiswa,Lengkong,Coblong,Sekolah/Kuliah,7,Angkot,7.9,45,4500,6
+999490075,084126431975,L,29,Ibu Rumah Tangga,Bandung Kulon,Antapani,Belanja,5,Ojek Daring,5.0,16,13000,2
+992839133,081527207406,P,58,Karyawan,Sukajadi,Cimahi Tengah,Bekerja,7,Mobil Pribadi,9.2,46,10000,4
+997174037,081127255601,L,20,Pelajar/Mahasiswa,Sukajadi,Lengkong,Sekolah/Kuliah,6,Motor Pribadi,2.9,11,1000,4
+999134560,082927425620,P,24,Karyawan,Sumur Bandung,Cicendo,Bekerja,6,Motor Pribadi,5.6,21,2000,4
+994348626,080335500833,P,32,Karyawan,Bojongsoang,Sumur Bandung,Belanja,11,Motor Pribadi,4.9,16,1500,1
+990982979,081253889796,L,27,Wiraswasta,Sukajadi,Bojongloa Kaler,Lainnya,10,Angkot,9.8,35,6000,1
+994749798,083180252982,P,36,Wiraswasta,Cimahi Tengah,Andir,Bekerja,6,Ojek Daring,3.2,12,8500,4
+994080448,086414388545,L,30,Karyawan,Cidadap,Dayeuhkolot,Bekerja,8,Motor Pribadi,10.4,43,3500,6
+991305806,083763144146,L,23,Wiraswasta,Buahbatu,Babakan Ciparay,Belanja,17,Angkot,8.4,53,5000,3
+998911363,087799454936,P,55,PNS,Buahbatu,Bandung Wetan,Bekerja,7,Sepeda/Jalan,2.1,17,0,6
+999589594,085696041350,P,41,Ibu Rumah Tangga,Andir,Ujungberung,Berobat,14,Motor Pribadi,4.0,11,1500,2
+992723713,089463992651,L,25,Karyawan,Bojongloa Kaler,Regol,Bekerja,8,Angkot,17.3,129,10500,4
+993201443,080664331080,L,21,Karyawan,Andir,Sukajadi,Bekerja,6,Mobil Pribadi,8.4,39,9000,5
+997236418,083312447490,L,28,Wiraswasta,Cibiru,Kiaracondong,Lainnya,11,Ojek Daring,6.3,16,16500,2
+993943031,081635428284,L,46,Karyawan,Andir,Bandung Wetan,Bekerja,7,Motor Pribadi,7.9,31,3000,4
+990907780,087543254059,L,40,Karyawan,Batununggal,Bandung Kulon,Bekerja,6,Mobil Pribadi,3.9,20,4500,4
+997793024,080496436419,L,21,Pelajar/Mahasiswa,Andir,Cicendo,Sekolah/Kuliah,6,Motor Pribadi,3.1,13,1000,5
+995821780,085832648157,L,22,Pelajar/Mahasiswa,Kiaracondong,Coblong,Sekolah/Kuliah,7,Angkot,4.0,26,2500,5
+995110157,080901180279,L,23,Ibu Rumah Tangga,Bojongsoang,Andir,Sosial,11,Ojek Daring,10.0,23,26000,2
+996775452,088415335410,L,29,Karyawan,Bojongsoang,Sumur Bandung,Bekerja,7,Motor Pribadi,4.6,15,1500,6
+998447764,087635468550,L,38,Karyawan,Lengkong,Sumur Bandung,Bekerja,7,Mobil Pribadi,5.4,24,6000,4
+996096473,080469174102,P,22,Pelajar/Mahasiswa,Sukajadi,Kiaracondong,Sekolah/Kuliah,8,Motor Pribadi,2.9,11,1000,4
+991841115,085855862976,P,54,Karyawan,Babakan Ciparay,Cimahi Tengah,Bekerja,6,Angkot,6.0,41,3500,6
+996467689,087179141388,L,31,PNS,Lengkong,Batununggal,Bekerja,6,Motor Pribadi,6.7,24,2500,5
+991274486,088150582724,P,15,Pelajar/Mahasiswa,Batununggal,Arcamanik,Sekolah/Kuliah,9,Bus Trans Metro,5.2,20,5000,5
+994694444,086498343737,P,41,Karyawan,Coblong,Bandung Wetan,Belanja,12,Motor Pribadi,10.9,35,4000,3
+995450594,087210007737,P,28,Karyawan,Bojongloa Kaler,Kiaracondong,Bekerja,6,Motor Pribadi,4.8,19,1500,5
+990764197,082678351693,L,54,Karyawan,Buahbatu,Regol,Bekerja,7,Sepeda/Jalan,9.7,74,0,6
+999371683,084024778674,L,47,Wiraswasta,Buahbatu,Bandung Wetan,Bekerja,7,Ojek Daring,13.8,59,36000,6
+990982427,080101705591,L,19,Pelajar/Mahasiswa,Sumur Bandung,Lengkong,Sekolah/Kuliah,7,Ojek Daring,0.8,4,2000,6
+996601989,084496032406,P,27,Wiraswasta,Kiaracondong,Regol,Bekerja,7,Bus Trans Metro,2.3,10,5000,6
+991777593,086321701911,P,27,Wiraswasta,Cicendo,Cibiru,Bekerja,6,Ojek Daring,5.1,15,13500,6
+996651108,083655853525,L,37,Karyawan,Coblong,Cicendo,Bekerja,7,Mobil Pribadi,7.7,37,8500,6
+993124935,080311485958,L,30,Karyawan,Bandung Wetan,Cimahi Tengah,Bekerja,6,Bus Trans Metro,2.2,12,5000,6
+994860943,088064043143,P,24,Karyawan,Dayeuhkolot,Sumur Bandung,Bekerja,7,Ojek Daring,11.8,47,30500,6
+992160394,080544821137,P,33,Karyawan,Cidadap,Ujungberung,Bekerja,8,Motor Pribadi,6.8,30,2500,5
+994664393,088226744333,L,16,Pelajar/Mahasiswa,Ujungberung,Regol,Sekolah/Kuliah,7,Bus Trans Metro,13.9,71,5000,6
+992625797,087048041355,P,51,Karyawan,Coblong,Arcamanik,Bekerja,7,Mobil Pribadi,2.5,15,3000,4
+993570650,087743742844,L,29,Karyawan,Cimahi Tengah,Lengkong,Bekerja,7,Motor Pribadi,8.0,37,3000,5
+997410823,084312001551,P,34,PNS,Arcamanik,Bandung Wetan,Bekerja,7,Ojek Daring,6.3,23,16500,5
+998667590,084193128863,L,23,Karyawan,Batununggal,Regol,Bekerja,6,Ojek Daring,8.1,30,21000,6
+993753489,080539609085,P,41,Karyawan,Batununggal,Babakan Ciparay,Bekerja,7,Angkot,0.8,6,500,6
+998394492,089085979252,L,36,Karyawan,Cibiru,Bandung Wetan,Bekerja,7,Bus Trans Metro,0.9,4,5000,4
+997856995,085453669741,L,20,Pelajar/Mahasiswa,Bandung Kulon,Cibiru,Sekolah/Kuliah,7,Bus Trans Metro,17.1,93,5000,4
+993394749,086297097138,L,33,Ibu Rumah Tangga,Sumur Bandung,Coblong,Berobat,9,Motor Pribadi,3.7,13,1500,3
+996877631,083469312025,L,23,Karyawan,Bojongsoang,Cibiru,Belanja,6,Motor Pribadi,6.7,25,2500,2
+993365173,088101783226,P,36,Karyawan,Cicendo,Ujungberung,Bekerja,7,Motor Pribadi,1.3,4,500,5
+996891741,085272629190,P,24,Ibu Rumah Tangga,Sukajadi,Bojongloa Kaler,Berobat,14,Ojek Daring,4.6,12,12000,2
+998294560,089878754972,L,34,Karyawan,Coblong,Cicendo,Bekerja,7,Mobil Pribadi,2.0,9,2000,4
+994611858,087015033420,L,28,Karyawan,Coblong,Sumur Bandung,Bekerja,6,Angkot,5.3,33,3000,6
+992970898,081041343982,P,25,Karyawan,Cidadap,Sumur Bandung,Bekerja,6,Ojek Daring,12.4,41,32000,6
+990464829,082839542818,P,26,Pensiunan,Bojongsoang,Regol,Berobat,13,Bus Trans Metro,2.3,7,5000,2
+996519405,089667789693,P,24,Ibu Rumah Tangga,Arcamanik,Babakan Ciparay,Berobat,9,Sepeda/Jalan,2.9,19,0,3
+994144687,083131184140,P,15,Pelajar/Mahasiswa,Regol,Coblong,Sekolah/Kuliah,7,Angkot,1.3,8,1000,5
+998187487,085645886476,L,47,Karyawan,Batununggal,Bojongsoang,Bekerja,7,Bus Trans Metro,2.5,12,5000,6
+995234874,080373077646,L,46,Karyawan,Buahbatu,Lengkong,Bekerja,5,Motor Pribadi,17.2,36,6000,4
+994445370,083274825396,P,68,Wiraswasta,Andir,Bojongsoang,Bekerja,7,Sepeda/Jalan,3.9,29,0,6
+994157973,083448317822,L,40,Karyawan,Sumur Bandung,Bojongloa Kaler,Bekerja,7,Mobil Pribadi,9.2,35,10000,5
+998800631,083944089756,P,34,Wiraswasta,Cicendo,Regol,Lainnya,10,Sepeda/Jalan,10.0,64,0,1
+996524676,083603273246,L,46,Karyawan,Antapani,Ujungberung,Bekerja,8,KRL/Kereta,3.5,11,5000,6
+996331147,082142509883,L,39,Ibu Rumah Tangga,Buahbatu,Bandung Wetan,Belanja,13,Ojek Daring,13.4,48,35000,3
+993874195,087341476662,P,36,Karyawan,Regol,Coblong,Bekerja,6,Ojek Daring,18.6,81,48500,4
+995460111,082237332642,L,40,Pensiunan,Regol,Cicendo,Berobat,16,Motor Pribadi,3.8,15,1500,2
+997530601,081757389656,L,23,Ibu Rumah Tangga,Dayeuhkolot,Bandung Kulon,Sosial,14,Ojek Daring,12.9,36,33500,1
+999127444,086226115898,P,16,Pelajar/Mahasiswa,Bandung Wetan,Sumur Bandung,Sekolah/Kuliah,7,Angkot,4.5,30,2500,5
+996268115,083634329697,L,33,Karyawan,Batununggal,Sumur Bandung,Bekerja,6,Bus Trans Metro,11.2,53,5000,5
+993458396,081885198549,L,15,Pelajar/Mahasiswa,Cidadap,Cimahi Tengah,Sekolah/Kuliah,7,Bus Trans Metro,6.4,29,5000,4
+992962082,086701733954,P,21,Pelajar/Mahasiswa,Dayeuhkolot,Andir,Sekolah/Kuliah,6,Ojek Daring,9.8,34,25500,5
+998296024,083923179899,L,42,Ibu Rumah Tangga,Lengkong,Regol,Berobat,12,Motor Pribadi,6.7,25,2500,2
+993021433,088401896706,L,46,Ibu Rumah Tangga,Ujungberung,Lengkong,Belanja,11,Mobil Pribadi,11.8,43,13000,1
+999647389,080335756763,L,44,Ibu Rumah Tangga,Bojongloa Kaler,Andir,Belanja,14,Bus Trans Metro,8.4,36,5000,3
+997995367,084998035958,L,31,PNS,Lengkong,Cidadap,Bekerja,7,Motor Pribadi,7.7,28,2500,6
+993471008,083726355616,L,37,Ibu Rumah Tangga,Lengkong,Babakan Ciparay,Berobat,10,Ojek Daring,4.5,14,11500,1
+990913333,081666486584,P,44,Ibu Rumah Tangga,Ujungberung,Buahbatu,Lainnya,13,Bus Trans Metro,21.3,70,5000,3
+992882241,087326043615,L,40,Karyawan,Dayeuhkolot,Bandung Wetan,Bekerja,8,Motor Pribadi,26.0,89,9000,4
+997119135,089924405396,P,30,Ibu Rumah Tangga,Cicendo,Sumur Bandung,Berobat,15,Motor Pribadi,1.1,3,500,2
+999567169,082121309210,P,42,Karyawan,Cimahi Tengah,Sumur Bandung,Bekerja,6,Ojek Daring,5.2,22,13500,6
+994603879,084003107588,P,15,Pelajar/Mahasiswa,Sukajadi,Coblong,Sekolah/Kuliah,7,Bus Trans Metro,5.5,31,5000,5
+997184663,082279751791,P,15,Pelajar/Mahasiswa,Arcamanik,Coblong,Sekolah/Kuliah,8,Angkot,10.2,62,6000,6
+992636722,081682694753,L,32,Wiraswasta,Cibiru,Buahbatu,Bekerja,7,Motor Pribadi,7.2,29,2500,5
+999109987,082610412307,L,36,PNS,Cimahi Tengah,Sumur Bandung,Bekerja,8,Bus Trans Metro,4.4,23,5000,5
+990789993,084239442168,L,44,Karyawan,Cibiru,Coblong,Bekerja,5,Motor Pribadi,9.7,25,3500,5
+997099303,086134167822,L,37,Pensiunan,Sukajadi,Regol,Lainnya,16,Motor Pribadi,9.2,37,3000,3
+999938987,083441169430,L,25,Karyawan,Sumur Bandung,Cidadap,Lainnya,11,Motor Pribadi,6.7,18,2500,3
+995351080,088200488989,L,15,Pelajar/Mahasiswa,Batununggal,Antapani,Sekolah/Kuliah,6,Bus Trans Metro,10.0,51,5000,5
+992174950,082185651084,L,15,Pelajar/Mahasiswa,Buahbatu,Bandung Wetan,Sekolah/Kuliah,7,Ojek Daring,1.7,7,4500,6
+993996147,081642237173,L,41,Karyawan,Arcamanik,Buahbatu,Bekerja,6,KRL/Kereta,1.5,4,5000,5
+993226960,081976272870,P,33,Ibu Rumah Tangga,Antapani,Bojongsoang,Sosial,12,KRL/Kereta,1.4,3,5000,2
+994470589,089143905302,P,34,PNS,Ujungberung,Bandung Kulon,Bekerja,7,Motor Pribadi,15.3,62,5500,6
+993139547,085408497929,P,25,Karyawan,Arcamanik,Cimahi Tengah,Bekerja,6,Motor Pribadi,3.7,11,1500,6
+990405040,082317665090,L,19,Pelajar/Mahasiswa,Batununggal,Ujungberung,Sekolah/Kuliah,8,Motor Pribadi,13.8,54,5000,6
+994178586,082813944396,P,24,Wiraswasta,Bojongsoang,Regol,Bekerja,8,KRL/Kereta,8.6,22,5000,6
+996866496,081583613424,L,41,Ibu Rumah Tangga,Batununggal,Regol,Belanja,12,Mobil Pribadi,7.8,26,8500,2
+996549677,081128841394,L,53,Karyawan,Bandung Kulon,Bandung Wetan,Bekerja,8,Ojek Daring,4.7,17,12000,5
+995569445,082592489598,L,35,Karyawan,Ujungberung,Sumur Bandung,Bekerja,6,Motor Pribadi,1.5,7,500,6
+994666510,082402559697,L,33,Karyawan,Kiaracondong,Bojongsoang,Bekerja,6,Motor Pribadi,3.6,16,1500,6
+991501210,088933688832,P,36,Ibu Rumah Tangga,Lengkong,Batununggal,Lainnya,8,KRL/Kereta,0.8,2,5000,3
+994778194,086004029755,L,20,Pelajar/Mahasiswa,Sukajadi,Kiaracondong,Sekolah/Kuliah,7,Motor Pribadi,13.0,43,4500,5
+993481150,088622241811,P,30,Wiraswasta,Arcamanik,Sumur Bandung,Bekerja,8,Angkot,8.9,55,5500,6
+991012389,082580614796,P,33,Karyawan,Dayeuhkolot,Coblong,Bekerja,8,Sepeda/Jalan,5.2,53,0,6
+993878617,088933242981,P,33,Pensiunan,Cicendo,Sumur Bandung,Sosial,10,Motor Pribadi,9.3,29,3500,2
+996731629,087199639493,L,34,PNS,Cibiru,Babakan Ciparay,Bekerja,6,Motor Pribadi,6.1,29,2000,6
+990683680,084156515567,L,30,Wiraswasta,Coblong,Coblong,Bekerja,8,Mobil Pribadi,10.9,59,12000,6
+991761126,087528165071,P,35,Karyawan,Cibiru,Bandung Wetan,Bekerja,6,Motor Pribadi,7.0,23,2500,5
+995854216,081150117058,P,56,Ibu Rumah Tangga,Sukajadi,Sumur Bandung,Berobat,15,Motor Pribadi,12.1,27,4000,1
+998591505,081413952070,P,17,Pelajar/Mahasiswa,Bandung Wetan,Buahbatu,Sekolah/Kuliah,7,Bus Trans Metro,4.9,28,5000,5
+993635142,085554993350,P,29,Ibu Rumah Tangga,Ujungberung,Regol,Belanja,9,Mobil Pribadi,0.8,3,1000,3
+998720295,082656662516,L,44,Karyawan,Cicendo,Antapani,Bekerja,6,Bus Trans Metro,15.0,64,5000,4
+990059558,082562593301,P,57,Ibu Rumah Tangga,Buahbatu,Dayeuhkolot,Lainnya,11,Ojek Daring,3.2,7,8500,1
+992057081,087420595518,L,17,Pelajar/Mahasiswa,Antapani,Bojongsoang,Sekolah/Kuliah,6,Motor Pribadi,7.6,31,2500,6
+994886371,086285103631,L,41,Wiraswasta,Bojongloa Kaler,Cibiru,Lainnya,11,Motor Pribadi,12.4,34,4500,3
+995480314,089202594308,P,34,Karyawan,Ujungberung,Sumur Bandung,Bekerja,6,Bus Trans Metro,10.1,62,5000,6
+995857738,082795297240,L,24,Karyawan,Antapani,Bandung Wetan,Bekerja,8,Ojek Daring,7.2,36,18500,4
+990022915,087333433401,L,39,Karyawan,Cibiru,Bandung Wetan,Bekerja,7,Motor Pribadi,6.8,22,2500,5
+995087376,086582795492,L,22,Pelajar/Mahasiswa,Coblong,Lengkong,Sekolah/Kuliah,5,Mobil Pribadi,2.2,7,2500,5
+992396019,082739127465,P,37,Karyawan,Antapani,Ujungberung,Lainnya,10,Angkot,1.3,6,1000,3
+998054599,082023677631,P,22,Karyawan,Bojongloa Kaler,Regol,Bekerja,7,Mobil Pribadi,21.2,84,23500,4
+995883378,083662652932,P,36,Karyawan,Bojongsoang,Kiaracondong,Bekerja,7,Bus Trans Metro,4.8,28,5000,4
+992624382,082778819212,P,35,Ibu Rumah Tangga,Coblong,Bojongloa Kaler,Belanja,15,Motor Pribadi,4.8,9,1500,1
+998028140,081446844655,L,15,Pelajar/Mahasiswa,Kiaracondong,Sumur Bandung,Sekolah/Kuliah,7,Angkot,12.2,75,7500,6
+997748474,086037791992,P,55,Karyawan,Sumur Bandung,Lengkong,Bekerja,7,Mobil Pribadi,5.7,23,6500,6
+992109660,089519018893,P,32,Wiraswasta,Sukajadi,Bandung Wetan,Bekerja,6,Mobil Pribadi,3.1,14,3500,6
+999072503,083082338639,P,28,Karyawan,Coblong,Bandung Wetan,Belanja,7,Angkot,9.3,56,5500,1
+995360556,086378061680,P,52,Karyawan,Bandung Kulon,Regol,Bekerja,8,Bus Trans Metro,6.7,41,5000,6
+993160603,084863872991,L,51,Ibu Rumah Tangga,Batununggal,Regol,Sosial,10,Ojek Daring,4.7,11,12000,1
+998555858,086698391805,L,25,Pensiunan,Bojongloa Kaler,Cicendo,Sosial,9,Ojek Daring,3.0,8,8000,3
+993110616,081185270922,P,35,Karyawan,Regol,Sumur Bandung,Lainnya,9,Angkot,8.3,37,5000,3
+994732125,086361759222,L,42,Karyawan,Kiaracondong,Regol,Bekerja,5,Mobil Pribadi,6.0,23,6500,5
+996024821,082622089231,L,25,Ibu Rumah Tangga,Dayeuhkolot,Antapani,Belanja,7,Motor Pribadi,4.0,18,1500,1
+996217376,082391058521,P,34,Wiraswasta,Buahbatu,Coblong,Bekerja,6,Mobil Pribadi,2.9,15,3000,4
+990560750,083892452838,L,25,Wiraswasta,Cicendo,Regol,Lainnya,9,Motor Pribadi,8.0,24,3000,1
+991000140,080177045395,P,24,Karyawan,Andir,Sumur Bandung,Bekerja,6,Motor Pribadi,8.1,24,3000,4
+995114343,080828427508,P,23,Ibu Rumah Tangga,Cibiru,Sumur Bandung,Sosial,10,Motor Pribadi,8.3,25,3000,3
+995651759,083469735248,L,15,Pelajar/Mahasiswa,Bojongsoang,Sumur Bandung,Sekolah/Kuliah,7,Angkot,7.4,52,4500,6
+992763069,080524507459,P,31,Pensiunan,Cimahi Tengah,Bandung Wetan,Sosial,13,Ojek Daring,24.6,84,64000,2
+992155925,083783191986,P,30,Ibu Rumah Tangga,Sukajadi,Regol,Belanja,11,Angkot,2.8,13,1500,1
+992165641,083194267941,L,43,Karyawan,Arcamanik,Ujungberung,Bekerja,7,Motor Pribadi,2.5,9,1000,4
+994263288,084369746797,P,42,Karyawan,Sukajadi,Coblong,Bekerja,6,Ojek Daring,11.7,45,30500,5
+996537468,087623135548,L,54,Wiraswasta,Bojongsoang,Sukajadi,Bekerja,6,Angkot,2.1,12,1500,6
+997332783,089365502011,P,27,Karyawan,Coblong,Kiaracondong,Bekerja,6,Mobil Pribadi,1.9,8,2000,5
+995105648,083734152177,L,15,Pelajar/Mahasiswa,Cidadap,Cimahi Tengah,Sekolah/Kuliah,6,Angkot,7.1,42,4500,4
+990317363,083328860187,P,27,Karyawan,Cicendo,Babakan Ciparay,Lainnya,12,Motor Pribadi,2.2,6,1000,3
+997986357,082180487967,L,32,Karyawan,Buahbatu,Bandung Wetan,Bekerja,6,Mobil Pribadi,4.2,20,4500,6
+999599397,085057791011,L,24,Wiraswasta,Buahbatu,Regol,Bekerja,7,Angkot,9.5,80,5500,4
+990975903,080658945439,P,26,Ibu Rumah Tangga,Lengkong,Sumur Bandung,Belanja,12,KRL/Kereta,3.4,6,5000,3
+994527899,082510013731,L,48,Pensiunan,Cimahi Tengah,Coblong,Sosial,11,Motor Pribadi,0.8,3,500,2
+993878231,089365156407,P,33,Wiraswasta,Batununggal,Babakan Ciparay,Bekerja,7,Mobil Pribadi,12.0,54,13000,6
+990686744,084466856377,P,30,Karyawan,Sumur Bandung,Regol,Bekerja,6,Motor Pribadi,7.7,30,2500,6
+999494312,081406206603,P,38,Ibu Rumah Tangga,Arcamanik,Cidadap,Belanja,12,Motor Pribadi,4.9,10,1500,2
+999356516,082150945530,P,34,Karyawan,Cibiru,Antapani,Bekerja,7,Angkot,4.4,26,2500,6
+993793274,085940996383,L,35,Ibu Rumah Tangga,Kiaracondong,Lengkong,Belanja,13,Angkot,14.6,56,9000,1
+994338449,085778854238,P,44,Karyawan,Batununggal,Cidadap,Bekerja,7,Motor Pribadi,3.1,11,1000,5
+996917784,089339033475,L,29,Wiraswasta,Kiaracondong,Sumur Bandung,Bekerja,8,Motor Pribadi,3.3,13,1000,5
+998779458,086552382004,L,33,PNS,Buahbatu,Babakan Ciparay,Bekerja,7,Mobil Pribadi,2.4,9,2500,4
+999679943,084015632967,P,26,Karyawan,Buahbatu,Cidadap,Bekerja,7,Motor Pribadi,6.1,23,2000,4
+998646502,086397468140,P,17,Pelajar/Mahasiswa,Sumur Bandung,Cicendo,Sekolah/Kuliah,7,Motor Pribadi,2.6,8,1000,6
+994303553,088466989852,L,22,Pelajar/Mahasiswa,Sumur Bandung,Bandung Kulon,Sekolah/Kuliah,5,Bus Trans Metro,4.6,21,5000,5
+992495917,082980384408,P,45,PNS,Cibiru,Regol,Bekerja,7,Motor Pribadi,15.5,51,5500,4
+991026661,080943474918,L,36,Karyawan,Bojongsoang,Buahbatu,Lainnya,10,Ojek Daring,3.9,10,10000,2
+994656163,085796593009,P,42,Karyawan,Bandung Wetan,Regol,Lainnya,7,Bus Trans Metro,8.1,41,5000,3
+998575219,084181152573,P,40,Ibu Rumah Tangga,Lengkong,Regol,Lainnya,9,KRL/Kereta,4.1,11,5000,1
+998617643,084072880908,L,36,Pensiunan,Lengkong,Regol,Sosial,13,Angkot,3.9,17,2500,3
+991480862,080337857265,L,17,Pelajar/Mahasiswa,Antapani,Coblong,Sekolah/Kuliah,7,KRL/Kereta,2.7,7,5000,4
+996390523,084248147274,L,15,Pelajar/Mahasiswa,Arcamanik,Bojongsoang,Sekolah/Kuliah,6,KRL/Kereta,1.3,3,5000,4
+995201734,083401605129,P,15,Pelajar/Mahasiswa,Bojongloa Kaler,Buahbatu,Sekolah/Kuliah,7,Angkot,11.8,81,7000,4
+991741066,080723738090,P,44,Pensiunan,Regol,Bandung Wetan,Lainnya,16,Ojek Daring,2.2,8,5500,1
+998297841,082486046684,P,24,Karyawan,Coblong,Coblong,Bekerja,7,Mobil Pribadi,12.0,60,13000,4
+997445469,086347965400,L,32,PNS,Babakan Ciparay,Arcamanik,Bekerja,7,KRL/Kereta,16.7,43,5000,5
+993021435,086881610357,P,46,Wiraswasta,Antapani,Bojongsoang,Bekerja,8,Bus Trans Metro,8.0,46,5000,4
+997306052,080388625377,P,28,PNS,Buahbatu,Antapani,Bekerja,7,Motor Pribadi,6.0,18,2000,6
+996685664,085778693364,L,23,Karyawan,Regol,Sumur Bandung,Bekerja,7,Bus Trans Metro,1.0,6,5000,5
+993415094,088543602095,P,29,Ibu Rumah Tangga,Kiaracondong,Lengkong,Sosial,7,KRL/Kereta,2.7,6,5000,3
+996948002,086216276656,P,25,Karyawan,Cidadap,Regol,Bekerja,7,Mobil Pribadi,3.9,18,4500,4
+996087865,083166526375,P,22,Pelajar/Mahasiswa,Regol,Lengkong,Sekolah/Kuliah,9,Motor Pribadi,20.2,56,7000,4
+997521993,084208215327,L,32,Ibu Rumah Tangga,Cidadap,Coblong,Sosial,12,Ojek Daring,3.5,9,9000,3
+990006694,081905293899,P,35,Wiraswasta,Bojongloa Kaler,Arcamanik,Bekerja,7,Ojek Daring,2.6,11,7000,5
+991814679,086801654614,P,23,Pensiunan,Bandung Wetan,Andir,Sosial,9,Motor Pribadi,7.6,21,2500,3
+992360596,087686475664,P,25,PNS,Coblong,Regol,Bekerja,8,Ojek Daring,7.1,25,18500,4
+995789616,081489035780,P,24,Karyawan,Bandung Kulon,Bojongloa Kaler,Belanja,10,Bus Trans Metro,1.8,8,5000,3
+997497142,083704710000,L,26,Karyawan,Batununggal,Antapani,Bekerja,7,Motor Pribadi,5.8,25,2000,4
+994935862,084943748155,L,15,Pelajar/Mahasiswa,Cidadap,Lengkong,Sekolah/Kuliah,6,Bus Trans Metro,7.3,35,5000,4
+992631879,085978876280,P,30,Karyawan,Bojongsoang,Lengkong,Belanja,12,Motor Pribadi,7.6,20,2500,2
+994959577,084161029830,L,32,Wiraswasta,Bandung Kulon,Regol,Bekerja,6,Bus Trans Metro,2.9,13,5000,4
+998957084,080780785019,P,22,Pelajar/Mahasiswa,Antapani,Babakan Ciparay,Sekolah/Kuliah,7,Motor Pribadi,7.2,26,2500,4
+990493972,087693331645,L,33,Ibu Rumah Tangga,Coblong,Arcamanik,Lainnya,12,Mobil Pribadi,10.8,34,12000,3
+997208361,087530938145,P,38,Karyawan,Ujungberung,Coblong,Bekerja,7,Sepeda/Jalan,3.0,21,0,4
+992144063,083464404542,L,30,Karyawan,Bojongsoang,Regol,Bekerja,7,Motor Pribadi,7.0,27,2500,6
+994511389,081946574390,L,16,Pelajar/Mahasiswa,Bojongsoang,Buahbatu,Sekolah/Kuliah,7,Angkot,5.1,33,3000,4
+999993008,089288973339,L,20,Pelajar/Mahasiswa,Bojongloa Kaler,Sumur Bandung,Sekolah/Kuliah,6,Motor Pribadi,17.3,63,6000,4
+991977162,082276702242,P,17,Pelajar/Mahasiswa,Cimahi Tengah,Lengkong,Sekolah/Kuliah,7,Motor Pribadi,2.9,10,1000,5
+997294072,082807977049,L,32,Karyawan,Bojongloa Kaler,Batununggal,Bekerja,7,Motor Pribadi,6.5,20,2500,4
+995436584,085796897600,L,16,Pelajar/Mahasiswa,Dayeuhkolot,Sukajadi,Sekolah/Kuliah,6,Ojek Daring,5.9,27,15500,4
+990840978,089456721302,P,19,Pelajar/Mahasiswa,Sumur Bandung,Bandung Wetan,Sekolah/Kuliah,7,Motor Pribadi,8.4,25,3000,5
+997470263,085545832522,L,24,Karyawan,Antapani,Lengkong,Bekerja,6,Motor Pribadi,7.6,29,2500,5
+994673945,082930600602,L,27,Wiraswasta,Bojongsoang,Bojongloa Kaler,Bekerja,8,Mobil Pribadi,6.0,30,6500,6
+995267555,083880528163,L,31,Karyawan,Bojongsoang,Arcamanik,Bekerja,8,Mobil Pribadi,10.3,57,11500,5
+992282972,085203325915,L,38,Karyawan,Babakan Ciparay,Lengkong,Belanja,11,Angkot,4.4,15,2500,3
+990147817,081632249209,L,26,PNS,Coblong,Andir,Bekerja,6,Angkot,1.0,5,500,5
+990602834,080349946479,L,27,Wiraswasta,Cibiru,Lengkong,Belanja,11,Mobil Pribadi,11.7,43,13000,2
+991847723,088671422379,L,51,Ibu Rumah Tangga,Cicendo,Dayeuhkolot,Sosial,10,KRL/Kereta,16.6,32,5000,2
+996709984,084353454568,L,45,Karyawan,Bojongloa Kaler,Regol,Bekerja,6,Motor Pribadi,12.3,61,4500,6
+991989506,082531822924,P,30,Karyawan,Sukajadi,Bandung Wetan,Belanja,12,KRL/Kereta,7.5,12,5000,1
+993679582,080265335293,P,42,Karyawan,Bandung Wetan,Babakan Ciparay,Lainnya,17,Motor Pribadi,6.8,24,2500,3
+992142588,085212411957,P,29,Karyawan,Kiaracondong,Regol,Bekerja,5,Motor Pribadi,8.5,19,3000,5
+991716945,085620156713,P,34,Wiraswasta,Bojongsoang,Cidadap,Bekerja,6,Angkot,10.4,75,6000,5
+996097738,088085443758,L,33,PNS,Coblong,Bandung Wetan,Bekerja,7,Bus Trans Metro,11.9,57,5000,5
+990894096,081034991225,P,31,Wiraswasta,Bojongsoang,Coblong,Bekerja,6,Angkot,9.6,65,6000,4
+990872140,085005137461,P,45,Ibu Rumah Tangga,Dayeuhkolot,Bandung Wetan,Lainnya,7,Motor Pribadi,3.1,9,1000,2
+998299274,088136966980,P,42,Ibu Rumah Tangga,Regol,Bandung Wetan,Lainnya,5,Sepeda/Jalan,3.1,23,0,1
+994178176,084147967547,P,42,Pensiunan,Coblong,Andir,Sosial,7,Motor Pribadi,4.4,20,1500,1
+998619767,082292215887,L,29,Karyawan,Coblong,Andir,Lainnya,10,Sepeda/Jalan,11.8,70,0,2
+996137366,085440743887,P,34,Karyawan,Bandung Kulon,Bojongloa Kaler,Bekerja,6,Angkot,15.7,108,9500,6
+997760239,086930895897,L,53,Karyawan,Sukajadi,Buahbatu,Bekerja,7,Motor Pribadi,6.8,26,2500,4
+993018099,083475628193,P,24,Ibu Rumah Tangga,Bandung Wetan,Bojongsoang,Sosial,7,Motor Pribadi,2.2,10,1000,1
+997867451,087677673153,P,22,Pelajar/Mahasiswa,Cimahi Tengah,Lengkong,Sekolah/Kuliah,6,Motor Pribadi,7.0,25,2500,6
+998735708,084456373258,P,34,Karyawan,Babakan Ciparay,Cidadap,Bekerja,7,Motor Pribadi,5.2,16,2000,4
+996175321,089892536337,L,24,Karyawan,Bojongsoang,Kiaracondong,Bekerja,5,Motor Pribadi,2.2,6,1000,6
+998957810,085961790638,L,15,Pelajar/Mahasiswa,Batununggal,Coblong,Sekolah/Kuliah,6,Bus Trans Metro,7.4,42,5000,4
+993617474,087410816543,P,31,Wiraswasta,Bandung Kulon,Sumur Bandung,Bekerja,6,Motor Pribadi,0.8,3,500,6
+994227869,083566798268,P,22,Karyawan,Andir,Kiaracondong,Bekerja,7,Motor Pribadi,17.9,70,6500,6
+995957276,085806228424,L,29,Karyawan,Bandung Wetan,Kiaracondong,Bekerja,7,Motor Pribadi,3.4,12,1000,4
+994952018,086470879141,P,20,Pelajar/Mahasiswa,Lengkong,Regol,Sekolah/Kuliah,8,Motor Pribadi,3.5,16,1000,6
+999503229,086682043173,P,34,PNS,Arcamanik,Bandung Wetan,Belanja,12,Mobil Pribadi,7.8,34,8500,2
+993747156,084733011584,P,15,Karyawan,Cicendo,Bandung Wetan,Lainnya,18,Bus Trans Metro,4.4,24,5000,3
+993854997,080342726729,L,38,Karyawan,Arcamanik,Sumur Bandung,Belanja,8,Ojek Daring,4.8,18,12500,3
+990854770,084040551183,L,24,Pensiunan,Antapani,Dayeuhkolot,Sosial,15,Ojek Daring,6.4,26,16500,3
+997598251,083742357357,L,48,Karyawan,Bojongloa Kaler,Andir,Bekerja,8,Mobil Pribadi,2.8,14,3000,5
+999396543,083765587656,P,43,Karyawan,Cimahi Tengah,Bandung Wetan,Bekerja,7,Angkot,2.2,14,1500,4
+994910781,085933439681,L,23,Ibu Rumah Tangga,Ujungberung,Buahbatu,Belanja,11,Ojek Daring,9.8,31,25500,2
+992873616,081064882973,P,48,Pensiunan,Batununggal,Kiaracondong,Belanja,9,Motor Pribadi,8.9,30,3000,3
+992303254,089195223841,L,37,Karyawan,Cicendo,Bandung Wetan,Bekerja,7,Motor Pribadi,13.7,50,5000,5
+996869853,083854019769,L,34,Wiraswasta,Bandung Wetan,Bandung Kulon,Bekerja,7,Angkot,20.0,138,12000,4
+997755396,080479787055,L,18,Pelajar/Mahasiswa,Cicendo,Sumur Bandung,Sekolah/Kuliah,6,Mobil Pribadi,4.6,23,5000,6
+992904362,087233524341,L,36,Karyawan,Arcamanik,Lengkong,Bekerja,6,Motor Pribadi,7.6,30,2500,4
+993795453,083053390950,L,38,Karyawan,Arcamanik,Sumur Bandung,Bekerja,7,KRL/Kereta,4.4,8,5000,4
+999804548,083956736871,L,15,Pelajar/Mahasiswa,Antapani,Kiaracondong,Sekolah/Kuliah,7,Bus Trans Metro,2.0,12,5000,4
+997383640,083363916049,P,31,PNS,Sukajadi,Sumur Bandung,Lainnya,11,Motor Pribadi,3.4,10,1000,2
+998401316,082573666698,L,45,Wiraswasta,Bojongloa Kaler,Coblong,Bekerja,7,Motor Pribadi,5.1,14,2000,5
+997705893,086990243893,L,67,Pensiunan,Arcamanik,Kiaracondong,Lainnya,8,Mobil Pribadi,2.7,12,3000,2
+997718507,082408638660,P,40,Wiraswasta,Coblong,Andir,Belanja,12,Mobil Pribadi,6.0,19,6500,3
+995027352,080868504619,L,38,Karyawan,Antapani,Bandung Kulon,Belanja,11,Motor Pribadi,12.8,35,4500,3
+999194507,087091257428,L,39,Karyawan,Arcamanik,Bandung Kulon,Belanja,8,Mobil Pribadi,6.3,36,7000,1
+999398968,087685919149,P,18,Pelajar/Mahasiswa,Lengkong,Cidadap,Sekolah/Kuliah,7,Motor Pribadi,3.0,10,1000,6
+999389750,084519085713,P,43,PNS,Andir,Coblong,Lainnya,13,Motor Pribadi,1.7,3,500,1
+998246135,084824050608,L,40,Ibu Rumah Tangga,Batununggal,Bandung Wetan,Lainnya,7,Motor Pribadi,2.8,11,1000,3
+992640279,089294412359,L,32,Wiraswasta,Kiaracondong,Cidadap,Belanja,18,Ojek Daring,4.5,18,11500,1
+995049348,082299593636,L,23,Wiraswasta,Dayeuhkolot,Sumur Bandung,Bekerja,7,Sepeda/Jalan,8.6,79,0,6
+998531212,086783835175,L,41,Karyawan,Batununggal,Buahbatu,Bekerja,8,KRL/Kereta,5.1,14,5000,6
+995688636,082094661346,L,36,PNS,Coblong,Kiaracondong,Belanja,10,Motor Pribadi,2.0,5,500,1
+998087243,081971142528,L,24,Ibu Rumah Tangga,Kiaracondong,Cidadap,Sosial,6,Motor Pribadi,8.0,31,3000,2
+997194400,087141214215,P,39,Wiraswasta,Kiaracondong,Sumur Bandung,Lainnya,16,Mobil Pribadi,3.3,16,3500,1
+998736870,083637512018,L,26,PNS,Bandung Kulon,Bandung Wetan,Bekerja,7,Mobil Pribadi,5.2,23,5500,5
+993824453,084201708109,P,26,Karyawan,Sumur Bandung,Dayeuhkolot,Bekerja,6,Angkot,3.4,18,2000,6
+993278788,087058162858,L,43,Karyawan,Sukajadi,Bandung Kulon,Bekerja,6,Motor Pribadi,12.8,49,4500,5
+993677993,085912041648,P,40,Karyawan,Bandung Wetan,Babakan Ciparay,Bekerja,6,Ojek Daring,4.4,12,11500,5
+992715776,080607923252,P,42,Karyawan,Lengkong,Buahbatu,Bekerja,6,Motor Pribadi,1.7,6,500,5
+999849245,080366726026,P,27,Wiraswasta,Lengkong,Sumur Bandung,Lainnya,16,KRL/Kereta,3.2,8,5000,3
+996504828,089050423710,L,35,Wiraswasta,Dayeuhkolot,Antapani,Bekerja,6,Ojek Daring,10.3,38,27000,6
+994012071,085997938786,L,22,Pelajar/Mahasiswa,Buahbatu,Antapani,Sekolah/Kuliah,8,Bus Trans Metro,2.9,12,5000,5
+992424413,086054597713,L,38,Karyawan,Buahbatu,Dayeuhkolot,Lainnya,10,Motor Pribadi,4.7,11,1500,2
+996213204,085380450064,P,28,Ibu Rumah Tangga,Bandung Wetan,Bojongloa Kaler,Lainnya,10,Sepeda/Jalan,10.1,75,0,1
+999703642,085184817904,L,40,Karyawan,Andir,Dayeuhkolot,Bekerja,9,Ojek Daring,6.4,22,16500,4
+996049360,084273829621,L,26,Wiraswasta,Ujungberung,Andir,Lainnya,11,Bus Trans Metro,8.0,35,5000,3
+991613419,082687287260,L,33,PNS,Babakan Ciparay,Arcamanik,Bekerja,8,Motor Pribadi,8.4,33,3000,5
+991143540,086139984100,L,26,PNS,Bandung Kulon,Lengkong,Bekerja,7,Mobil Pribadi,1.1,5,1000,6
+992410747,087451600022,L,40,Karyawan,Arcamanik,Dayeuhkolot,Bekerja,6,Mobil Pribadi,5.5,23,6000,4
+992734807,086390612567,P,28,Karyawan,Buahbatu,Cibiru,Lainnya,9,Bus Trans Metro,7.8,31,5000,1
+994655021,086853222896,P,44,Pensiunan,Babakan Ciparay,Regol,Belanja,10,Bus Trans Metro,7.4,25,5000,2
+995612458,080004931952,P,34,Wiraswasta,Babakan Ciparay,Kiaracondong,Bekerja,6,Motor Pribadi,9.2,28,3000,5
+994855595,085783194874,L,34,Pensiunan,Babakan Ciparay,Regol,Berobat,12,Angkot,4.0,21,2500,2
+997189008,088922754822,P,19,Pelajar/Mahasiswa,Cibiru,Regol,Sekolah/Kuliah,8,Motor Pribadi,8.4,26,3000,4
+994567776,085941696963,P,41,Wiraswasta,Bojongsoang,Coblong,Bekerja,7,Mobil Pribadi,3.5,16,4000,5
+997310974,080018780354,L,36,Karyawan,Coblong,Bojongloa Kaler,Bekerja,7,KRL/Kereta,1.7,5,5000,4
+995081704,087127557875,P,41,Karyawan,Sukajadi,Batununggal,Bekerja,7,Motor Pribadi,1.3,5,500,4
+997372280,080898265351,L,25,PNS,Antapani,Batununggal,Belanja,12,KRL/Kereta,0.8,1,5000,2
+996405013,084820766005,L,47,Karyawan,Cibiru,Bandung Wetan,Bekerja,8,Motor Pribadi,2.2,12,1000,4
+993077804,084453625411,P,45,Karyawan,Cibiru,Cidadap,Bekerja,7,Motor Pribadi,3.8,14,1500,5
+990514200,083578518881,P,45,PNS,Bandung Wetan,Lengkong,Bekerja,7,Mobil Pribadi,2.5,13,3000,5
+998639461,089945571499,L,23,Wiraswasta,Bojongloa Kaler,Cibiru,Bekerja,7,Angkot,5.8,38,3500,6
+993417109,082780062438,L,36,Karyawan,Kiaracondong,Arcamanik,Bekerja,8,Bus Trans Metro,12.6,63,5000,6
+995901388,082383961901,L,29,Karyawan,Antapani,Cidadap,Bekerja,7,Angkot,4.7,23,3000,4
+996715640,085857899783,P,15,Pelajar/Mahasiswa,Cibiru,Lengkong,Sekolah/Kuliah,6,Sepeda/Jalan,2.5,22,0,4
+997212416,082530477185,L,37,Karyawan,Bandung Kulon,Sukajadi,Bekerja,6,Motor Pribadi,15.2,57,5500,4
+991936823,081598307709,L,32,Wiraswasta,Bandung Kulon,Bojongsoang,Bekerja,6,Motor Pribadi,3.7,13,1500,5
+999354693,080121835306,P,18,Pelajar/Mahasiswa,Lengkong,Batununggal,Sekolah/Kuliah,7,Mobil Pribadi,8.1,38,9000,4
+993568963,087952983578,L,22,Karyawan,Lengkong,Bojongsoang,Bekerja,6,Motor Pribadi,7.8,31,2500,4
+992496820,083184535379,P,45,Karyawan,Batununggal,Bandung Wetan,Bekerja,6,Motor Pribadi,6.6,19,2500,4
+996066889,087903843947,P,34,Karyawan,Babakan Ciparay,Regol,Lainnya,8,Sepeda/Jalan,7.1,70,0,2
+998795478,082680252005,P,28,Ibu Rumah Tangga,Babakan Ciparay,Sumur Bandung,Lainnya,4,Bus Trans Metro,3.5,13,5000,2
+991481132,088629483064,P,47,Karyawan,Cidadap,Bandung Kulon,Belanja,10,Ojek Daring,16.1,49,42000,2
+997286448,083873407560,L,40,Karyawan,Batununggal,Cibiru,Bekerja,7,Mobil Pribadi,8.9,51,10000,6
+997078423,088501770969,P,15,Karyawan,Regol,Regol,Bekerja,7,Ojek Daring,3.9,14,10000,5
+998177981,084712092686,L,27,Ibu Rumah Tangga,Sukajadi,Cidadap,Belanja,11,Ojek Daring,6.5,24,17000,3
+995125318,085418541600,P,16,Karyawan,Sukajadi,Coblong,Bekerja,7,Angkot,10.0,44,6000,6
+996777998,086870121295,P,27,Ibu Rumah Tangga,Bojongsoang,Antapani,Belanja,10,Motor Pribadi,4.9,17,1500,2
+994309633,082610255871,P,42,Karyawan,Regol,Batununggal,Bekerja,6,Ojek Daring,3.8,12,10000,6
+997882362,086721736989,L,30,Ibu Rumah Tangga,Regol,Bandung Wetan,Belanja,10,KRL/Kereta,11.4,24,5000,3
+994068096,081355394180,P,24,PNS,Bojongsoang,Cibiru,Bekerja,7,Angkot,18.2,115,11000,4
+994270162,085157125342,P,24,PNS,Buahbatu,Bandung Wetan,Bekerja,8,Motor Pribadi,8.9,22,3000,4
+991866906,089335125138,L,26,Wiraswasta,Cidadap,Bojongsoang,Bekerja,7,Mobil Pribadi,5.4,20,6000,6
+996544971,087164029987,P,18,Pelajar/Mahasiswa,Babakan Ciparay,Ujungberung,Sekolah/Kuliah,7,KRL/Kereta,10.6,20,5000,5
+997830417,083578024498,L,46,Karyawan,Kiaracondong,Ujungberung,Bekerja,7,Motor Pribadi,2.8,11,1000,4
+994465376,084419473865,P,27,Ibu Rumah Tangga,Sumur Bandung,Antapani,Belanja,13,Motor Pribadi,23.8,57,8500,2
+990083253,089523410625,L,42,Karyawan,Kiaracondong,Coblong,Bekerja,7,Bus Trans Metro,16.2,94,5000,6
+991962366,082546675692,L,47,Pensiunan,Arcamanik,Sumur Bandung,Sosial,11,Ojek Daring,8.6,30,22500,2
+993774692,086281765238,P,44,Pensiunan,Antapani,Cidadap,Berobat,14,KRL/Kereta,13.8,18,5000,3
+993440960,080833678858,L,22,Pelajar/Mahasiswa,Bojongsoang,Antapani,Sekolah/Kuliah,6,Motor Pribadi,4.1,10,1500,4
+994710734,089029236762,L,41,Karyawan,Coblong,Bandung Kulon,Bekerja,7,Motor Pribadi,14.5,56,5000,5
+993043677,084263806353,L,45,Karyawan,Antapani,Bandung Kulon,Bekerja,9,Motor Pribadi,4.7,12,1500,6
+995278194,085721120406,L,26,Karyawan,Ujungberung,Lengkong,Belanja,13,Angkot,4.5,22,2500,2
+999718479,088227488763,P,24,Pensiunan,Kiaracondong,Cicendo,Belanja,12,Motor Pribadi,3.8,9,1500,2
+994302390,088203580114,P,42,Karyawan,Antapani,Bojongloa Kaler,Bekerja,6,Motor Pribadi,10.9,38,4000,6
+993339399,085420904282,L,45,PNS,Coblong,Cicendo,Bekerja,6,Ojek Daring,5.7,22,15000,6
+995989475,081398949882,L,15,Pelajar/Mahasiswa,Buahbatu,Bandung Wetan,Sekolah/Kuliah,7,Angkot,5.8,44,3500,5
+992523836,087473250378,P,42,Wiraswasta,Bojongloa Kaler,Lengkong,Belanja,6,Sepeda/Jalan,8.6,83,0,1
+998109693,080534183499,L,15,Pelajar/Mahasiswa,Antapani,Cicendo,Sekolah/Kuliah,7,Ojek Daring,1.3,5,3500,6
+991379636,082275239884,L,21,Pelajar/Mahasiswa,Antapani,Regol,Sekolah/Kuliah,6,Motor Pribadi,3.9,17,1500,5
+997650925,089316974481,L,49,Karyawan,Cimahi Tengah,Antapani,Bekerja,8,Motor Pribadi,8.6,33,3000,4
+994889844,080654803193,L,38,Ibu Rumah Tangga,Arcamanik,Regol,Sosial,12,Motor Pribadi,4.1,11,1500,3
+993935387,089032073727,L,38,Ibu Rumah Tangga,Bojongloa Kaler,Babakan Ciparay,Belanja,17,Angkot,11.0,66,6500,1
+991624153,089499585377,L,26,Ibu Rumah Tangga,Sukajadi,Cidadap,Belanja,9,Motor Pribadi,2.5,8,1000,3
+999296419,087866011626,L,22,Karyawan,Ujungberung,Lengkong,Bekerja,6,Motor Pribadi,21.0,88,7500,5
+994117224,080325911808,P,48,Wiraswasta,Regol,Cibiru,Bekerja,6,Angkot,9.3,68,5500,4
+998239663,085649929649,P,43,Karyawan,Bandung Kulon,Batununggal,Bekerja,7,Mobil Pribadi,2.6,13,3000,5
+997802767,082326695308,P,33,Karyawan,Kiaracondong,Regol,Bekerja,8,Ojek Daring,15.5,68,40500,4
+996194102,088675872977,L,15,Pelajar/Mahasiswa,Sukajadi,Bandung Wetan,Sekolah/Kuliah,7,Ojek Daring,6.3,24,16500,4
+993144384,086518721225,L,24,Ibu Rumah Tangga,Antapani,Cimahi Tengah,Lainnya,12,Motor Pribadi,1.8,4,500,3
+998429948,080674385703,P,36,Karyawan,Coblong,Lengkong,Bekerja,8,Motor Pribadi,0.8,3,500,5
+993378639,087348727765,L,20,Karyawan,Arcamanik,Bandung Wetan,Lainnya,12,Motor Pribadi,3.9,10,1500,1
+992523200,082454237941,L,44,Ibu Rumah Tangga,Bandung Wetan,Andir,Lainnya,11,Ojek Daring,5.8,16,15000,3
+994473161,086356988314,P,41,Pensiunan,Arcamanik,Babakan Ciparay,Berobat,14,KRL/Kereta,10.2,19,5000,3
+998282249,089072036880,P,34,Karyawan,Dayeuhkolot,Babakan Ciparay,Bekerja,7,Mobil Pribadi,2.2,11,2500,6
+990076276,083164831848,L,15,Pelajar/Mahasiswa,Cidadap,Lengkong,Sekolah/Kuliah,6,Sepeda/Jalan,4.3,46,0,5
+991948258,082761824335,L,34,Ibu Rumah Tangga,Ujungberung,Arcamanik,Belanja,8,Angkot,4.1,26,2500,3
+991212472,086833999999,P,38,Karyawan,Babakan Ciparay,Bandung Kulon,Bekerja,6,Mobil Pribadi,11.1,58,12000,4
+995825096,086207814966,L,25,Karyawan,Bojongloa Kaler,Regol,Bekerja,7,Angkot,10.4,67,6000,6
+990272401,083254079081,P,32,Karyawan,Buahbatu,Sumur Bandung,Bekerja,8,Angkot,6.0,34,3500,6
+991506585,080488327570,P,28,Wiraswasta,Bandung Kulon,Sumur Bandung,Bekerja,6,Motor Pribadi,3.1,9,1000,6
+994196147,081091848181,P,35,Pensiunan,Cicendo,Bojongsoang,Sosial,7,Ojek Daring,4.5,18,11500,1
+995122218,089910791886,P,30,Wiraswasta,Andir,Coblong,Bekerja,7,Motor Pribadi,10.2,40,3500,5
+996420363,084941150990,P,15,Karyawan,Buahbatu,Lengkong,Bekerja,6,Ojek Daring,10.0,45,26000,6
+996330588,085242514065,P,38,Ibu Rumah Tangga,Lengkong,Regol,Belanja,5,Motor Pribadi,13.1,38,4500,3
+999254439,080250664745,P,17,Pelajar/Mahasiswa,Regol,Batununggal,Sekolah/Kuliah,7,Motor Pribadi,11.9,50,4000,6
+997386089,087389786957,L,23,Wiraswasta,Kiaracondong,Sumur Bandung,Lainnya,8,Motor Pribadi,2.2,8,1000,2
+990370122,081941494251,L,42,Karyawan,Bojongloa Kaler,Buahbatu,Bekerja,5,Mobil Pribadi,6.6,19,7500,6
+999794002,084656205469,L,35,Ibu Rumah Tangga,Cibiru,Antapani,Sosial,15,Bus Trans Metro,2.7,10,5000,1
+997419844,085549193024,L,34,Wiraswasta,Lengkong,Buahbatu,Bekerja,7,Motor Pribadi,15.8,59,5500,6
+993827842,081417282604,L,31,Karyawan,Sukajadi,Lengkong,Lainnya,10,Sepeda/Jalan,7.6,41,0,3
+990168103,080823668858,P,50,Pensiunan,Bojongloa Kaler,Bandung Wetan,Berobat,9,Motor Pribadi,6.0,15,2000,1
+994414940,080768249499,P,33,Karyawan,Regol,Sukajadi,Bekerja,7,Angkot,4.8,31,3000,5
+998396222,088097173122,P,18,Pelajar/Mahasiswa,Cimahi Tengah,Buahbatu,Sekolah/Kuliah,7,KRL/Kereta,12.4,27,5000,4
+991564533,087335914552,L,18,Pelajar/Mahasiswa,Kiaracondong,Sumur Bandung,Sekolah/Kuliah,7,Ojek Daring,9.6,31,25000,5
+992794379,086760493121,L,39,Karyawan,Bandung Kulon,Cimahi Tengah,Bekerja,7,Angkot,2.6,13,1500,5
+991089338,085637921756,L,40,Karyawan,Lengkong,Bojongsoang,Bekerja,7,Ojek Daring,0.8,3,2000,5
+996929800,088283799270,P,22,Karyawan,Cicendo,Bandung Wetan,Bekerja,7,Bus Trans Metro,1.5,8,5000,4
+996996655,080767529944,L,23,Karyawan,Arcamanik,Cimahi Tengah,Bekerja,7,Mobil Pribadi,3.8,20,4000,6
+995841319,083834389513,L,49,Ibu Rumah Tangga,Ujungberung,Babakan Ciparay,Belanja,10,Angkot,4.9,29,3000,2
+993509403,080626781341,L,45,Ibu Rumah Tangga,Arcamanik,Bandung Wetan,Sosial,13,Mobil Pribadi,0.8,3,1000,1
+990093618,080045634493,P,48,PNS,Batununggal,Lengkong,Bekerja,7,Angkot,2.0,13,1000,6
+999169177,083291806579,L,21,Pelajar/Mahasiswa,Ujungberung,Bandung Wetan,Sekolah/Kuliah,6,Motor Pribadi,1.3,5,500,5
+993871726,080193329472,L,31,Karyawan,Cimahi Tengah,Bandung Wetan,Lainnya,10,Motor Pribadi,11.0,31,4000,2
+990728852,088255573314,L,36,Karyawan,Bojongsoang,Andir,Bekerja,6,Mobil Pribadi,4.3,19,4500,5
+994855153,089290097453,P,26,Karyawan,Lengkong,Buahbatu,Bekerja,6,Motor Pribadi,8.2,26,3000,6
+998632809,081229069492,P,31,Pensiunan,Bojongsoang,Regol,Belanja,10,Mobil Pribadi,5.9,23,6500,1
+999094216,088034119604,L,44,Wiraswasta,Cibiru,Sukajadi,Bekerja,5,Motor Pribadi,3.3,9,1000,5
+999695179,083619088930,L,22,Pelajar/Mahasiswa,Buahbatu,Babakan Ciparay,Sekolah/Kuliah,7,Ojek Daring,5.7,19,15000,5
+999374599,088859331026,L,20,Pelajar/Mahasiswa,Arcamanik,Bandung Wetan,Sekolah/Kuliah,7,Motor Pribadi,2.7,12,1000,6
+998645292,080803103205,P,46,Karyawan,Cidadap,Andir,Bekerja,7,Sepeda/Jalan,6.5,64,0,6
+991785617,084792510445,P,28,PNS,Babakan Ciparay,Regol,Bekerja,7,Motor Pribadi,8.7,31,3000,5
+994944175,083411890461,L,22,Pelajar/Mahasiswa,Cicendo,Bandung Kulon,Sekolah/Kuliah,7,Angkot,13.4,91,8000,6
+999058646,081076993178,P,38,Karyawan,Buahbatu,Andir,Bekerja,7,Motor Pribadi,8.9,30,3000,4
+993211192,080225529628,P,41,Wiraswasta,Lengkong,Cibiru,Bekerja,8,Motor Pribadi,6.1,25,2000,4
+995274598,088108025673,P,43,Karyawan,Dayeuhkolot,Regol,Bekerja,6,Ojek Daring,2.3,9,6000,5
+993778660,080000845430,L,34,Karyawan,Cibiru,Regol,Bekerja,5,Angkot,16.5,70,10000,6
+997437025,087357425916,P,32,Wiraswasta,Antapani,Andir,Belanja,13,Ojek Daring,5.3,14,14000,1
+993339205,089319288610,L,65,Wiraswasta,Buahbatu,Cibiru,Bekerja,7,Ojek Daring,7.4,33,19000,6
+996594563,087864872197,P,43,Ibu Rumah Tangga,Bandung Kulon,Coblong,Sosial,9,Motor Pribadi,8.0,24,3000,3
+997813687,081720825556,P,22,Pelajar/Mahasiswa,Antapani,Bojongloa Kaler,Sekolah/Kuliah,7,Bus Trans Metro,1.6,9,5000,6
+996761125,085791249239,P,21,Pelajar/Mahasiswa,Bojongloa Kaler,Lengkong,Sekolah/Kuliah,6,Motor Pribadi,10.4,35,3500,4
+997753641,088985328944,L,31,Wiraswasta,Cidadap,Regol,Bekerja,6,Ojek Daring,9.5,37,24500,5
+994028799,080420095742,L,46,Karyawan,Dayeuhkolot,Regol,Bekerja,7,Motor Pribadi,10.2,35,3500,6
+999429766,086540630171,L,15,Pelajar/Mahasiswa,Sukajadi,Babakan Ciparay,Sekolah/Kuliah,7,Ojek Daring,9.2,38,24000,5
+992839254,082266413045,L,31,Karyawan,Buahbatu,Sumur Bandung,Bekerja,6,Mobil Pribadi,11.5,46,12500,6
+998878883,085644281911,L,19,Pelajar/Mahasiswa,Ujungberung,Sumur Bandung,Sekolah/Kuliah,8,Mobil Pribadi,2.7,14,3000,4
+994476711,085817774158,P,30,Karyawan,Bojongloa Kaler,Bandung Wetan,Bekerja,8,Mobil Pribadi,13.7,65,15000,6
+991173873,087989430381,L,31,Karyawan,Buahbatu,Bandung Kulon,Bekerja,7,KRL/Kereta,14.0,39,5000,4
+990849816,086168109316,L,33,Karyawan,Bandung Kulon,Buahbatu,Bekerja,7,Ojek Daring,7.1,28,18500,5
+990270906,089259354979,L,15,Pelajar/Mahasiswa,Bandung Wetan,Batununggal,Sekolah/Kuliah,7,Ojek Daring,15.1,53,39500,6
+994268145,084738545263,L,24,Wiraswasta,Bandung Wetan,Sumur Bandung,Bekerja,7,Mobil Pribadi,12.6,57,14000,5
+998372556,081487137097,L,37,Karyawan,Bojongloa Kaler,Ujungberung,Lainnya,12,Motor Pribadi,4.3,10,1500,1
+990247828,081436800161,P,22,Pelajar/Mahasiswa,Regol,Kiaracondong,Sekolah/Kuliah,8,Motor Pribadi,6.5,25,2500,4
+997700434,083062189941,P,39,Wiraswasta,Kiaracondong,Bandung Wetan,Bekerja,8,Motor Pribadi,1.5,6,500,5
+999991313,083991883885,P,43,Ibu Rumah Tangga,Sumur Bandung,Antapani,Belanja,10,Ojek Daring,10.0,25,26000,3
+990047598,089708996312,L,25,Ibu Rumah Tangga,Bojongsoang,Arcamanik,Belanja,8,Motor Pribadi,11.9,61,4000,3
+990948805,087525483214,L,39,Karyawan,Dayeuhkolot,Coblong,Bekerja,7,Motor Pribadi,14.6,46,5000,4
+998098326,085399870793,L,30,PNS,Arcamanik,Ujungberung,Belanja,14,Ojek Daring,5.0,17,13000,3

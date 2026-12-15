@@ -1,0 +1,501 @@
+nip,nama,jenis_kelamin,umur,pendidikan,departemen,level_jabatan,kota_kantor,masa_kerja_tahun,status_kontrak,gaji_pokok,tunjangan,skor_kinerja,hari_sakit_setahun,resign_12_bulan
+9917629694,Krisna Gunawan,L,24,D3,Penjualan,Staf,Jakarta,2,Tetap,4800000,800000,3.2,13,Tidak
+9939669247,Rangga Ramadhan,L,43,S1,Penjualan,Supervisor,Surabaya,13,Tetap,11100000,2050000,3.0,0,Tidak
+9922066767,Yusuf Anggraini,L,49,SMA/SMK,Riset,Senior Staf,Semarang,17,Tetap,11700000,2050000,3.5,1,Tidak
+9926626783,Yusuf Sembiring,L,30,S1,SDM,Staf,Bandung,6,PKWT,4100000,1000000,3.7,1,Tidak
+9994687664,Anisa Tambunan,P,38,S1,Operasional,Senior Staf,Jakarta,9,PKWT,8300000,1800000,2.1,5,Tidak
+9924021851,Ilham Setiawan,L,50,S1,Operasional,Senior Staf,Bandung,8,Tetap,8100000,2700000,3.9,5,Tidak
+9902968579,Nurul Gunawan,P,27,S1,SDM,Staf,Jakarta,2,Tetap,4900000,1400000,3.0,0,Tidak
+9918223687,Irfan Maulana,L,39,S1,Operasional,Staf,Medan,9,Tetap,5500000,1500000,4.3,4,Tidak
+9910505555,Mega Lubis,P,29,S1,Operasional,Senior Staf,Jakarta,1,PKWT,9100000,1850000,2.4,6,Tidak
+9940550109,Hana Gunawan,P,30,S1,Pemasaran,Staf,Surabaya,4,Tetap,4900000,1300000,3.0,5,Tidak
+9914907887,Cahyo Syahputra,L,33,S1,TI,Senior Staf,Makassar,2,Tetap,8100000,900000,3.3,2,Ya
+9914825359,Teguh Nugroho,L,40,S2,Penjualan,Supervisor,Balikpapan,8,Tetap,10700000,2150000,2.2,8,Ya
+9954182966,Tika Purnama,P,37,SMA/SMK,Operasional,Senior Staf,Medan,9,Tetap,7300000,950000,2.8,7,Tidak
+9928148569,Hendra Sembiring,L,22,S1,Keuangan,Staf,Jakarta,0,PKWT,5800000,1400000,4.2,3,Tidak
+9950642266,Laras Nasution,P,35,S1,TI,Supervisor,Semarang,8,Tetap,11500000,2400000,3.6,2,Tidak
+9913164769,Dimas Simanjuntak,L,42,S1,Penjualan,Supervisor,Bandung,11,Tetap,10200000,3450000,4.0,1,Tidak
+9966699640,Gilang Wijaya,L,27,S1,Operasional,Senior Staf,Jakarta,4,Tetap,7100000,1300000,3.8,3,Tidak
+9909562376,Hafiz Sembiring,L,39,S1,TI,Senior Staf,Semarang,8,PKWT,7600000,1300000,3.6,4,Tidak
+9974570589,Dewi Gunawan,P,31,S1,Riset,Senior Staf,Surabaya,2,PKWT,7100000,1900000,3.6,3,Tidak
+9999337742,Salsa Gunawan,P,35,S1,Pemasaran,Senior Staf,Jakarta,5,PKWT,8800000,1100000,3.1,3,Tidak
+9910713531,Joko Situmorang,L,45,S1,TI,Staf,Bandung,10,Tetap,5700000,1150000,2.5,3,Tidak
+9991241122,Sandi Wijaya,L,25,S1,SDM,Staf,Balikpapan,2,Tetap,4600000,450000,2.2,2,Tidak
+9993627927,Nanda Lestari,L,22,S2,Hukum,Senior Staf,Jakarta,0,PKWT,7500000,2300000,3.6,2,Ya
+9996004629,Rangga Setiawan,L,42,S1,Operasional,Senior Staf,Makassar,5,Tetap,6000000,850000,3.5,1,Tidak
+9984453688,Arief Siregar,L,40,D3,TI,Manajer,Bandung,11,Tetap,17200000,2050000,4.0,1,Tidak
+9934879077,Agus Rahayu,L,21,S1,Hukum,Staf,Bandung,0,Tetap,5100000,1750000,2.3,1,Tidak
+9989825747,Yuni Firmansyah,P,39,D3,SDM,Manajer,Makassar,15,Tetap,16400000,1700000,3.8,1,Tidak
+9949347706,Jihan Hakim,P,30,S1,Penjualan,Supervisor,Bandung,4,Tetap,8900000,2950000,3.0,2,Tidak
+9998206881,Wahyu Nasution,L,34,S1,Pemasaran,Staf,Makassar,2,PKWT,4300000,600000,3.1,3,Tidak
+9952228985,Dedi Sembiring,L,32,SMA/SMK,Penjualan,Senior Staf,Jakarta,7,Tetap,6500000,1750000,4.4,0,Tidak
+9967522392,Putri Permana,P,25,S1,Operasional,Senior Staf,Surabaya,1,PKWT,7500000,2350000,4.0,4,Tidak
+9989957255,Salsa Hakim,P,30,S2,Penjualan,Senior Staf,Balikpapan,5,Tetap,7800000,1150000,3.8,9,Tidak
+9916062482,Gilang Saputra,L,36,D3,TI,Supervisor,Makassar,5,PKWT,12700000,4150000,3.5,4,Tidak
+9973582899,Bayu Purnama,L,26,S1,Operasional,Staf,Medan,1,PKWT,4600000,1500000,2.8,1,Tidak
+9991878928,Eka Simanjuntak,P,29,D3,Operasional,Senior Staf,Semarang,4,Tetap,6500000,1200000,3.3,3,Tidak
+9996361051,Zaki Suryadi,L,37,SMA/SMK,SDM,Senior Staf,Jakarta,9,Tetap,6700000,1550000,3.0,13,Tidak
+9929284352,Sari Ramadhan,P,36,S2,Penjualan,Supervisor,Bandung,13,Tetap,10800000,1400000,3.3,2,Tidak
+9900808591,Ratna Firmansyah,P,35,S1,Operasional,Senior Staf,Jakarta,4,Tetap,7700000,1900000,3.7,0,Tidak
+9944262910,Fajar Ramadhan,L,38,S1,Hukum,Staf,Medan,4,Tetap,5400000,1100000,2.5,3,Tidak
+9985357780,Fajar Situmorang,L,41,S1,Operasional,Supervisor,Medan,10,Tetap,13100000,2050000,4.3,1,Tidak
+9915451695,Eka Kurniawan,P,35,S2,Operasional,Supervisor,Makassar,10,PKWT,10500000,1600000,2.9,1,Tidak
+9908320434,Tika Maulana,P,21,S1,Riset,Senior Staf,Semarang,0,PKWT,6900000,1250000,3.3,1,Tidak
+9934706512,Umar Wibowo,L,35,SMA/SMK,Operasional,Staf,Surabaya,4,Tetap,4500000,1550000,3.0,1,Tidak
+9997924971,Vina Firmansyah,P,41,D3,Operasional,Supervisor,Surabaya,14,Tetap,12500000,2350000,3.7,1,Tidak
+9934970777,Wahyu Firmansyah,L,26,SMA/SMK,Pemasaran,Senior Staf,Surabaya,1,PKWT,6300000,1200000,3.5,2,Tidak
+9949688354,Yusuf Situmorang,L,40,S1,Penjualan,Senior Staf,Bandung,11,Tetap,7500000,1250000,2.8,5,Tidak
+9968413216,Yuni Hidayat,P,49,S1,Pemasaran,Senior Staf,Jakarta,6,PKWT,6200000,900000,4.0,0,Tidak
+9922988564,Wulan Setiawan,P,42,S1,Riset,Supervisor,Bandung,4,PKWT,11000000,1900000,4.4,3,Tidak
+9973716394,Cahyo Wijaya,L,22,D3,Operasional,Staf,Jakarta,0,PKWT,6200000,1200000,4.2,3,Tidak
+9975674546,Sandi Maulana,L,38,S1,Pemasaran,Senior Staf,Bandung,11,Tetap,9500000,1900000,3.6,1,Tidak
+9905393007,Dewi Nugroho,P,22,SMA/SMK,Keuangan,Staf,Bandung,0,Tetap,4100000,900000,4.6,4,Ya
+9986723684,Intan Purnama,P,29,D3,Keuangan,Senior Staf,Bandung,2,PKWT,6500000,2250000,3.5,4,Tidak
+9943012490,Zahra Utami,P,29,S1,Operasional,Staf,Semarang,4,Tetap,4700000,1400000,3.7,4,Tidak
+9964712937,Nadia Wibowo,P,34,SMA/SMK,TI,Senior Staf,Jakarta,9,Tetap,8600000,1800000,3.0,13,Tidak
+9994729838,Salsa Simanjuntak,P,40,S1,Keuangan,Supervisor,Jakarta,5,Tetap,12600000,1750000,3.5,1,Tidak
+9986183732,Bunga Lubis,P,38,S2,Operasional,Supervisor,Bandung,4,Tetap,9700000,1800000,2.8,3,Tidak
+9972630165,Made Hutapea,L,34,S1,TI,Staf,Bandung,3,Tetap,5600000,1200000,3.1,7,Tidak
+9977574308,Gita Purnama,P,36,S2,Operasional,Supervisor,Balikpapan,11,Tetap,12900000,3050000,3.1,8,Tidak
+9919935783,Nadia Utami,P,25,SMA/SMK,Operasional,Senior Staf,Jakarta,2,Tetap,7800000,2400000,3.5,0,Tidak
+9940609368,Jihan Saputra,P,26,S1,Pemasaran,Staf,Bandung,2,Tetap,4200000,850000,3.6,1,Tidak
+9906113800,Arief Situmorang,L,40,SMA/SMK,SDM,Senior Staf,Medan,3,Tetap,7300000,1250000,3.2,2,Tidak
+9962646300,Bayu Kusuma,L,28,S1,Operasional,Staf,Bandung,3,Tetap,5200000,1300000,2.6,2,Ya
+9952477827,Tiara Wibowo,P,36,S1,Penjualan,Senior Staf,Bandung,9,Tetap,7700000,2400000,2.5,3,Tidak
+9938678908,Citra Rahman,P,34,S2,TI,Staf,Jakarta,3,Tetap,5700000,1150000,3.3,1,Tidak
+9979857983,Ayu Lubis,P,21,D3,Operasional,Staf,Jakarta,0,PKWT,4900000,1500000,3.7,2,Ya
+9919366548,Rina Simanjuntak,P,41,S1,Operasional,Supervisor,Jakarta,17,Tetap,13400000,4050000,3.5,2,Tidak
+9913129720,Hendra Setiawan,L,26,S1,Hukum,Staf,Bandung,2,Tetap,5300000,950000,4.1,0,Tidak
+9949597278,Bunga Suryadi,P,40,S1,TI,Manajer,Bandung,13,Tetap,18100000,5300000,3.7,2,Tidak
+9912150488,Eka Kusuma,P,41,S1,TI,Senior Staf,Jayapura,6,Tetap,8300000,1150000,3.0,1,Tidak
+9969740444,Nurul Santoso,P,34,S1,Hukum,Senior Staf,Bandung,5,Tetap,8500000,1200000,3.3,5,Tidak
+9936551602,Hendra Kusuma,L,48,S1,Operasional,Senior Staf,Surabaya,6,Tetap,6400000,1050000,2.7,3,Tidak
+9962408934,Jihan Simanjuntak,P,27,S1,Penjualan,Staf,Makassar,1,PKWT,4700000,800000,2.8,4,Tidak
+9901335323,Mega Tambunan,P,42,S2,Penjualan,Supervisor,Jayapura,4,PKWT,10600000,3350000,3.2,1,Tidak
+9931816365,Salsa Situmorang,P,24,SMA/SMK,Penjualan,Staf,Bandung,1,PKWT,4600000,1400000,3.1,1,Tidak
+9916865350,Arief Siregar,L,24,S1,Pemasaran,Manajer,Makassar,1,PKWT,13600000,2550000,2.4,0,Tidak
+9931730652,Made Purnama,L,23,S2,Pemasaran,Senior Staf,Balikpapan,1,Tetap,8100000,1400000,2.8,1,Tidak
+9918406593,Maya Situmorang,P,44,SMA/SMK,Keuangan,Manajer,Bandung,19,Tetap,17500000,2950000,4.0,7,Tidak
+9982054104,Kartika Utami,P,27,S1,TI,Staf,Jakarta,3,Tetap,5700000,1550000,3.3,6,Tidak
+9971210402,Ilham Siregar,L,43,S1,Penjualan,Supervisor,Bandung,19,Tetap,12400000,2300000,3.6,1,Tidak
+9914705684,Hafiz Siregar,L,32,SMA/SMK,Operasional,Staf,Balikpapan,7,Tetap,5800000,750000,2.6,4,Tidak
+9997051442,Sandi Saputra,L,32,S1,TI,Staf,Bandung,7,Tetap,5100000,1400000,2.1,8,Tidak
+9909627825,Oki Wibowo,L,46,D3,TI,Senior Staf,Jakarta,6,Tetap,8500000,2750000,3.1,13,Tidak
+9929168407,Fitri Siregar,P,35,S2,Operasional,Supervisor,Bandung,8,Tetap,8400000,2750000,3.4,2,Ya
+9960447407,Yusuf Purnama,L,33,S1,SDM,Senior Staf,Jakarta,10,Tetap,8400000,2750000,2.5,2,Tidak
+9921335649,Faisal Syahputra,L,31,D3,Pemasaran,Senior Staf,Semarang,4,Tetap,5800000,1300000,3.4,0,Tidak
+9956740819,Budi Wijaya,L,37,SMA/SMK,Penjualan,Staf,Jakarta,9,Tetap,5000000,600000,3.2,2,Tidak
+9920761611,Intan Wibowo,P,34,S1,Operasional,Staf,Jakarta,4,Tetap,5300000,1800000,3.6,4,Tidak
+9969330964,Rizky Sembiring,L,41,S1,Penjualan,Supervisor,Jakarta,9,Tetap,14100000,3450000,2.5,1,Tidak
+9925017291,Teguh Hidayat,L,30,SMA/SMK,TI,Senior Staf,Jakarta,3,Tetap,8500000,1700000,3.1,3,Tidak
+9922180297,Teguh Sembiring,L,46,D3,Pemasaran,Senior Staf,Bandung,12,Tetap,7100000,1450000,2.6,1,Tidak
+9922182411,Wahyu Tambunan,L,33,S1,Keuangan,Supervisor,Jakarta,9,Tetap,11900000,3350000,3.8,3,Tidak
+9950006479,Made Kurniawan,L,36,S1,Operasional,Senior Staf,Surabaya,8,Tetap,7300000,1150000,2.7,1,Tidak
+9940367728,Bunga Saputra,P,33,S2,Keuangan,Supervisor,Balikpapan,5,Tetap,9900000,2900000,2.9,4,Tidak
+9909028534,Krisna Wibowo,L,26,SMA/SMK,Pemasaran,Staf,Semarang,1,PKWT,4200000,1150000,3.2,5,Tidak
+9958199561,Fajar Suryadi,L,35,D3,Operasional,Supervisor,Jayapura,11,Tetap,12200000,1300000,2.7,1,Tidak
+9955059801,Maya Nasution,P,25,SMA/SMK,TI,Supervisor,Makassar,1,PKWT,11900000,1800000,3.0,1,Tidak
+9973725589,Mega Rahayu,P,54,S1,Keuangan,Supervisor,Surabaya,22,Tetap,12000000,3600000,3.8,1,Tidak
+9918475315,Taufik Wijaya,L,38,S1,Keuangan,Staf,Jakarta,10,Tetap,6100000,1450000,2.8,5,Tidak
+9912344518,Bayu Pratama,L,21,S2,Pemasaran,Senior Staf,Bandung,0,Tetap,6600000,1600000,2.9,7,Tidak
+9997844535,Sari Nasution,P,51,S1,Operasional,Staf,Semarang,8,Tetap,5500000,1650000,3.0,2,Tidak
+9993420110,Zahra Kusuma,P,21,S2,Hukum,Supervisor,Jakarta,0,Tetap,15100000,2850000,2.9,5,Tidak
+9929249434,Tika Situmorang,P,31,D3,Keuangan,Senior Staf,Bandung,8,Tetap,7600000,1200000,2.9,1,Tidak
+9916807553,Sari Hutapea,P,41,S2,Operasional,Senior Staf,Surabaya,6,Tetap,9100000,1100000,3.3,2,Tidak
+9911610093,Yuni Setiawan,P,21,S1,Keuangan,Staf,Bandung,0,PKWT,5100000,1100000,2.9,1,Ya
+9934412982,Eko Saputra,L,26,S1,Operasional,Senior Staf,Surabaya,3,Tetap,7100000,900000,3.0,1,Tidak
+9997024652,Bayu Hidayat,L,30,D3,Riset,Senior Staf,Makassar,2,Tetap,7100000,1350000,2.8,5,Tidak
+9942496267,Eka Siregar,P,33,S2,TI,Senior Staf,Bandung,8,Tetap,7900000,2650000,3.6,4,Tidak
+9927851546,Fajar Setiawan,L,34,S1,Penjualan,Senior Staf,Bandung,4,Tetap,6500000,1650000,2.3,3,Ya
+9972299746,Wahyu Santoso,L,52,S1,SDM,Supervisor,Bandung,21,Tetap,9300000,3250000,2.8,7,Tidak
+9973045639,Ilham Pratama,L,24,SMA/SMK,Operasional,Senior Staf,Jakarta,1,PKWT,9900000,2750000,3.1,3,Tidak
+9948569377,Nanda Kurniawan,L,33,S1,Penjualan,Manajer,Bandung,5,Tetap,16800000,2450000,3.1,1,Tidak
+9952683918,Irfan Suryadi,L,25,S1,Penjualan,Senior Staf,Jakarta,2,Tetap,7800000,1650000,3.4,4,Ya
+9998798640,Gilang Purnama,L,30,S1,Penjualan,Senior Staf,Semarang,3,Tetap,5500000,1600000,2.4,4,Tidak
+9984371154,Tiara Ramadhan,P,31,SMA/SMK,Penjualan,Senior Staf,Makassar,8,Tetap,8100000,2050000,3.7,8,Tidak
+9918428156,Okta Suryadi,P,40,S1,Operasional,Senior Staf,Jakarta,9,PKWT,8400000,2950000,3.7,5,Tidak
+9997060322,Nanda Nugroho,L,31,S2,Operasional,Staf,Semarang,3,Tetap,4900000,1550000,4.0,2,Tidak
+9950345083,Putra Suryadi,L,26,S2,Keuangan,Senior Staf,Medan,1,PKWT,6800000,900000,2.7,2,Tidak
+9988515452,Yusuf Rahman,L,44,D3,Operasional,Supervisor,Jakarta,13,Tetap,14900000,4250000,3.9,1,Tidak
+9991423444,Zaki Nugroho,L,32,S1,Pemasaran,Senior Staf,Bandung,7,Tetap,7600000,2500000,1.7,0,Tidak
+9969785827,Joko Lubis,L,42,S1,Penjualan,Staf,Jakarta,5,Tetap,5600000,1100000,2.9,3,Tidak
+9942482497,Salsa Kusuma,P,43,S1,SDM,Supervisor,Semarang,8,Tetap,10100000,1500000,3.6,6,Tidak
+9975327812,Lutfi Lubis,L,40,D3,Penjualan,Senior Staf,Bandung,11,Tetap,6500000,700000,3.4,1,Tidak
+9996627698,Fajar Wibowo,L,27,S1,TI,Staf,Bandung,1,PKWT,4600000,650000,3.5,1,Tidak
+9933066569,Jihan Simanjuntak,P,30,S1,Operasional,Supervisor,Jakarta,3,Tetap,11200000,3300000,2.8,2,Tidak
+9953475243,Eka Lestari,P,28,S1,Keuangan,Staf,Jakarta,1,PKWT,5200000,700000,4.0,3,Tidak
+9907290136,Rina Lestari,P,21,S2,Operasional,Manajer,Bandung,0,Tetap,13400000,2450000,4.4,2,Tidak
+9909657645,Irfan Simanjuntak,L,38,S1,Operasional,Senior Staf,Bandung,3,Tetap,5700000,1100000,3.2,3,Tidak
+9948687592,Krisna Syahputra,L,42,D3,Penjualan,Senior Staf,Jakarta,6,Tetap,9300000,1200000,3.8,1,Ya
+9920777132,Yuni Sembiring,P,22,S1,Operasional,Staf,Bandung,0,PKWT,4000000,700000,3.1,4,Tidak
+9956240959,Irfan Setiawan,L,36,S1,Penjualan,Senior Staf,Bandung,4,Tetap,6800000,950000,1.8,1,Tidak
+9962405971,Hendra Maulana,L,26,D3,Operasional,Senior Staf,Bandung,2,Tetap,5700000,1850000,3.3,0,Tidak
+9962340007,Eka Hakim,P,33,S2,SDM,Supervisor,Bandung,9,Tetap,10200000,2550000,2.9,1,Tidak
+9969655549,Arief Kusuma,L,25,S1,Hukum,Senior Staf,Bandung,1,PKWT,7400000,1250000,3.4,1,Tidak
+9981164171,Cahyo Permana,L,36,SMA/SMK,Riset,Staf,Jakarta,9,Tetap,5600000,1350000,2.9,6,Tidak
+9967247179,Dimas Pratama,L,33,S1,Penjualan,Staf,Surabaya,4,PKWT,4300000,600000,3.1,3,Tidak
+9913556301,Yuni Maulana,P,33,S1,TI,Senior Staf,Jakarta,4,Tetap,9700000,2400000,2.6,6,Tidak
+9997031171,Rizky Simanjuntak,L,34,D3,Penjualan,Supervisor,Bandung,9,Tetap,11000000,1450000,3.5,3,Tidak
+9951191455,Jihan Situmorang,P,32,S1,Operasional,Supervisor,Jakarta,8,Tetap,14100000,1900000,3.6,6,Tidak
+9924288436,Irfan Ramadhan,L,33,S1,TI,Senior Staf,Balikpapan,8,PKWT,8000000,1900000,3.8,3,Tidak
+9966804037,Tika Hutapea,P,33,S1,Operasional,Manajer,Jakarta,9,Tetap,17800000,3750000,3.3,2,Tidak
+9907184916,Joko Kurniawan,L,37,D3,Operasional,Senior Staf,Bandung,8,Tetap,6600000,700000,3.0,3,Ya
+9996320744,Zaki Hutapea,L,37,S1,Operasional,Senior Staf,Jakarta,6,Tetap,8800000,2100000,4.6,5,Tidak
+9901597006,Yusuf Syahputra,L,22,S1,TI,Senior Staf,Semarang,0,PKWT,7900000,2700000,2.6,2,Tidak
+9979438996,Yoga Situmorang,L,32,D3,Penjualan,Staf,Jakarta,6,Tetap,6700000,2100000,3.7,4,Tidak
+9908111059,Tiara Saputra,P,39,SMA/SMK,Operasional,Staf,Semarang,7,Tetap,5400000,1400000,4.0,1,Tidak
+9981263074,Hendra Firmansyah,L,36,D3,Keuangan,Staf,Jakarta,10,PKWT,5600000,1000000,2.3,5,Tidak
+9993525068,Zaki Lestari,L,35,S1,TI,Senior Staf,Balikpapan,7,Tetap,7700000,1700000,3.4,2,Tidak
+9995439352,Krisna Lubis,L,29,S1,Penjualan,Senior Staf,Jakarta,6,Tetap,9400000,3250000,3.5,3,Tidak
+9925451993,Gita Anggraini,P,31,D3,SDM,Staf,Jakarta,4,PKWT,5200000,1400000,3.4,2,Tidak
+9962190302,Anisa Situmorang,P,38,D3,TI,Staf,Jakarta,5,Tetap,6800000,1350000,3.4,4,Ya
+9948763264,Ayu Suryadi,P,23,S1,Penjualan,Staf,Bandung,0,PKWT,4600000,1150000,3.1,1,Tidak
+9906973355,Rizky Ramadhan,L,30,S1,Keuangan,Senior Staf,Surabaya,2,Tetap,6800000,1850000,3.7,9,Tidak
+9974243734,Dedi Anggraini,L,23,D3,Pemasaran,Senior Staf,Jakarta,1,Tetap,7800000,1400000,3.0,4,Tidak
+9997401765,Sandi Utami,L,24,D3,TI,Supervisor,Jakarta,1,PKWT,14900000,1650000,3.5,3,Ya
+9994377274,Tiara Rahman,P,34,S1,Penjualan,Supervisor,Jakarta,9,PKWT,11900000,3500000,4.1,2,Tidak
+9976902570,Kartika Utami,P,35,S1,Riset,Staf,Surabaya,3,Tetap,4500000,1050000,3.2,2,Tidak
+9950786948,Yoga Nasution,L,32,S1,Operasional,Supervisor,Semarang,3,Tetap,11300000,2150000,4.6,4,Ya
+9944190755,Bayu Utami,L,43,S1,SDM,Senior Staf,Medan,14,Tetap,8100000,2750000,3.5,4,Tidak
+9958927652,Yuni Permana,P,37,S1,Operasional,Senior Staf,Semarang,7,Tetap,7200000,2350000,2.9,6,Tidak
+9938752701,Lestari Situmorang,P,44,S1,Penjualan,Staf,Surabaya,6,Tetap,4900000,1550000,3.9,7,Tidak
+9900939903,Eka Tambunan,P,28,SMA/SMK,SDM,Senior Staf,Bandung,3,PKWT,6800000,1850000,3.0,7,Tidak
+9930300349,Fajar Saputra,L,47,S1,Riset,Manajer,Bandung,14,Tetap,17000000,3400000,2.8,3,Tidak
+9916409131,Hana Siregar,P,28,S2,TI,Supervisor,Jakarta,4,Tetap,12700000,2300000,2.9,1,Tidak
+9916513525,Ratna Gunawan,P,25,S1,Operasional,Staf,Bandung,2,Tetap,4800000,850000,3.7,2,Tidak
+9915884829,Teguh Sembiring,L,42,S1,TI,Senior Manajer,Jakarta,14,Tetap,34400000,11000000,2.6,3,Tidak
+9956024285,Ayu Rahman,P,41,S2,SDM,Supervisor,Bandung,16,Tetap,13200000,2750000,4.4,1,Tidak
+9955653133,Bunga Situmorang,P,24,S1,SDM,Senior Staf,Semarang,0,Tetap,6600000,1000000,3.3,8,Tidak
+9935855349,Dedi Utami,L,27,S1,Operasional,Senior Staf,Jakarta,1,PKWT,7600000,2150000,4.4,0,Ya
+9985660883,Bayu Saputra,L,41,S1,Operasional,Staf,Makassar,7,Tetap,6000000,750000,2.9,4,Tidak
+9931914382,Zaki Situmorang,L,31,S2,Operasional,Senior Staf,Jakarta,4,PKWT,8400000,1500000,3.5,2,Ya
+9927360199,Sari Nugroho,P,35,D3,Operasional,Senior Staf,Jakarta,4,Tetap,6200000,1750000,3.9,4,Tidak
+9977669767,Nanda Sembiring,L,38,S1,Penjualan,Supervisor,Bandung,14,Tetap,10000000,1450000,2.2,1,Ya
+9910728853,Rizky Syahputra,L,30,S1,Pemasaran,Supervisor,Jakarta,7,PKWT,10800000,2650000,3.9,3,Tidak
+9974084251,Krisna Pratama,L,32,S1,Penjualan,Senior Staf,Bandung,2,Tetap,6300000,1150000,3.1,13,Tidak
+9912228544,Fajar Nasution,L,27,S2,Riset,Senior Staf,Medan,3,PKWT,6300000,1400000,3.0,1,Ya
+9904207330,Faisal Santoso,L,36,S1,Riset,Senior Staf,Jakarta,9,Tetap,9800000,2700000,3.1,1,Tidak
+9933235911,Cahyo Permana,L,29,S1,Penjualan,Senior Staf,Bandung,5,Tetap,8800000,1750000,3.0,7,Ya
+9921339978,Rizky Maulana,L,26,S1,Pemasaran,Staf,Bandung,4,Tetap,4200000,1450000,2.7,3,Tidak
+9989123697,Hafiz Ramadhan,L,43,S1,Keuangan,Senior Staf,Surabaya,17,Tetap,8900000,2050000,3.2,2,Tidak
+9913965996,Ratna Purnama,P,48,S1,Pemasaran,Supervisor,Jakarta,20,Tetap,13700000,2450000,4.1,2,Tidak
+9916481423,Laras Santoso,P,29,S1,Operasional,Staf,Jakarta,1,Tetap,5700000,1400000,3.4,0,Tidak
+9946465601,Wahyu Hidayat,L,22,D3,SDM,Senior Staf,Bandung,0,Tetap,6800000,1950000,4.2,1,Tidak
+9907788225,Zahra Nugroho,P,39,S2,SDM,Senior Staf,Bandung,4,Tetap,7300000,2400000,3.0,2,Tidak
+9995510357,Tiara Pratama,P,31,S1,Operasional,Senior Staf,Jakarta,7,Tetap,8000000,2500000,3.1,8,Tidak
+9945644807,Krisna Gunawan,L,25,SMA/SMK,TI,Staf,Surabaya,1,PKWT,6100000,1100000,4.0,2,Tidak
+9997291964,Intan Nasution,P,32,S1,Pemasaran,Staf,Jakarta,9,Tetap,6000000,1650000,3.1,2,Tidak
+9920197724,Agus Rahman,L,42,S2,Keuangan,Staf,Jakarta,7,Tetap,4400000,450000,3.6,3,Tidak
+9983589114,Indah Pratama,P,39,S1,Pemasaran,Supervisor,Jakarta,11,Tetap,12400000,1750000,3.7,3,Tidak
+9926820237,Eka Setiawan,P,42,S1,Penjualan,Senior Staf,Bandung,5,Tetap,7800000,1950000,3.2,5,Tidak
+9977456350,Rangga Sembiring,L,40,SMA/SMK,SDM,Supervisor,Bandung,10,Tetap,10600000,1300000,3.7,5,Tidak
+9988920800,Bayu Hakim,L,38,S1,Pemasaran,Senior Staf,Jakarta,12,Tetap,10600000,1900000,2.8,7,Tidak
+9976376259,Putra Gunawan,L,43,S1,Operasional,Senior Staf,Jakarta,6,Tetap,8500000,1450000,3.3,2,Tidak
+9985078952,Dedi Lestari,L,29,S2,SDM,Senior Staf,Surabaya,4,Tetap,6400000,2050000,2.9,5,Tidak
+9922873605,Tiara Hutapea,P,36,D3,Hukum,Supervisor,Bandung,6,PKWT,12900000,2900000,3.8,3,Ya
+9942161903,Eka Hakim,P,37,SMA/SMK,Keuangan,Supervisor,Jakarta,11,Tetap,11800000,1800000,3.7,2,Tidak
+9939817912,Nurul Siregar,P,44,S1,Penjualan,Senior Manajer,Jakarta,14,PKWT,26400000,8350000,3.6,7,Tidak
+9979576507,Tiara Hakim,P,32,S1,Operasional,Staf,Bandung,2,Tetap,3700000,450000,3.0,2,Tidak
+9931299052,Zahra Gunawan,P,43,SMA/SMK,Penjualan,Senior Staf,Medan,10,PKWT,7300000,2450000,2.8,4,Tidak
+9915909788,Cahyo Pratama,L,28,SMA/SMK,SDM,Senior Staf,Jakarta,2,Tetap,7200000,1850000,3.1,2,Tidak
+9966085561,Gilang Syahputra,L,37,SMA/SMK,Keuangan,Staf,Jakarta,7,PKWT,5700000,700000,2.4,1,Ya
+9904901046,Zaki Simanjuntak,L,27,S1,TI,Staf,Surabaya,2,PKWT,4600000,1200000,3.5,2,Ya
+9988854874,Ayu Suryadi,P,35,S2,SDM,Manajer,Semarang,12,Tetap,13900000,3550000,3.5,2,Tidak
+9903026432,Zaki Santoso,L,34,S2,Penjualan,Staf,Bandung,3,Tetap,5000000,800000,3.3,3,Tidak
+9901140027,Krisna Permana,L,40,SMA/SMK,Riset,Senior Staf,Jakarta,8,Tetap,8900000,1150000,2.6,5,Tidak
+9905065495,Putri Utami,P,32,S2,Operasional,Senior Staf,Jakarta,7,Tetap,6700000,2250000,3.6,2,Tidak
+9985067522,Hendra Ramadhan,L,36,S1,Penjualan,Staf,Jakarta,7,Tetap,5900000,600000,3.2,0,Tidak
+9902138389,Oki Syahputra,L,41,S1,Operasional,Senior Staf,Jakarta,10,Tetap,7200000,1950000,3.0,2,Tidak
+9925665894,Wulan Nasution,P,42,S1,Pemasaran,Senior Staf,Balikpapan,15,Tetap,10000000,1350000,3.7,4,Tidak
+9919298632,Nanda Kusuma,L,46,S2,Penjualan,Senior Manajer,Jakarta,15,Tetap,32600000,6350000,2.9,4,Tidak
+9991702984,Fajar Saputra,L,36,S1,Penjualan,Staf,Bandung,3,Tetap,4500000,550000,3.9,1,Tidak
+9989169392,Yuni Ramadhan,P,24,S1,Penjualan,Senior Staf,Jakarta,1,Tetap,6800000,1900000,3.8,1,Tidak
+9988115914,Vina Kusuma,P,45,D3,Operasional,Manajer,Semarang,18,Tetap,17200000,3250000,2.6,1,Tidak
+9929582606,Sari Utami,P,33,S1,Penjualan,Staf,Bandung,4,Tetap,5000000,800000,2.8,1,Tidak
+9966618307,Joko Gunawan,L,39,S1,TI,Staf,Bandung,8,Tetap,5200000,600000,3.0,3,Tidak
+9986651235,Nadia Suryadi,P,33,S1,Penjualan,Staf,Semarang,7,Tetap,5000000,950000,2.9,1,Tidak
+9912554576,Hafiz Situmorang,L,23,S1,Riset,Staf,Medan,1,PKWT,4200000,1050000,2.9,3,Tidak
+9952021311,Sari Ramadhan,P,26,S2,Operasional,Supervisor,Bandung,2,Tetap,10300000,3500000,2.9,1,Tidak
+9953326775,Sandi Hutapea,L,24,S2,Operasional,Senior Staf,Bandung,1,PKWT,6300000,1250000,3.9,0,Tidak
+9927028102,Dewi Purnama,P,41,S1,Pemasaran,Senior Staf,Jakarta,9,Tetap,8400000,1100000,4.3,4,Tidak
+9977024749,Putri Nasution,P,30,S1,Pemasaran,Supervisor,Jakarta,2,Tetap,12600000,1900000,4.2,11,Tidak
+9907227761,Hendra Wijaya,L,36,S2,SDM,Senior Staf,Jayapura,7,Tetap,7500000,1750000,3.4,0,Tidak
+9919147028,Kartika Gunawan,P,35,S1,Operasional,Senior Staf,Bandung,2,Tetap,9100000,2850000,3.5,10,Tidak
+9909938534,Rangga Setiawan,L,35,S2,Penjualan,Staf,Medan,6,Tetap,4400000,1350000,3.5,5,Tidak
+9975369316,Okta Permana,P,31,S1,TI,Supervisor,Jakarta,6,Tetap,11800000,3850000,4.9,1,Tidak
+9946657600,Fajar Hutapea,L,37,S1,TI,Senior Staf,Bandung,4,Tetap,7700000,2150000,3.5,1,Tidak
+9948839945,Krisna Purnama,L,50,S1,TI,Supervisor,Surabaya,18,Tetap,14300000,4350000,2.4,1,Tidak
+9992108092,Hendra Rahayu,L,38,S2,Operasional,Supervisor,Surabaya,7,Tetap,9600000,1200000,3.8,1,Tidak
+9928367146,Bunga Nugroho,P,32,S1,Penjualan,Senior Staf,Jakarta,7,Tetap,9500000,1050000,3.5,3,Tidak
+9925637677,Rangga Suryadi,L,38,S2,Operasional,Supervisor,Bandung,13,Tetap,13300000,3900000,2.5,2,Tidak
+9998977385,Yusuf Anggraini,L,33,S1,Operasional,Supervisor,Jakarta,4,Tetap,10600000,3050000,3.1,0,Tidak
+9970526519,Dewi Syahputra,P,29,SMA/SMK,Operasional,Staf,Bandung,2,Tetap,5300000,1450000,4.0,2,Tidak
+9924440567,Hendra Kurniawan,L,30,SMA/SMK,Penjualan,Staf,Bandung,5,Tetap,4700000,1400000,3.3,4,Ya
+9910789903,Citra Setiawan,P,33,S1,Hukum,Supervisor,Bandung,2,Tetap,8400000,1500000,3.6,2,Tidak
+9960397572,Cahyo Maulana,L,35,SMA/SMK,SDM,Staf,Jakarta,6,Tetap,5400000,1550000,4.5,8,Tidak
+9983242939,Sandi Nasution,L,35,S1,Pemasaran,Senior Staf,Bandung,9,Tetap,7800000,800000,3.2,0,Tidak
+9911130340,Indah Simanjuntak,P,42,S1,Keuangan,Senior Staf,Bandung,5,Tetap,7400000,1800000,4.0,1,Tidak
+9984741208,Wahyu Pratama,L,35,SMA/SMK,Operasional,Supervisor,Bandung,11,Tetap,12300000,4200000,3.1,1,Tidak
+9976369806,Hafiz Nugroho,L,25,S1,Penjualan,Staf,Surabaya,3,Tetap,5200000,1100000,2.8,2,Tidak
+9990177721,Taufik Ramadhan,L,32,SMA/SMK,Riset,Staf,Bandung,9,Tetap,5200000,1300000,3.1,1,Tidak
+9988231940,Dewi Tambunan,P,29,D3,Operasional,Senior Staf,Jakarta,4,Tetap,7600000,2000000,3.2,3,Tidak
+9994763680,Krisna Sembiring,L,39,S1,Keuangan,Senior Staf,Jakarta,12,Tetap,7400000,1650000,2.9,7,Tidak
+9936380213,Umar Sembiring,L,32,SMA/SMK,Keuangan,Senior Staf,Jakarta,4,Tetap,8400000,1100000,3.3,2,Tidak
+9953368680,Tiara Tambunan,P,29,S1,Keuangan,Staf,Jakarta,4,Tetap,5500000,1600000,2.9,1,Tidak
+9908156826,Nadia Santoso,P,37,S1,Hukum,Senior Staf,Makassar,4,Tetap,7400000,2250000,3.5,0,Tidak
+9950335628,Arief Lestari,L,35,S1,Keuangan,Staf,Surabaya,8,PKWT,6200000,2150000,2.6,6,Tidak
+9931527884,Citra Siregar,P,41,S1,Pemasaran,Manajer,Jakarta,6,Tetap,18700000,5100000,3.6,7,Tidak
+9946727028,Fitri Lestari,P,43,S1,Penjualan,Senior Staf,Jakarta,15,Tetap,7800000,2500000,2.4,3,Tidak
+9976423319,Citra Lestari,P,30,S1,Operasional,Staf,Surabaya,2,Tetap,5700000,1050000,3.6,18,Tidak
+9948689975,Vina Hutapea,P,36,S2,Operasional,Manajer,Bandung,12,Tetap,16000000,5550000,2.6,1,Tidak
+9934206982,Gilang Rahman,L,21,S2,Operasional,Supervisor,Semarang,0,Tetap,9300000,1150000,4.3,3,Tidak
+9994151142,Joko Lubis,L,38,S1,Riset,Staf,Balikpapan,14,Tetap,4800000,1350000,2.8,1,Tidak
+9927713061,Citra Rahman,P,49,S1,Riset,Senior Staf,Semarang,9,Tetap,7300000,1800000,3.1,9,Ya
+9976146255,Salsa Lestari,P,36,S2,Penjualan,Senior Staf,Semarang,7,Tetap,8500000,2700000,2.9,7,Tidak
+9952816702,Dewi Rahayu,P,31,S2,Pemasaran,Supervisor,Jakarta,3,Tetap,10200000,3350000,3.4,4,Tidak
+9968833776,Vina Sembiring,P,34,SMA/SMK,Penjualan,Supervisor,Jakarta,7,Tetap,9000000,2200000,3.2,8,Tidak
+9959632308,Anisa Wibowo,P,45,D3,Operasional,Staf,Surabaya,15,Tetap,6700000,1100000,3.1,8,Tidak
+9953312403,Agus Utami,L,35,S1,TI,Senior Staf,Jakarta,9,Tetap,10800000,2500000,2.6,9,Tidak
+9948335608,Irfan Kusuma,L,33,S1,Riset,Staf,Bandung,2,Tetap,5400000,1600000,3.3,2,Tidak
+9982643080,Taufik Hakim,L,35,S1,Operasional,Staf,Bandung,5,Tetap,4300000,900000,4.2,7,Tidak
+9976891724,Maya Setiawan,P,36,S2,Operasional,Senior Staf,Surabaya,6,PKWT,7000000,1900000,2.8,4,Tidak
+9976278985,Fajar Situmorang,L,35,S2,Penjualan,Manajer,Semarang,6,Tetap,19100000,6100000,3.5,13,Tidak
+9922034516,Dedi Wijaya,L,29,SMA/SMK,SDM,Staf,Surabaya,6,PKWT,4200000,700000,3.2,0,Tidak
+9956672513,Putra Permana,L,30,S1,TI,Senior Staf,Bandung,6,Tetap,8400000,2900000,2.2,1,Tidak
+9974139329,Irfan Sembiring,L,32,S1,Operasional,Senior Staf,Jakarta,8,Tetap,8400000,2050000,4.6,0,Tidak
+9993445471,Krisna Pratama,L,21,D3,Riset,Staf,Surabaya,0,PKWT,5400000,1800000,3.3,3,Tidak
+9979895680,Hafiz Wibowo,L,39,S1,SDM,Senior Staf,Bandung,11,Tetap,7200000,2400000,2.7,2,Tidak
+9969702179,Ratna Hakim,P,37,S2,Keuangan,Supervisor,Bandung,5,Tetap,10200000,1600000,2.9,1,Tidak
+9912520169,Nurul Hidayat,P,39,D3,Operasional,Staf,Jakarta,4,Tetap,6000000,1150000,2.6,1,Tidak
+9955772344,Intan Hidayat,P,44,S1,Keuangan,Supervisor,Jakarta,10,Tetap,14100000,3750000,3.9,1,Tidak
+9957729427,Cahyo Simanjuntak,L,31,S1,Pemasaran,Supervisor,Medan,5,Tetap,10000000,2000000,2.7,6,Tidak
+9918802035,Krisna Hutapea,L,41,SMA/SMK,Penjualan,Senior Staf,Bandung,8,Tetap,8300000,1800000,3.7,0,Tidak
+9980330871,Joko Suryadi,L,42,S1,Keuangan,Manajer,Semarang,16,Tetap,16000000,3200000,3.5,3,Tidak
+9962174472,Bayu Hakim,L,35,D3,Keuangan,Senior Staf,Jakarta,11,Tetap,6900000,2200000,2.9,6,Tidak
+9917746556,Arief Hakim,L,40,SMA/SMK,Operasional,Supervisor,Makassar,3,Tetap,10000000,2700000,3.9,7,Tidak
+9971348216,Arief Hutapea,L,23,S2,Operasional,Senior Staf,Jakarta,1,Tetap,7700000,2100000,4.1,3,Tidak
+9926719026,Sari Situmorang,P,40,D3,Operasional,Senior Staf,Jakarta,3,Tetap,7400000,1450000,2.4,2,Tidak
+9982716877,Vina Suryadi,P,47,D3,TI,Manajer,Bandung,14,Tetap,20700000,3600000,4.1,3,Tidak
+9989991419,Umar Wijaya,L,30,S2,Pemasaran,Supervisor,Jakarta,2,Tetap,13700000,2650000,3.7,3,Tidak
+9970336419,Hana Utami,P,31,SMA/SMK,TI,Staf,Jakarta,4,Tetap,5500000,1750000,5.0,3,Tidak
+9915542433,Dewi Syahputra,P,41,S1,Pemasaran,Staf,Medan,4,PKWT,4200000,900000,3.7,1,Tidak
+9950292479,Sandi Hakim,L,45,D3,TI,Manajer,Surabaya,20,Tetap,19700000,3450000,4.4,1,Tidak
+9931164594,Fajar Rahayu,L,38,S2,Operasional,Senior Staf,Jakarta,3,Tetap,7700000,2600000,3.7,2,Tidak
+9932561131,Rangga Nasution,L,36,S1,Operasional,Supervisor,Surabaya,11,PKWT,10600000,3550000,3.4,1,Tidak
+9906271363,Made Firmansyah,L,48,S1,Operasional,Manajer,Surabaya,22,Tetap,17600000,2800000,2.9,3,Tidak
+9926050491,Taufik Santoso,L,26,S1,Pemasaran,Supervisor,Bandung,2,Tetap,10600000,1950000,2.7,3,Tidak
+9983678897,Umar Wijaya,L,32,S1,TI,Manajer,Jakarta,9,Tetap,20900000,6400000,3.5,3,Tidak
+9922686556,Fitri Kurniawan,P,31,SMA/SMK,SDM,Senior Staf,Makassar,7,Tetap,7100000,1250000,3.2,11,Tidak
+9998335345,Zahra Saputra,P,28,SMA/SMK,Penjualan,Senior Staf,Surabaya,4,Tetap,9400000,2050000,4.3,5,Tidak
+9992775202,Cahyo Nasution,L,34,SMA/SMK,Operasional,Supervisor,Jakarta,9,Tetap,12500000,4200000,4.0,12,Tidak
+9962197809,Bunga Siregar,P,36,SMA/SMK,Keuangan,Staf,Bandung,9,Tetap,4100000,1350000,2.7,4,Tidak
+9976724139,Rangga Hidayat,L,28,S1,Pemasaran,Staf,Balikpapan,2,Tetap,4700000,950000,2.8,2,Tidak
+9945625438,Hafiz Firmansyah,L,21,S2,SDM,Supervisor,Surabaya,0,PKWT,9400000,3300000,3.2,3,Tidak
+9901643448,Dedi Santoso,L,34,S1,Operasional,Senior Staf,Jakarta,7,Tetap,7500000,1650000,3.5,1,Tidak
+9943797386,Wahyu Syahputra,L,32,S1,Pemasaran,Staf,Bandung,8,Tetap,5000000,1050000,2.3,4,Tidak
+9916351180,Ilham Pratama,L,37,S1,Penjualan,Supervisor,Surabaya,7,Tetap,11000000,1550000,2.8,2,Tidak
+9980573098,Yoga Maulana,L,48,S2,Hukum,Supervisor,Bandung,13,Tetap,12900000,2900000,3.0,4,Tidak
+9982843262,Salsa Firmansyah,P,32,S2,Penjualan,Senior Staf,Surabaya,7,Tetap,8500000,1500000,3.6,6,Tidak
+9961177985,Putra Lubis,L,47,S1,Pemasaran,Supervisor,Semarang,8,Tetap,12900000,4400000,2.5,1,Ya
+9915460522,Dimas Purnama,L,44,S1,Penjualan,Manajer,Bandung,14,Tetap,20500000,4900000,3.2,2,Tidak
+9989364855,Arief Nasution,L,51,S2,TI,Manajer,Bandung,25,Tetap,22400000,5750000,2.3,2,Tidak
+9928815531,Fitri Hakim,P,25,D3,TI,Senior Staf,Bandung,2,Tetap,7900000,2350000,3.7,1,Tidak
+9953447960,Hendra Setiawan,L,34,SMA/SMK,Penjualan,Senior Staf,Makassar,6,Tetap,7900000,2450000,3.2,4,Tidak
+9941295518,Tika Siregar,P,21,S1,Pemasaran,Staf,Jakarta,0,Tetap,6300000,2050000,2.3,2,Tidak
+9984256595,Sari Suryadi,P,35,S2,Operasional,Senior Staf,Semarang,5,Tetap,6800000,700000,3.6,3,Tidak
+9974516739,Zahra Purnama,P,34,S1,Penjualan,Senior Staf,Bandung,6,Tetap,7700000,1300000,3.2,1,Tidak
+9936323926,Agus Simanjuntak,L,29,S2,Operasional,Staf,Bandung,5,Tetap,5200000,800000,3.9,5,Tidak
+9996489357,Fitri Anggraini,P,40,S1,TI,Senior Staf,Makassar,12,Tetap,10400000,3300000,2.7,0,Tidak
+9928904447,Eka Lestari,P,21,S2,Operasional,Staf,Semarang,0,Tetap,4100000,600000,3.0,0,Tidak
+9952132768,Rizky Kurniawan,L,26,SMA/SMK,TI,Staf,Jakarta,2,Tetap,6100000,1200000,1.9,1,Tidak
+9907637107,Taufik Saputra,L,38,S1,Keuangan,Manajer,Semarang,11,Tetap,20200000,5950000,3.0,10,Tidak
+9958940434,Mega Hidayat,P,41,D3,Operasional,Senior Staf,Surabaya,16,Tetap,7500000,1600000,2.2,0,Tidak
+9984478512,Bunga Sembiring,P,42,S2,Hukum,Staf,Surabaya,5,PKWT,5200000,1150000,3.0,6,Tidak
+9979683457,Dimas Suryadi,L,34,S1,SDM,Staf,Makassar,5,Tetap,5600000,1000000,4.0,5,Tidak
+9960526298,Irfan Firmansyah,L,38,S1,Penjualan,Senior Staf,Bandung,9,Tetap,5900000,800000,3.0,2,Tidak
+9946962583,Fajar Santoso,L,41,D3,Penjualan,Senior Manajer,Medan,17,Tetap,31400000,8850000,2.8,6,Tidak
+9968074913,Gita Syahputra,P,34,S1,Penjualan,Supervisor,Bandung,6,Tetap,10600000,2350000,4.3,3,Tidak
+9924358887,Maya Nasution,P,22,S1,Pemasaran,Staf,Jakarta,0,PKWT,5100000,1250000,3.0,2,Tidak
+9913794612,Fajar Maulana,L,25,S1,Penjualan,Staf,Bandung,2,Tetap,4400000,550000,3.8,3,Tidak
+9940841942,Zahra Suryadi,P,34,S1,Riset,Senior Staf,Jakarta,6,Tetap,8000000,1050000,3.8,4,Tidak
+9983703764,Wahyu Purnama,L,30,S1,Operasional,Senior Staf,Jakarta,5,Tetap,6700000,1550000,3.2,3,Tidak
+9932419687,Fitri Kurniawan,P,21,S1,Riset,Staf,Bandung,0,Tetap,4400000,1050000,3.2,3,Tidak
+9941092039,Dedi Syahputra,L,24,S1,TI,Senior Staf,Bandung,1,PKWT,7300000,2200000,2.1,3,Ya
+9986070382,Yuni Hutapea,P,47,S1,Pemasaran,Supervisor,Jakarta,14,Tetap,13600000,4650000,3.1,1,Tidak
+9923837134,Arief Firmansyah,L,33,S1,Pemasaran,Senior Staf,Bandung,7,Tetap,7100000,1200000,4.4,3,Tidak
+9936629402,Yusuf Hidayat,L,45,S2,Operasional,Manajer,Balikpapan,20,Tetap,16900000,1850000,3.3,2,Tidak
+9912099775,Hana Gunawan,P,26,S1,Operasional,Staf,Medan,2,Tetap,5000000,500000,4.0,3,Tidak
+9973808419,Wahyu Siregar,L,30,S1,Operasional,Supervisor,Jakarta,2,Tetap,13600000,2350000,3.2,0,Tidak
+9993418723,Made Pratama,L,34,S1,Operasional,Staf,Jakarta,6,Tetap,4700000,1200000,3.3,3,Tidak
+9993931388,Umar Nugroho,L,34,D3,Penjualan,Senior Staf,Surabaya,9,Tetap,7600000,2400000,3.9,5,Tidak
+9901421509,Okta Setiawan,P,29,S1,SDM,Staf,Jakarta,1,Tetap,5700000,650000,2.7,6,Tidak
+9945952788,Rizky Pratama,L,40,S1,Operasional,Senior Staf,Semarang,3,Tetap,6300000,900000,2.8,2,Tidak
+9904223640,Putra Kurniawan,L,33,S1,TI,Manajer,Jakarta,2,Tetap,17300000,5650000,4.0,9,Tidak
+9959838757,Zaki Pratama,L,38,S1,Keuangan,Staf,Bandung,9,Tetap,4500000,1450000,3.6,1,Tidak
+9994803203,Agus Syahputra,L,22,D3,Operasional,Staf,Jakarta,0,PKWT,4800000,1500000,4.1,2,Tidak
+9907176466,Mega Lestari,P,21,S1,Riset,Staf,Bandung,0,PKWT,4500000,1550000,3.3,3,Tidak
+9909066154,Rizky Permana,L,21,S1,Operasional,Staf,Bandung,0,PKWT,5200000,1500000,2.9,7,Tidak
+9978808784,Wahyu Purnama,L,48,S1,Operasional,Manajer,Jakarta,22,Tetap,18300000,1950000,3.5,2,Tidak
+9951674343,Gita Anggraini,P,40,S2,Operasional,Supervisor,Bandung,9,Tetap,9800000,1800000,2.7,4,Ya
+9903175262,Eko Gunawan,L,28,S1,Keuangan,Senior Staf,Semarang,2,Tetap,6500000,1500000,3.4,6,Tidak
+9987375313,Taufik Ramadhan,L,21,S1,Operasional,Staf,Jakarta,0,PKWT,5600000,1900000,3.6,3,Tidak
+9969158741,Yusuf Utami,L,39,S1,SDM,Supervisor,Medan,14,Tetap,11300000,2700000,3.2,1,Tidak
+9908956826,Agus Maulana,L,27,S2,SDM,Supervisor,Jakarta,2,Tetap,12100000,2600000,3.3,6,Tidak
+9938086697,Fitri Nugroho,P,36,SMA/SMK,Hukum,Supervisor,Bandung,8,Tetap,9400000,3250000,2.1,1,Tidak
+9981632178,Taufik Situmorang,L,28,S1,Operasional,Supervisor,Bandung,2,Tetap,9800000,3300000,4.5,0,Ya
+9982010245,Jihan Suryadi,P,36,S1,Operasional,Senior Staf,Surabaya,7,Tetap,8100000,2000000,3.2,1,Tidak
+9972471184,Salsa Permana,P,23,S1,Hukum,Staf,Surabaya,1,PKWT,4600000,1200000,2.4,1,Ya
+9903282349,Sandi Setiawan,L,34,S1,Riset,Staf,Bandung,8,Tetap,4100000,650000,4.1,1,Tidak
+9970696386,Oki Wibowo,L,33,SMA/SMK,TI,Supervisor,Jakarta,9,Tetap,12800000,4200000,3.0,6,Tidak
+9929964653,Salsa Rahayu,P,21,SMA/SMK,SDM,Senior Staf,Balikpapan,0,Tetap,6800000,1150000,3.9,3,Tidak
+9910887707,Ilham Lestari,L,44,D3,TI,Senior Staf,Bandung,10,Tetap,9000000,1900000,2.9,2,Tidak
+9994333789,Hana Gunawan,P,36,S1,Operasional,Senior Staf,Makassar,10,Tetap,7400000,2150000,4.3,0,Tidak
+9912532988,Oki Santoso,L,36,S1,SDM,Senior Staf,Jakarta,9,Tetap,8800000,1350000,3.6,2,Tidak
+9952928171,Bayu Wibowo,L,36,SMA/SMK,Penjualan,Senior Staf,Bandung,8,Tetap,7900000,1900000,3.2,2,Tidak
+9981888213,Dimas Hidayat,L,32,S1,Keuangan,Senior Staf,Jakarta,2,Tetap,7700000,1500000,3.9,4,Tidak
+9954104158,Rangga Rahman,L,43,S1,Hukum,Manajer,Bandung,16,Tetap,16900000,4100000,3.1,1,Tidak
+9927780269,Nadia Santoso,P,30,S1,Penjualan,Staf,Bandung,4,Tetap,4900000,950000,2.8,6,Tidak
+9998538439,Hendra Siregar,L,39,S1,Penjualan,Senior Staf,Bandung,13,Tetap,9100000,1200000,3.3,5,Tidak
+9963234439,Zaki Nasution,L,49,S1,SDM,Manajer,Semarang,13,Tetap,18300000,4300000,3.2,2,Tidak
+9969832537,Agus Nugroho,L,30,S1,Penjualan,Staf,Jakarta,5,PKWT,5300000,1050000,3.1,5,Tidak
+9969238835,Umar Suryadi,L,48,S1,Operasional,Senior Staf,Jakarta,12,Tetap,8000000,1200000,3.6,1,Tidak
+9955395622,Zahra Tambunan,P,36,S1,Operasional,Manajer,Surabaya,9,Tetap,15700000,4950000,4.0,1,Tidak
+9996707365,Irfan Santoso,L,43,D3,Operasional,Supervisor,Jakarta,14,Tetap,11900000,4000000,3.1,2,Tidak
+9928721719,Ilham Siregar,L,51,SMA/SMK,Penjualan,Senior Staf,Semarang,7,Tetap,6600000,2300000,3.5,3,Tidak
+9999137182,Tika Anggraini,P,30,S1,TI,Senior Staf,Bandung,5,Tetap,8400000,2600000,3.5,2,Tidak
+9992195674,Rangga Nugroho,L,52,D3,TI,Staf,Surabaya,9,Tetap,6200000,1100000,3.9,4,Tidak
+9933134916,Wahyu Lubis,L,27,D3,Operasional,Staf,Semarang,4,Tetap,4300000,800000,3.5,2,Tidak
+9963952922,Taufik Rahayu,L,25,S1,Operasional,Senior Staf,Bandung,2,Tetap,7000000,1200000,3.9,4,Tidak
+9922091975,Vina Pratama,P,28,S1,Penjualan,Staf,Jakarta,2,Tetap,5000000,900000,3.8,2,Tidak
+9945789549,Wahyu Maulana,L,42,D3,Hukum,Supervisor,Medan,5,Tetap,9500000,3150000,3.0,4,Tidak
+9996102404,Cahyo Suryadi,L,36,S1,TI,Staf,Surabaya,2,Tetap,6900000,1250000,2.8,1,Tidak
+9974690303,Yusuf Tambunan,L,29,S1,Operasional,Supervisor,Balikpapan,4,Tetap,12100000,4100000,2.9,1,Tidak
+9928245375,Fajar Nugroho,L,35,S2,Pemasaran,Staf,Surabaya,3,Tetap,5200000,1650000,2.6,2,Tidak
+9966030449,Rangga Lubis,L,39,S1,Operasional,Senior Staf,Bandung,4,Tetap,5800000,1650000,2.8,5,Tidak
+9911557984,Agus Nugroho,L,45,S1,Penjualan,Supervisor,Surabaya,16,Tetap,13700000,4100000,3.6,8,Tidak
+9918267371,Gita Rahman,P,31,S1,Operasional,Senior Staf,Jakarta,5,Tetap,6900000,1600000,2.2,1,Tidak
+9929660994,Laras Santoso,P,38,D3,Penjualan,Senior Staf,Jakarta,5,Tetap,8500000,1250000,3.3,0,Tidak
+9965311035,Rizky Hutapea,L,28,S1,Operasional,Staf,Jakarta,2,Tetap,4900000,1050000,2.6,3,Tidak
+9920520283,Hafiz Lestari,L,38,S1,Hukum,Senior Staf,Jakarta,7,Tetap,10200000,2100000,3.8,6,Tidak
+9935243080,Arief Syahputra,L,25,S1,Operasional,Staf,Jakarta,1,PKWT,4600000,1050000,2.9,2,Tidak
+9911463390,Sandi Wijaya,L,28,S1,Penjualan,Staf,Semarang,2,Tetap,5200000,800000,4.0,0,Tidak
+9995934956,Indah Wibowo,P,25,S1,TI,Staf,Jakarta,2,Tetap,6800000,900000,3.4,0,Tidak
+9956479046,Taufik Situmorang,L,24,S1,Hukum,Staf,Surabaya,2,PKWT,5500000,1350000,4.4,1,Tidak
+9944563837,Yusuf Gunawan,L,31,S2,Operasional,Staf,Medan,4,Tetap,5200000,1800000,2.8,0,Tidak
+9920832021,Bayu Wijaya,L,35,S1,Pemasaran,Staf,Medan,6,PKWT,4400000,1450000,2.2,4,Tidak
+9939594462,Dedi Wijaya,L,39,S1,Penjualan,Manajer,Jakarta,10,PKWT,16100000,4050000,3.6,7,Tidak
+9907191670,Sari Pratama,P,42,S1,Riset,Supervisor,Bandung,16,Tetap,9800000,1800000,3.1,1,Tidak
+9980599979,Jihan Hidayat,P,33,S1,SDM,Supervisor,Bandung,6,Tetap,8800000,1850000,2.8,2,Tidak
+9980252798,Rangga Saputra,L,26,S2,Penjualan,Senior Staf,Bandung,1,PKWT,6100000,1500000,3.1,7,Tidak
+9955509135,Irfan Hakim,L,47,S1,Operasional,Supervisor,Surabaya,10,PKWT,10000000,1750000,4.1,2,Tidak
+9923682638,Hafiz Tambunan,L,29,S2,Hukum,Senior Staf,Bandung,3,PKWT,6600000,800000,2.3,7,Ya
+9965410531,Bunga Siregar,P,50,S1,Keuangan,Supervisor,Jakarta,11,Tetap,13200000,4550000,2.1,1,Tidak
+9961866285,Joko Syahputra,L,31,S1,TI,Supervisor,Makassar,7,Tetap,9000000,2600000,3.8,1,Tidak
+9953450323,Joko Permana,L,48,S1,Riset,Manajer,Jakarta,10,Tetap,17200000,2700000,3.3,2,Tidak
+9999803399,Taufik Kusuma,L,24,S1,Hukum,Senior Staf,Jakarta,1,Tetap,7700000,1950000,3.6,4,Tidak
+9978505456,Dinda Utami,P,33,S1,Penjualan,Senior Staf,Bandung,9,Tetap,7800000,2350000,3.3,2,Tidak
+9997060271,Taufik Maulana,L,31,S1,TI,Staf,Jakarta,7,Tetap,7000000,2100000,2.2,2,Tidak
+9964818136,Rina Kurniawan,P,43,S1,TI,Senior Manajer,Jakarta,15,Tetap,31500000,9300000,3.1,5,Tidak
+9971659581,Taufik Maulana,L,29,S1,Keuangan,Senior Staf,Makassar,2,Tetap,5900000,1700000,2.7,2,Tidak
+9954089128,Budi Ramadhan,L,30,D3,Keuangan,Staf,Bandung,4,Tetap,6400000,1550000,3.8,1,Tidak
+9997006261,Zaki Kurniawan,L,48,S1,TI,Senior Staf,Jakarta,19,Tetap,9800000,1900000,2.1,3,Tidak
+9906867630,Zaki Saputra,L,35,S1,Operasional,Staf,Makassar,5,Tetap,4900000,950000,2.6,6,Tidak
+9961413317,Citra Maulana,P,33,S1,Hukum,Supervisor,Surabaya,8,Tetap,13100000,1600000,2.2,1,Tidak
+9958168748,Cahyo Siregar,L,31,D3,Pemasaran,Senior Staf,Surabaya,4,Tetap,7900000,2650000,3.2,3,Tidak
+9968915986,Wahyu Nugroho,L,31,S1,Operasional,Supervisor,Surabaya,7,Tetap,12000000,2900000,2.7,1,Tidak
+9950741540,Indah Wibowo,P,21,D3,Operasional,Supervisor,Jakarta,0,PKWT,10400000,1400000,3.0,2,Tidak
+9944805771,Joko Rahman,L,34,S1,SDM,Senior Staf,Bandung,10,Tetap,9100000,1550000,3.8,1,Tidak
+9904349703,Hendra Firmansyah,L,30,S1,Operasional,Senior Staf,Bandung,5,PKWT,7900000,2750000,3.4,3,Tidak
+9979012656,Bayu Anggraini,L,28,S1,Operasional,Staf,Semarang,1,Tetap,4100000,500000,3.5,7,Tidak
+9963430425,Yoga Gunawan,L,40,S1,TI,Manajer,Jakarta,15,Tetap,17100000,5500000,3.9,2,Tidak
+9978173110,Dimas Hutapea,L,38,S1,TI,Supervisor,Surabaya,10,PKWT,10700000,2950000,3.6,1,Tidak
+9929300844,Agus Hutapea,L,44,S2,Operasional,Manajer,Bandung,19,PKWT,14500000,4600000,3.0,3,Tidak
+9914754230,Ratna Lubis,P,21,S1,Penjualan,Staf,Bandung,0,PKWT,4300000,1350000,3.4,1,Tidak
+9900532459,Putra Anggraini,L,35,SMA/SMK,Penjualan,Senior Staf,Bandung,5,Tetap,6600000,950000,4.1,3,Tidak
+9994574478,Yusuf Rahman,L,51,S1,Operasional,Manajer,Semarang,16,PKWT,14500000,1850000,3.1,2,Tidak
+9997950215,Rizky Nugroho,L,23,S1,Operasional,Supervisor,Jakarta,1,Tetap,9500000,1150000,3.8,1,Tidak
+9944950913,Faisal Simanjuntak,L,27,S1,Operasional,Staf,Jakarta,4,PKWT,6100000,1700000,3.3,3,Tidak
+9963883678,Nurul Hakim,P,21,S1,Penjualan,Staf,Jakarta,0,Tetap,4900000,1350000,3.5,3,Tidak
+9957265022,Eko Lubis,L,32,S1,TI,Staf,Bandung,7,Tetap,6300000,1250000,3.1,2,Tidak
+9969178166,Mega Maulana,P,38,S1,Riset,Senior Staf,Bandung,10,Tetap,7200000,850000,2.2,1,Tidak
+9911309544,Faisal Siregar,L,30,S2,Penjualan,Senior Staf,Jakarta,4,Tetap,7400000,1950000,3.2,1,Tidak
+9925236024,Tiara Rahman,P,32,SMA/SMK,TI,Supervisor,Balikpapan,6,Tetap,12100000,2400000,3.7,3,Tidak
+9986840378,Yuni Permana,P,21,SMA/SMK,Riset,Staf,Medan,0,Tetap,5000000,800000,3.3,1,Tidak
+9909269903,Yusuf Hakim,L,22,S1,Operasional,Senior Staf,Jakarta,0,Tetap,7400000,1200000,2.9,3,Tidak
+9931394531,Hana Gunawan,P,30,S1,TI,Supervisor,Medan,6,Tetap,13500000,4350000,3.1,0,Tidak
+9930151745,Eka Hidayat,P,34,S1,Keuangan,Supervisor,Surabaya,4,Tetap,8200000,2700000,2.8,4,Tidak
+9953501232,Teguh Saputra,L,36,S1,Penjualan,Supervisor,Jakarta,7,Tetap,9900000,2050000,4.4,6,Tidak
+9928811708,Yoga Saputra,L,34,S2,Operasional,Supervisor,Bandung,9,Tetap,10500000,2250000,3.0,6,Tidak
+9924296217,Anisa Kurniawan,P,21,S1,Keuangan,Senior Staf,Medan,0,PKWT,5800000,1400000,3.2,7,Tidak
+9955029874,Eka Sembiring,P,32,S1,Riset,Staf,Surabaya,3,Tetap,4900000,500000,2.9,3,Tidak
+9997964214,Arief Simanjuntak,L,34,SMA/SMK,Penjualan,Supervisor,Bandung,7,Tetap,8300000,1900000,3.2,4,Tidak
+9956623102,Fitri Hakim,P,38,S2,Keuangan,Manajer,Surabaya,11,Tetap,15100000,1700000,3.8,3,Tidak
+9933688518,Ilham Kusuma,L,23,D3,TI,Staf,Jakarta,1,Tetap,6200000,1300000,3.1,3,Tidak
+9996439275,Made Utami,L,27,S1,Hukum,Staf,Jakarta,1,PKWT,6100000,850000,3.6,0,Tidak
+9915218117,Fajar Situmorang,L,42,S3,TI,Supervisor,Jakarta,11,Tetap,11100000,1100000,3.0,1,Tidak
+9997691331,Tiara Permana,P,33,SMA/SMK,TI,Staf,Jakarta,2,Tetap,6100000,1000000,2.6,1,Tidak
+9958492550,Yusuf Santoso,L,46,SMA/SMK,Operasional,Manajer,Jakarta,16,Tetap,21100000,7300000,3.8,4,Tidak
+9923511625,Rina Kurniawan,P,34,S1,Operasional,Supervisor,Makassar,6,Tetap,9600000,3200000,4.2,6,Tidak
+9911910221,Kartika Permana,P,37,S2,Operasional,Senior Staf,Balikpapan,5,Tetap,7800000,1450000,3.5,1,Tidak
+9902956445,Putra Hutapea,L,22,S1,Penjualan,Senior Staf,Balikpapan,0,PKWT,7000000,1650000,2.7,1,Ya
+9951181415,Kartika Pratama,P,38,S2,TI,Senior Staf,Semarang,9,Tetap,8300000,1350000,4.0,1,Tidak
+9925200603,Tiara Lestari,P,28,S1,Operasional,Staf,Jakarta,3,Tetap,4700000,1150000,4.1,12,Tidak
+9926994385,Arief Utami,L,34,S1,Hukum,Supervisor,Semarang,9,PKWT,15300000,3500000,2.7,3,Tidak
+9921612019,Mega Pratama,P,43,S1,Penjualan,Staf,Jakarta,12,Tetap,5700000,950000,3.1,2,Tidak
+9942486368,Dimas Hakim,L,36,SMA/SMK,SDM,Senior Staf,Bandung,12,Tetap,7700000,2650000,2.8,3,Ya
+9920043714,Putri Hakim,P,38,D3,Operasional,Supervisor,Jakarta,13,Tetap,15900000,2550000,2.5,2,Tidak
+9917535849,Nadia Siregar,P,25,S2,Penjualan,Supervisor,Jayapura,2,Tetap,8800000,1300000,3.7,1,Tidak
+9938904534,Kartika Simanjuntak,P,40,S1,Hukum,Supervisor,Jakarta,16,Tetap,16700000,3650000,2.5,3,Tidak
+9901401743,Ratna Maulana,P,21,S1,TI,Staf,Jakarta,0,PKWT,5300000,900000,4.1,3,Tidak
+9977004603,Bayu Saputra,L,35,S1,Penjualan,Supervisor,Surabaya,11,Tetap,10900000,2700000,3.5,1,Tidak
+9985253253,Maya Simanjuntak,P,46,S1,Operasional,Senior Staf,Surabaya,4,Tetap,7700000,2350000,3.6,3,Tidak
+9955170227,Lestari Suryadi,P,23,S1,Penjualan,Senior Staf,Jakarta,1,Tetap,7500000,1250000,3.5,1,Tidak
+9923409226,Budi Simanjuntak,L,36,SMA/SMK,Pemasaran,Staf,Bandung,11,Tetap,4800000,800000,2.5,3,Tidak
+9964417198,Dinda Nugroho,P,21,S2,Penjualan,Senior Staf,Surabaya,0,Tetap,6900000,1550000,3.7,0,Tidak
+9927335148,Bunga Wibowo,P,29,S1,Penjualan,Senior Staf,Bandung,3,Tetap,5600000,1450000,2.7,2,Tidak
+9904188402,Fitri Nasution,P,38,SMA/SMK,Keuangan,Staf,Bandung,11,Tetap,6000000,750000,3.5,4,Tidak
+9940990847,Dedi Saputra,L,30,S2,SDM,Senior Staf,Bandung,5,Tetap,7800000,2350000,3.8,1,Tidak
+9932308714,Ayu Rahayu,P,29,S2,Pemasaran,Senior Staf,Semarang,1,Tetap,7600000,2100000,3.2,0,Tidak
+9919592706,Bayu Gunawan,L,45,D3,Penjualan,Manajer,Jakarta,18,PKWT,25600000,6900000,3.5,3,Tidak
+9990514912,Hendra Suryadi,L,25,D3,Operasional,Supervisor,Jakarta,2,Tetap,8900000,2400000,3.3,3,Tidak
+9909433931,Lestari Hutapea,P,38,S1,Penjualan,Senior Staf,Jakarta,6,Tetap,7400000,1550000,4.3,2,Tidak
+9900464149,Yoga Ramadhan,L,29,S1,Penjualan,Staf,Surabaya,2,Tetap,4800000,750000,3.9,3,Tidak
+9956064412,Putra Rahayu,L,38,S1,Pemasaran,Supervisor,Jakarta,7,Tetap,10600000,2700000,3.7,5,Tidak
+9977543344,Laras Purnama,P,35,S1,SDM,Senior Staf,Surabaya,12,Tetap,8100000,950000,2.2,1,Tidak
+9933797180,Putri Suryadi,P,29,S2,Operasional,Senior Staf,Bandung,3,Tetap,7200000,1550000,3.6,2,Tidak
+9932596904,Faisal Wibowo,L,22,S1,TI,Staf,Bandung,0,PKWT,5800000,1550000,3.0,4,Tidak
+9979578308,Bunga Gunawan,P,38,S1,Hukum,Senior Staf,Bandung,12,Tetap,10800000,3150000,3.0,3,Tidak
+9932511215,Putra Hidayat,L,43,S1,Penjualan,Senior Staf,Makassar,8,Tetap,6700000,650000,3.3,6,Tidak
+9984396494,Anisa Setiawan,P,42,S1,Operasional,Senior Staf,Bandung,10,Tetap,9000000,2500000,3.8,1,Tidak
+9909965096,Salsa Permana,P,35,S1,Penjualan,Staf,Jakarta,4,Tetap,4900000,550000,3.0,3,Tidak
+9932551141,Putra Lubis,L,31,S2,Operasional,Manajer,Bandung,4,Tetap,16200000,4750000,3.3,4,Tidak
+9976688447,Hana Hidayat,P,42,S2,Pemasaran,Supervisor,Makassar,16,Tetap,11300000,3200000,3.1,1,Tidak
+9906257019,Taufik Rahayu,L,44,SMA/SMK,Penjualan,Supervisor,Jakarta,12,Tetap,12700000,4100000,3.7,2,Tidak
+9947567188,Dewi Ramadhan,P,42,S1,Penjualan,Senior Staf,Jakarta,5,PKWT,6200000,750000,3.7,6,Tidak
+9925426199,Intan Ramadhan,P,26,S1,TI,Supervisor,Bandung,2,Tetap,13000000,1950000,2.9,2,Tidak
+9944279560,Intan Utami,P,30,S1,Operasional,Staf,Jakarta,4,Tetap,6100000,2100000,3.3,1,Tidak
+9985404330,Yuni Anggraini,P,25,D3,Operasional,Staf,Jakarta,2,Tetap,6200000,1050000,3.9,2,Tidak
+9903890157,Vina Situmorang,P,21,D3,SDM,Staf,Makassar,0,PKWT,3500000,750000,3.2,4,Tidak
+9981125019,Rina Suryadi,P,45,S1,Riset,Senior Staf,Makassar,12,Tetap,6600000,1750000,3.1,1,Tidak
+9956196003,Oki Santoso,L,38,SMA/SMK,Keuangan,Supervisor,Jakarta,3,Tetap,10500000,1450000,3.2,8,Tidak
+9952412364,Tika Santoso,P,31,D3,Penjualan,Supervisor,Jakarta,5,Tetap,13200000,1800000,3.5,6,Tidak
+9978778879,Gita Situmorang,P,29,S2,Pemasaran,Staf,Surabaya,1,Tetap,4900000,1700000,2.7,5,Tidak
+9933108269,Taufik Simanjuntak,L,53,D3,TI,Senior Staf,Bandung,12,Tetap,10800000,3100000,2.3,0,Ya
+9907036597,Yoga Setiawan,L,42,S1,Riset,Staf,Semarang,8,Tetap,4700000,650000,3.3,1,Tidak
+9909837398,Nanda Hutapea,L,32,S1,Pemasaran,Senior Staf,Makassar,3,Tetap,6800000,1650000,4.2,4,Tidak
+9917723197,Jihan Permana,P,33,S2,Penjualan,Senior Staf,Jakarta,9,Tetap,7700000,1200000,2.9,3,Tidak
+9955168731,Lutfi Lubis,L,44,S1,Operasional,Manajer,Semarang,15,Tetap,18200000,5550000,3.5,5,Tidak
+9948946292,Jihan Firmansyah,P,42,S1,Operasional,Senior Staf,Bandung,14,Tetap,7900000,2500000,3.6,3,Tidak
+9932816958,Umar Hakim,L,21,S1,Operasional,Staf,Semarang,0,Tetap,5100000,900000,4.0,2,Tidak
+9974751119,Irfan Rahman,L,46,S1,Keuangan,Manajer,Jakarta,17,Tetap,15800000,2400000,3.3,1,Tidak
+9935808385,Ratna Kusuma,P,33,SMA/SMK,TI,Staf,Jakarta,8,PKWT,5700000,1500000,2.5,2,Tidak
+9934107631,Maya Kurniawan,P,41,S2,Operasional,Manajer,Bandung,9,Tetap,14400000,3450000,4.1,1,Tidak
+9936178423,Laras Hakim,P,33,S1,Pemasaran,Senior Staf,Jakarta,2,Tetap,6600000,1800000,2.2,7,Tidak
+9913390653,Made Santoso,L,34,S1,SDM,Senior Staf,Surabaya,8,PKWT,7500000,2150000,2.6,2,Tidak
+9987449521,Hafiz Wijaya,L,48,S1,TI,Manajer,Jakarta,19,Tetap,18200000,3250000,3.5,4,Tidak
+9964878358,Gilang Saputra,L,34,D3,Operasional,Supervisor,Jakarta,2,Tetap,10400000,1150000,3.8,0,Tidak
+9911791804,Ratna Firmansyah,P,39,SMA/SMK,TI,Senior Staf,Semarang,9,PKWT,8200000,2500000,3.6,0,Tidak
+9997257421,Yoga Kusuma,L,40,S1,Hukum,Senior Staf,Jakarta,9,Tetap,11400000,1450000,3.3,2,Tidak
+9901724224,Umar Saputra,L,26,S1,Riset,Staf,Jakarta,1,PKWT,5200000,1500000,3.9,1,Tidak
+9980113444,Kartika Setiawan,P,35,S1,Penjualan,Supervisor,Bandung,11,Tetap,14100000,1850000,3.7,9,Tidak
+9948938951,Rina Rahman,P,34,S1,Keuangan,Staf,Bandung,7,Tetap,5000000,750000,3.0,0,Tidak

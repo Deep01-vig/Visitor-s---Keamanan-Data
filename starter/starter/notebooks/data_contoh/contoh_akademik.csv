@@ -1,0 +1,501 @@
+nim,nama,jenis_kelamin,tahun_lahir,provinsi_asal,jalur_masuk,prodi,angkatan,golongan_ukt,beasiswa,penghasilan_ortu,ipk,sks_lulus,jumlah_cuti,status_akademik
+9938619072,Sandi Situmorang,L,2003,Jawa Timur,Mandiri,Teknologi Informasi,2022,6,Tidak,21100000,3.15,150,0,Lulus
+9953808469,Nanda Pratama,L,2007,Jawa Timur,Mandiri,Sistem Informasi,2024,5,Tidak,9200000,3.19,79,0,Aktif
+9932222339,Nadia Nugroho,P,2007,Kalimantan Barat,Mandiri,Sains Data,2025,4,Tidak,9200000,3.66,40,0,Aktif
+9919285163,Tiara Lubis,P,2004,Kalimantan Timur,Mandiri,Sistem Informasi,2023,4,Tidak,15400000,3.7,150,0,Aktif
+9910380187,Zahra Wibowo,P,2001,Kalimantan Timur,Mandiri,Rekayasa Perangkat Lunak,2020,3,Tidak,9600000,2.98,150,0,Lulus
+9939468874,Krisna Lestari,L,2003,Bali,SNBT,Sains Data,2023,6,Tidak,9900000,2.51,138,0,Aktif
+9994386262,Teguh Syahputra,L,2002,Jawa Barat,Mandiri,Sains Data,2021,3,Tidak,9100000,3.44,150,0,Lulus
+9996416092,Zahra Saputra,P,2004,Jawa Barat,Mandiri,Teknologi Informasi,2023,6,Tidak,17200000,3.63,113,0,Aktif
+9990053224,Tiara Hutapea,P,2005,Jawa Barat,SNBP,Sistem Informasi,2024,4,Tidak,5200000,3.27,91,0,Aktif
+9900085369,Joko Ramadhan,L,2004,DKI Jakarta,SNBT,Informatika,2023,8,Tidak,17100000,2.84,144,0,Aktif
+9901079225,Maya Pratama,P,2004,DKI Jakarta,Mandiri,Sistem Informasi,2023,6,Tidak,16700000,4.0,131,0,Aktif
+9935068944,Yoga Wibowo,L,2005,Banten,SNBP,Informatika,2023,5,Tidak,15500000,3.06,136,1,Aktif
+9967303351,Joko Anggraini,L,2007,Lampung,Mandiri,Teknologi Informasi,2025,1,KIP-K,7400000,3.01,38,0,Aktif
+9967135029,Dinda Sembiring,P,2006,DKI Jakarta,SNBT,Teknologi Informasi,2025,6,Tidak,15600000,3.64,36,0,Aktif
+9981364703,Nadia Nugroho,P,2004,DKI Jakarta,Mandiri,Informatika,2022,5,Tidak,10500000,3.41,150,0,Lulus
+9943984354,Dewi Hutapea,P,2003,DKI Jakarta,SNBP,Sains Data,2022,5,Tidak,11700000,2.62,150,0,Aktif
+9993074398,Lestari Nasution,P,2004,Jawa Timur,Mandiri,Sistem Informasi,2023,4,Tidak,5900000,3.32,118,1,Aktif
+9927015092,Gilang Kurniawan,L,2006,Jawa Barat,SNBP,Sains Data,2025,6,Tidak,10400000,3.34,40,0,Aktif
+9944817165,Okta Purnama,P,2002,Jawa Barat,SNBT,Informatika,2020,4,Tidak,7700000,3.45,150,0,Lulus
+9955620293,Lutfi Lubis,L,2003,Sumatera Utara,SNBP,Informatika,2022,4,Tidak,5700000,3.07,150,1,Lulus
+9976861734,Wahyu Ramadhan,L,2004,DKI Jakarta,Mandiri,Rekayasa Perangkat Lunak,2024,4,Tidak,6300000,3.33,94,0,Aktif
+9933918205,Agus Santoso,L,2003,Banten,Mandiri,Sains Data,2022,8,Tidak,28000000,3.13,150,0,Lulus
+9903297104,Budi Lubis,L,2005,Jawa Barat,Mandiri,Sains Data,2023,5,Prestasi,16000000,4.0,110,0,Aktif
+9961233050,Yoga Saputra,L,2004,Jawa Timur,SNBT,Rekayasa Perangkat Lunak,2022,5,Tidak,12600000,2.71,150,0,Aktif
+9997584514,Dimas Nasution,L,2002,DKI Jakarta,SNBT,Sains Data,2021,6,Tidak,7900000,3.32,150,0,Aktif
+9907994186,Teguh Firmansyah,L,2004,Jawa Barat,SNBT,Sistem Informasi,2022,8,Afirmasi,23700000,2.93,150,1,Lulus
+9975533709,Laras Setiawan,P,2005,Jawa Barat,Mandiri,Rekayasa Perangkat Lunak,2024,5,Tidak,9400000,2.8,71,0,Aktif
+9977426519,Nurul Purnama,P,2005,Jawa Timur,SNBP,Informatika,2024,6,Prestasi,11600000,3.62,74,0,Aktif
+9999590822,Anisa Hutapea,P,2003,Sulawesi Selatan,Mandiri,Teknologi Informasi,2022,7,Tidak,20400000,3.71,150,0,Aktif
+9916088582,Vina Rahman,P,2003,Sumatera Utara,SNBT,Sains Data,2022,6,Tidak,22600000,2.89,148,1,Aktif
+9905525292,Gilang Firmansyah,L,2008,Jawa Barat,SNBT,Rekayasa Perangkat Lunak,2025,4,Tidak,12500000,3.66,42,0,Aktif
+9946724348,Umar Pratama,L,2006,Jawa Barat,Mandiri,Informatika,2024,3,Tidak,5800000,3.53,80,0,Aktif
+9915294498,Bayu Firmansyah,L,2008,Jawa Timur,Mandiri,Sains Data,2025,5,KIP-K,8900000,2.94,35,0,Aktif
+9970031327,Taufik Kusuma,L,2006,Jawa Barat,SNBT,Rekayasa Perangkat Lunak,2025,6,Tidak,25200000,3.78,42,0,Aktif
+9992094980,Made Utami,L,2001,Bali,SNBT,Teknologi Informasi,2020,4,KIP-K,7300000,2.57,150,0,Aktif
+9963042060,Salsa Santoso,P,2006,Jawa Barat,Mandiri,Teknologi Informasi,2024,5,Tidak,12800000,3.63,86,1,Aktif
+9907039985,Sandi Permana,L,2006,Jawa Barat,Beasiswa Daerah,Teknologi Informasi,2025,3,Daerah,3900000,3.28,40,0,Aktif
+9941231433,Lestari Rahayu,P,2005,Sumatera Barat,SNBP,Sistem Informasi,2023,2,KIP-K,6800000,3.47,126,0,Aktif
+9981316417,Anisa Sembiring,P,2007,Jawa Barat,SNBT,Sains Data,2025,8,Prestasi,21200000,2.78,45,0,Aktif
+9954336913,Rangga Permana,L,2004,Jawa Barat,Mandiri,Teknologi Informasi,2023,3,Tidak,6300000,2.91,112,0,Aktif
+9979168566,Hendra Permana,L,2003,Sumatera Utara,SNBP,Informatika,2022,5,Tidak,14400000,3.3,150,0,Lulus
+9951704769,Anisa Pratama,P,2003,Jawa Tengah,Beasiswa Daerah,Sistem Informasi,2021,5,Daerah,10600000,3.49,150,0,Lulus
+9936139559,Krisna Nugroho,L,2006,Sulawesi Selatan,Mandiri,Teknologi Informasi,2025,1,KIP-K,2800000,3.43,36,0,Aktif
+9917379886,Kartika Nasution,P,2005,DKI Jakarta,SNBT,Sistem Informasi,2024,4,Tidak,11100000,3.85,43,0,Drop Out
+9968524028,Ilham Wibowo,L,2007,Jawa Barat,SNBT,Informatika,2024,5,Tidak,11700000,2.97,89,0,Aktif
+9997523859,Putra Anggraini,L,2002,Jawa Timur,SNBP,Rekayasa Perangkat Lunak,2021,6,Tidak,14100000,3.52,150,0,Aktif
+9924110899,Rina Lestari,P,2004,DKI Jakarta,SNBT,Sains Data,2022,7,Prestasi,20400000,2.85,150,0,Aktif
+9909406083,Sandi Purnama,L,2005,DKI Jakarta,SNBP,Sains Data,2023,5,Tidak,13000000,3.47,135,0,Aktif
+9980855988,Vina Nasution,P,2003,DKI Jakarta,Mandiri,Informatika,2023,8,Tidak,21800000,3.83,144,2,Cuti
+9933923709,Cahyo Siregar,L,2003,Sumatera Utara,Beasiswa Daerah,Teknologi Informasi,2023,3,Daerah,5800000,2.98,102,0,Aktif
+9926377698,Arief Nugroho,L,2003,Banten,SNBP,Rekayasa Perangkat Lunak,2023,2,KIP-K,4400000,3.22,146,0,Aktif
+9919689662,Zahra Kurniawan,P,2006,Jawa Barat,SNBP,Rekayasa Perangkat Lunak,2024,6,Tidak,35100000,3.07,96,0,Aktif
+9907061027,Yusuf Permana,L,2005,DKI Jakarta,Mandiri,Rekayasa Perangkat Lunak,2024,4,Tidak,4000000,2.92,91,1,Cuti
+9986648781,Rizky Rahayu,L,2006,Jawa Barat,SNBP,Informatika,2024,7,Tidak,13400000,2.92,95,0,Aktif
+9947814080,Wulan Nasution,P,2003,Jawa Barat,Mandiri,Informatika,2023,2,KIP-K,4100000,3.58,103,0,Aktif
+9944307234,Budi Santoso,L,2008,Jawa Barat,SNBP,Rekayasa Perangkat Lunak,2025,5,Tidak,14600000,3.52,41,0,Aktif
+9940619811,Fajar Anggraini,L,2004,Jawa Barat,Mandiri,Sains Data,2022,1,Tidak,2600000,2.96,150,0,Aktif
+9977475082,Nurul Saputra,P,2005,Banten,Mandiri,Teknologi Informasi,2023,4,Tidak,6600000,4.0,133,0,Aktif
+9951248589,Dimas Nasution,L,2003,DKI Jakarta,SNBP,Rekayasa Perangkat Lunak,2023,5,Afirmasi,9600000,3.02,122,0,Aktif
+9947932633,Eko Situmorang,L,2002,DKI Jakarta,SNBT,Sains Data,2022,5,Prestasi,8500000,3.09,150,0,Lulus
+9940780678,Lestari Gunawan,P,2001,DKI Jakarta,Mandiri,Teknologi Informasi,2020,3,Tidak,4900000,3.54,150,2,Cuti
+9965809628,Bayu Lubis,L,2002,DKI Jakarta,Mandiri,Sains Data,2021,8,Tidak,10600000,3.44,150,0,Lulus
+9978072744,Irfan Siregar,L,2002,Sumatera Utara,SNBT,Sistem Informasi,2021,7,Afirmasi,16100000,3.01,150,0,Aktif
+9995510370,Ilham Purnama,L,2003,DKI Jakarta,Mandiri,Sistem Informasi,2021,6,Prestasi,26500000,3.15,150,0,Aktif
+9972546074,Arief Rahman,L,2004,Jawa Barat,Beasiswa Daerah,Informatika,2022,1,Daerah,2200000,3.5,144,0,Aktif
+9959704088,Laras Nasution,P,2003,DKI Jakarta,SNBT,Informatika,2022,6,Tidak,11300000,4.0,150,0,Aktif
+9952996721,Yusuf Maulana,L,2004,Jawa Timur,SNBT,Rekayasa Perangkat Lunak,2024,6,Afirmasi,14300000,2.9,103,1,Aktif
+9973012223,Rangga Santoso,L,2001,Jawa Barat,Mandiri,Informatika,2021,7,Tidak,18600000,3.41,150,0,Lulus
+9989635181,Ilham Kurniawan,L,2006,Jawa Barat,SNBT,Sistem Informasi,2024,5,Tidak,6400000,3.42,99,0,Aktif
+9917160183,Tiara Maulana,P,2003,DKI Jakarta,SNBT,Rekayasa Perangkat Lunak,2023,4,Tidak,7700000,3.09,137,0,Aktif
+9976675640,Hana Simanjuntak,P,2004,Sumatera Utara,Mandiri,Rekayasa Perangkat Lunak,2021,6,Tidak,16200000,3.36,150,0,Aktif
+9983028532,Sari Kurniawan,P,2006,Jawa Barat,Mandiri,Informatika,2024,4,Tidak,8300000,3.11,97,0,Aktif
+9950988066,Wulan Kusuma,P,2008,Jawa Timur,SNBT,Sistem Informasi,2025,3,Tidak,7300000,3.09,53,1,Aktif
+9962148382,Ayu Kusuma,P,2004,Sumatera Barat,SNBT,Rekayasa Perangkat Lunak,2022,7,Tidak,9800000,2.73,144,0,Aktif
+9948956637,Eka Sembiring,P,2006,DKI Jakarta,SNBT,Sistem Informasi,2025,3,Tidak,14800000,3.48,39,0,Aktif
+9952153251,Irfan Anggraini,L,2003,Banten,SNBP,Teknologi Informasi,2022,5,Tidak,13200000,3.01,150,0,Lulus
+9912792691,Faisal Santoso,L,2005,Jawa Barat,SNBP,Teknologi Informasi,2025,4,Tidak,7400000,2.57,43,0,Aktif
+9999490817,Yoga Hakim,L,2006,Jawa Tengah,SNBP,Teknologi Informasi,2023,2,KIP-K,4000000,3.87,102,0,Aktif
+9988617608,Wulan Hidayat,P,2008,DKI Jakarta,SNBT,Teknologi Informasi,2025,5,Tidak,16700000,3.46,43,0,Aktif
+9968213440,Lestari Permana,P,2006,Jawa Barat,SNBP,Rekayasa Perangkat Lunak,2023,5,Tidak,11800000,3.5,130,0,Aktif
+9982615465,Tika Hutapea,P,2003,Jawa Barat,Mandiri,Sains Data,2021,3,Tidak,6600000,3.26,150,0,Lulus
+9959561062,Sari Situmorang,P,2004,Jawa Timur,SNBP,Sains Data,2022,4,Tidak,8900000,3.63,150,0,Lulus
+9992829258,Taufik Kusuma,L,2004,Lampung,Mandiri,Informatika,2024,6,Tidak,13800000,3.26,79,0,Aktif
+9935258337,Zaki Permana,L,2006,Jawa Barat,SNBP,Rekayasa Perangkat Lunak,2024,7,Tidak,27600000,3.46,81,0,Aktif
+9966152997,Faisal Permana,L,2002,Jawa Barat,SNBT,Sistem Informasi,2021,8,Tidak,33300000,3.02,150,0,Aktif
+9991342749,Rina Lestari,P,2004,DKI Jakarta,Mandiri,Teknologi Informasi,2023,8,Tidak,40100000,3.21,109,0,Aktif
+9923529022,Bunga Saputra,P,2006,Jawa Barat,Mandiri,Informatika,2025,2,KIP-K,2700000,3.68,35,1,Cuti
+9964553047,Krisna Santoso,L,2003,Jawa Timur,SNBT,Sistem Informasi,2021,5,Tidak,12600000,2.92,150,0,Aktif
+9921637379,Putra Wibowo,L,2003,Sulawesi Selatan,SNBT,Teknologi Informasi,2022,1,KIP-K,2300000,2.63,136,0,Aktif
+9926317421,Yusuf Firmansyah,L,2003,Jawa Barat,SNBP,Rekayasa Perangkat Lunak,2021,4,KIP-K,6500000,3.77,150,0,Lulus
+9968926050,Indah Anggraini,P,2006,Nusa Tenggara Timur,SNBT,Rekayasa Perangkat Lunak,2024,3,Tidak,4600000,2.53,69,0,Aktif
+9949079549,Jihan Lubis,P,2006,Jawa Timur,Mandiri,Teknologi Informasi,2024,5,Prestasi,13800000,3.4,85,1,Aktif
+9905632448,Ratna Wibowo,P,2001,Jawa Tengah,SNBP,Informatika,2020,4,Tidak,10100000,2.75,150,0,Aktif
+9940133824,Dinda Lestari,P,2004,Sulawesi Selatan,SNBP,Sistem Informasi,2023,5,Tidak,14800000,3.66,126,0,Aktif
+9960339596,Hafiz Kurniawan,L,2003,Jawa Timur,SNBP,Rekayasa Perangkat Lunak,2024,4,Tidak,7700000,3.24,71,0,Aktif
+9970492908,Wahyu Saputra,L,2002,Bali,SNBT,Informatika,2021,4,Tidak,6800000,3.3,150,0,Lulus
+9927302706,Agus Gunawan,L,2003,Kalimantan Barat,SNBT,Teknologi Informasi,2022,3,Tidak,4300000,3.47,150,0,Lulus
+9959924388,Fajar Pratama,L,2004,DKI Jakarta,Mandiri,Informatika,2022,5,Afirmasi,9500000,3.41,150,0,Aktif
+9938720212,Hana Rahayu,P,2005,Jawa Barat,SNBT,Sistem Informasi,2024,5,Prestasi,14900000,3.21,89,1,Aktif
+9961880465,Vina Utami,P,2006,Jawa Barat,SNBT,Teknologi Informasi,2025,4,Prestasi,7500000,3.2,48,0,Aktif
+9966601210,Lestari Rahman,P,2002,Jawa Tengah,SNBT,Informatika,2022,5,Tidak,11100000,2.58,150,0,Aktif
+9953807314,Eko Rahayu,L,2003,DKI Jakarta,Mandiri,Informatika,2021,6,Tidak,8900000,3.48,150,0,Lulus
+9954602792,Okta Wibowo,P,2007,Jawa Barat,SNBT,Informatika,2025,4,Tidak,10500000,2.95,40,0,Aktif
+9931695923,Maya Lestari,P,2005,Sulawesi Selatan,SNBT,Sistem Informasi,2023,4,Tidak,13800000,3.75,100,0,Aktif
+9916300290,Joko Hakim,L,2001,Jawa Barat,SNBP,Sains Data,2020,5,Tidak,10100000,3.56,150,0,Lulus
+9930639374,Umar Wibowo,L,2005,Banten,SNBT,Sistem Informasi,2024,4,Tidak,13600000,3.12,59,0,Aktif
+9949672443,Intan Gunawan,P,2004,Kalimantan Barat,Mandiri,Teknologi Informasi,2023,6,Tidak,23500000,3.19,86,0,Aktif
+9926208349,Intan Permana,P,2002,Jawa Barat,SNBP,Teknologi Informasi,2021,8,Tidak,27600000,3.5,150,1,Aktif
+9975520838,Gilang Lestari,L,2006,Jawa Barat,Mandiri,Sains Data,2024,5,Tidak,12900000,3.2,76,0,Aktif
+9929538878,Krisna Wibowo,L,2003,Bali,Mandiri,Sains Data,2021,5,Tidak,15000000,3.16,150,0,Aktif
+9951664571,Teguh Nasution,L,2002,Sumatera Utara,Mandiri,Sains Data,2021,4,Tidak,12000000,2.68,150,0,Aktif
+9959978025,Rangga Hidayat,L,2005,DKI Jakarta,Mandiri,Rekayasa Perangkat Lunak,2025,4,Prestasi,5800000,3.69,38,0,Aktif
+9955205085,Ratna Permana,P,2006,Lampung,SNBT,Sistem Informasi,2025,5,Tidak,12000000,2.91,45,0,Aktif
+9972684549,Fajar Syahputra,L,2002,Jawa Barat,SNBP,Informatika,2021,6,Tidak,18400000,2.99,150,0,Lulus
+9912544825,Sari Permana,P,2003,Jawa Barat,Mandiri,Sains Data,2020,8,Tidak,38800000,3.51,150,0,Lulus
+9945277172,Teguh Rahayu,L,2002,Jawa Timur,Mandiri,Sistem Informasi,2021,3,KIP-K,12200000,3.47,150,0,Lulus
+9940440593,Zaki Utami,L,2001,Jawa Barat,Beasiswa Daerah,Sistem Informasi,2022,1,Daerah,2700000,4.0,150,1,Aktif
+9995100430,Yusuf Siregar,L,2006,Sumatera Barat,SNBP,Sains Data,2024,5,Tidak,10700000,3.49,88,0,Aktif
+9960217888,Wahyu Lubis,L,2003,Bali,Mandiri,Teknologi Informasi,2022,6,KIP-K,18000000,3.77,142,0,Aktif
+9954804486,Nadia Purnama,P,2003,Jawa Barat,SNBT,Sains Data,2021,5,Tidak,19500000,3.21,150,0,Lulus
+9988947095,Arief Purnama,L,2005,Jawa Barat,SNBP,Teknologi Informasi,2024,4,Tidak,5100000,2.95,70,0,Aktif
+9962156446,Irfan Ramadhan,L,2007,Sulawesi Selatan,SNBP,Sistem Informasi,2025,6,Tidak,10900000,3.31,32,0,Aktif
+9930709864,Faisal Utami,L,2006,Jawa Barat,SNBP,Informatika,2023,3,Tidak,7200000,3.66,117,0,Aktif
+9979647695,Vina Santoso,P,2005,Jawa Barat,Mandiri,Sains Data,2025,6,Tidak,16200000,3.68,40,0,Aktif
+9907748572,Eka Permana,P,2006,Sumatera Barat,SNBP,Teknologi Informasi,2025,1,KIP-K,2000000,3.69,40,0,Aktif
+9945876322,Hendra Wijaya,L,2006,Jawa Timur,Mandiri,Rekayasa Perangkat Lunak,2025,6,Tidak,11100000,3.25,38,0,Aktif
+9939554500,Cahyo Wibowo,L,2004,DKI Jakarta,Mandiri,Teknologi Informasi,2024,8,Tidak,32300000,3.42,67,2,Cuti
+9936977972,Ayu Sembiring,P,2004,Jawa Barat,SNBT,Rekayasa Perangkat Lunak,2023,4,Tidak,8100000,3.47,94,0,Aktif
+9991319818,Maya Ramadhan,P,2006,Jawa Barat,SNBT,Sistem Informasi,2025,4,KIP-K,8200000,3.14,33,0,Aktif
+9932480213,Faisal Lubis,L,2006,Jawa Barat,SNBP,Informatika,2025,1,Tidak,2200000,2.79,49,1,Cuti
+9909066080,Yuni Hidayat,P,2003,Jawa Barat,Mandiri,Informatika,2020,3,Tidak,4300000,2.99,150,0,Lulus
+9994723328,Bayu Ramadhan,L,2005,Sumatera Barat,SNBP,Teknologi Informasi,2024,4,Tidak,5500000,3.17,89,0,Aktif
+9970306755,Citra Nasution,P,2006,DKI Jakarta,SNBT,Informatika,2025,3,Tidak,10300000,3.28,37,0,Aktif
+9945481110,Indah Suryadi,P,2004,Banten,Beasiswa Daerah,Sistem Informasi,2024,7,Daerah,24700000,2.57,99,0,Aktif
+9933547946,Dedi Hakim,L,2004,Banten,SNBP,Sains Data,2022,3,Tidak,6400000,3.18,150,0,Lulus
+9933880137,Teguh Suryadi,L,2005,Nusa Tenggara Timur,SNBP,Teknologi Informasi,2024,5,Tidak,16000000,3.06,88,0,Aktif
+9921453796,Krisna Saputra,L,2005,Jawa Barat,Mandiri,Informatika,2025,7,Tidak,20100000,3.57,42,0,Aktif
+9918761081,Gilang Sembiring,L,2004,DKI Jakarta,Mandiri,Informatika,2023,8,Tidak,18500000,3.19,109,0,Aktif
+9960695427,Tika Lubis,P,2006,Banten,SNBT,Rekayasa Perangkat Lunak,2025,6,Tidak,16300000,2.76,41,0,Aktif
+9907791306,Bayu Suryadi,L,2004,Jawa Barat,Beasiswa Daerah,Sains Data,2023,5,Daerah,9400000,3.43,141,0,Aktif
+9976128624,Indah Purnama,P,2008,DKI Jakarta,SNBP,Sains Data,2025,3,Prestasi,4200000,2.88,38,1,Aktif
+9997172313,Zaki Maulana,L,2005,Jawa Barat,SNBT,Rekayasa Perangkat Lunak,2025,2,Tidak,4300000,3.34,37,0,Aktif
+9939102863,Sari Maulana,P,2002,Jawa Barat,SNBT,Teknologi Informasi,2022,5,Tidak,14100000,2.95,150,0,Lulus
+9942313268,Irfan Kurniawan,L,2006,Jawa Barat,Beasiswa Daerah,Sistem Informasi,2025,7,Daerah,18900000,2.3,50,0,Aktif
+9973181177,Ayu Setiawan,P,2003,Jawa Barat,Mandiri,Teknologi Informasi,2022,4,KIP-K,8100000,3.26,150,0,Lulus
+9960024382,Dimas Suryadi,L,2005,Sumatera Barat,Mandiri,Informatika,2024,2,KIP-K,4400000,3.19,97,1,Aktif
+9943952650,Laras Hutapea,P,2008,DKI Jakarta,Mandiri,Teknologi Informasi,2025,1,KIP-K,3900000,3.27,40,0,Aktif
+9965683083,Lutfi Siregar,L,2003,Jawa Barat,Mandiri,Sistem Informasi,2021,4,Tidak,5000000,2.74,150,0,Aktif
+9967044644,Taufik Setiawan,L,2006,DKI Jakarta,Mandiri,Sains Data,2023,4,Tidak,11400000,3.15,131,0,Aktif
+9943992436,Krisna Lubis,L,2004,Lampung,Mandiri,Informatika,2022,6,Tidak,14900000,3.86,146,0,Lulus
+9934595874,Zahra Setiawan,P,2005,Banten,Mandiri,Rekayasa Perangkat Lunak,2025,5,Tidak,6800000,2.45,33,0,Aktif
+9950503024,Yusuf Nugroho,L,2005,DKI Jakarta,Mandiri,Informatika,2024,4,Tidak,10400000,2.85,79,0,Aktif
+9979708353,Rangga Firmansyah,L,2003,Jawa Barat,SNBP,Informatika,2022,3,Tidak,8600000,3.59,150,0,Lulus
+9900957580,Dedi Suryadi,L,2005,Jawa Timur,Beasiswa Daerah,Sistem Informasi,2022,3,Daerah,3600000,3.35,139,0,Lulus
+9989969743,Budi Maulana,L,2005,Jawa Barat,SNBP,Sistem Informasi,2022,3,Tidak,6300000,3.64,150,2,Cuti
+9965305300,Rizky Hakim,L,2003,Kalimantan Timur,SNBT,Sains Data,2022,3,Tidak,7000000,3.27,150,0,Lulus
+9900075103,Yoga Lestari,L,2003,Sumatera Barat,Mandiri,Informatika,2023,6,Prestasi,17300000,3.27,97,0,Aktif
+9979010440,Ilham Hakim,L,2005,Kalimantan Timur,SNBT,Sistem Informasi,2023,2,Tidak,5700000,3.63,114,0,Aktif
+9933373001,Lutfi Tambunan,L,2005,Jawa Timur,SNBT,Rekayasa Perangkat Lunak,2023,4,KIP-K,7100000,3.33,150,0,Aktif
+9910210697,Dinda Permana,P,2002,Jawa Barat,SNBP,Informatika,2020,4,Prestasi,4700000,3.0,150,0,Lulus
+9902768917,Intan Firmansyah,P,2002,Jawa Timur,Beasiswa Daerah,Rekayasa Perangkat Lunak,2020,7,Daerah,19400000,2.85,150,0,Aktif
+9954832664,Gita Permana,P,2007,Jawa Barat,SNBP,Sistem Informasi,2025,6,Tidak,22800000,2.89,43,0,Aktif
+9932252651,Ilham Sembiring,L,2003,DKI Jakarta,SNBT,Informatika,2021,4,Tidak,6600000,3.28,150,0,Lulus
+9945968643,Joko Wibowo,L,2005,Kalimantan Barat,SNBP,Informatika,2024,4,KIP-K,7000000,3.77,87,0,Aktif
+9978884295,Sandi Hidayat,L,2003,Nusa Tenggara Timur,Mandiri,Sains Data,2022,4,Tidak,8800000,3.37,150,0,Lulus
+9950537947,Lutfi Kurniawan,L,2003,Jawa Barat,Mandiri,Teknologi Informasi,2021,4,Tidak,8900000,3.21,150,0,Aktif
+9935602356,Rina Maulana,P,2005,Banten,Mandiri,Sistem Informasi,2023,6,Tidak,15300000,3.14,147,0,Aktif
+9907381546,Agus Setiawan,L,2004,Jawa Barat,SNBP,Sistem Informasi,2022,1,Tidak,3800000,2.86,141,0,Aktif
+9986918459,Rina Purnama,P,2004,DKI Jakarta,Beasiswa Daerah,Rekayasa Perangkat Lunak,2024,7,Daerah,18400000,3.26,86,0,Aktif
+9993403873,Nanda Hakim,L,2001,Jawa Barat,Mandiri,Sistem Informasi,2020,8,Tidak,30300000,3.57,150,0,Lulus
+9918927015,Joko Rahman,L,2002,DKI Jakarta,SNBT,Informatika,2021,5,Tidak,8200000,3.09,150,0,Aktif
+9909805768,Teguh Lubis,L,2005,Kalimantan Barat,SNBT,Rekayasa Perangkat Lunak,2024,6,Tidak,13000000,2.79,84,0,Aktif
+9918236787,Mega Siregar,P,2002,Sumatera Barat,Mandiri,Teknologi Informasi,2020,3,Tidak,4700000,3.29,150,0,Aktif
+9914223082,Taufik Utami,L,2001,Sumatera Utara,SNBT,Sains Data,2020,6,Tidak,16100000,3.41,150,0,Lulus
+9950372007,Eko Rahman,L,2003,Jawa Barat,SNBT,Rekayasa Perangkat Lunak,2021,7,Tidak,32900000,3.54,150,0,Lulus
+9923974934,Tika Suryadi,P,2002,Jawa Barat,Mandiri,Teknologi Informasi,2021,5,Tidak,8500000,3.37,150,0,Lulus
+9982820061,Hana Kurniawan,P,2003,Banten,SNBP,Sains Data,2023,7,Tidak,28200000,3.15,145,1,Cuti
+9942646837,Gita Pratama,P,2003,Jawa Timur,Mandiri,Sains Data,2022,4,Tidak,8600000,3.14,150,0,Lulus
+9935575109,Taufik Purnama,L,2006,Sumatera Utara,SNBP,Informatika,2024,1,KIP-K,2600000,3.32,90,0,Aktif
+9942288696,Bunga Permana,P,2006,Sumatera Utara,Mandiri,Sistem Informasi,2024,4,Tidak,6800000,3.08,89,0,Aktif
+9908555680,Tika Suryadi,P,2006,Jawa Timur,SNBT,Rekayasa Perangkat Lunak,2025,2,KIP-K,4800000,3.46,46,0,Aktif
+9991618215,Putri Utami,P,2002,DKI Jakarta,Mandiri,Informatika,2022,2,KIP-K,4700000,3.72,150,0,Lulus
+9928889703,Wulan Kurniawan,P,2004,Sumatera Barat,Mandiri,Teknologi Informasi,2023,6,Tidak,13800000,3.15,119,0,Aktif
+9990044707,Sari Anggraini,P,2004,Sumatera Barat,SNBP,Sistem Informasi,2023,3,Tidak,3700000,3.56,120,0,Aktif
+9968105789,Lestari Nugroho,P,2002,DKI Jakarta,Mandiri,Informatika,2020,5,Tidak,8500000,3.46,150,0,Lulus
+9958271517,Salsa Rahman,P,2005,Jawa Timur,Mandiri,Informatika,2024,5,Tidak,8100000,3.29,86,0,Aktif
+9979288850,Rina Hutapea,P,2005,Jawa Barat,SNBP,Sains Data,2024,5,Tidak,10700000,3.9,90,0,Aktif
+9997990057,Faisal Nugroho,L,2002,Sumatera Barat,SNBP,Rekayasa Perangkat Lunak,2020,6,Tidak,12100000,3.18,150,0,Lulus
+9963642952,Nadia Gunawan,P,2005,Jawa Barat,Mandiri,Informatika,2023,3,KIP-K,9100000,2.85,144,2,Cuti
+9971225411,Lestari Hakim,P,2003,Banten,Mandiri,Informatika,2021,7,Tidak,15200000,3.35,150,0,Lulus
+9975195966,Taufik Lestari,L,2003,Jawa Barat,Mandiri,Sistem Informasi,2022,3,Tidak,10000000,2.88,150,0,Aktif
+9963928813,Gita Ramadhan,P,2006,Jawa Barat,Mandiri,Informatika,2024,4,Tidak,6300000,3.28,79,0,Aktif
+9902806782,Mega Rahman,P,2005,DKI Jakarta,SNBT,Informatika,2024,4,Tidak,9900000,3.17,75,0,Aktif
+9996345343,Sandi Nasution,L,2006,Jawa Tengah,SNBP,Teknologi Informasi,2024,4,Tidak,13000000,3.86,95,1,Cuti
+9992701219,Teguh Anggraini,L,2005,DKI Jakarta,Mandiri,Informatika,2023,5,Tidak,7300000,3.05,131,0,Aktif
+9969831117,Gita Ramadhan,P,2006,Jawa Barat,SNBP,Teknologi Informasi,2024,1,KIP-K,3600000,3.35,97,0,Aktif
+9900806144,Zaki Tambunan,L,2007,Jawa Barat,Beasiswa Daerah,Rekayasa Perangkat Lunak,2025,1,Daerah,3900000,3.12,41,0,Aktif
+9928488778,Kartika Sembiring,P,2005,Jawa Tengah,Mandiri,Sistem Informasi,2024,6,Tidak,28900000,2.94,82,0,Aktif
+9971462875,Faisal Rahman,L,2004,Jawa Tengah,SNBT,Informatika,2023,5,Tidak,20800000,3.29,130,0,Aktif
+9908537475,Laras Tambunan,P,2002,Jawa Tengah,SNBP,Informatika,2021,2,KIP-K,3500000,2.62,150,0,Aktif
+9976264787,Salsa Firmansyah,P,2002,Sumatera Barat,SNBP,Sistem Informasi,2022,8,Tidak,56600000,3.16,150,0,Aktif
+9916014055,Rina Anggraini,P,2006,Jawa Barat,Mandiri,Sains Data,2025,5,Prestasi,12500000,2.87,33,1,Aktif
+9934863961,Lestari Hutapea,P,2004,Jawa Timur,SNBP,Sistem Informasi,2024,4,Tidak,11300000,3.35,71,0,Aktif
+9948260160,Tiara Maulana,P,2005,Jawa Timur,SNBT,Teknologi Informasi,2024,6,Tidak,22200000,3.24,88,0,Aktif
+9933481484,Fajar Rahayu,L,2004,Kalimantan Timur,Mandiri,Sistem Informasi,2022,8,Tidak,36000000,3.82,150,0,Lulus
+9949016257,Anisa Lestari,P,2003,Jawa Barat,Mandiri,Informatika,2021,7,Tidak,29900000,2.51,150,0,Aktif
+9982320128,Irfan Wijaya,L,2002,Banten,Beasiswa Daerah,Rekayasa Perangkat Lunak,2021,6,Daerah,13500000,3.31,150,0,Lulus
+9926213339,Made Lestari,L,2002,Banten,Mandiri,Sains Data,2021,4,Tidak,7800000,2.92,150,0,Lulus
+9953103494,Taufik Nugroho,L,2003,Sumatera Barat,Mandiri,Informatika,2021,5,Tidak,9300000,2.77,150,0,Aktif
+9974902142,Faisal Nugroho,L,2003,Nusa Tenggara Timur,SNBT,Rekayasa Perangkat Lunak,2022,2,KIP-K,3900000,3.36,150,0,Lulus
+9971303612,Wulan Anggraini,P,2004,Jawa Barat,SNBP,Informatika,2023,5,Tidak,6100000,3.77,119,0,Aktif
+9945874137,Teguh Nasution,L,2005,Riau,Mandiri,Informatika,2023,4,Tidak,5400000,2.69,150,0,Aktif
+9954579318,Eko Firmansyah,L,2007,Bali,SNBP,Informatika,2025,4,Prestasi,8400000,2.96,33,1,Aktif
+9950789488,Eka Rahman,P,2003,Sumatera Barat,Mandiri,Sistem Informasi,2021,7,Tidak,23600000,2.98,150,0,Aktif
+9955483282,Putri Utami,P,2006,Bali,Beasiswa Daerah,Informatika,2024,4,Daerah,15300000,2.44,86,0,Aktif
+9943856044,Yoga Wijaya,L,2005,Jawa Barat,SNBP,Sistem Informasi,2023,4,Prestasi,16300000,3.55,107,0,Aktif
+9920514327,Fajar Gunawan,L,2004,Jawa Timur,Mandiri,Sistem Informasi,2023,5,Tidak,14800000,2.51,109,0,Aktif
+9977236642,Intan Situmorang,P,2006,Lampung,SNBT,Sains Data,2024,4,Tidak,9200000,2.79,62,0,Aktif
+9981570687,Yuni Syahputra,P,2006,Sumatera Barat,Mandiri,Rekayasa Perangkat Lunak,2024,5,Prestasi,11600000,3.25,79,0,Aktif
+9922917090,Tiara Purnama,P,2004,Jawa Barat,Mandiri,Sistem Informasi,2022,6,Tidak,11000000,3.47,150,0,Lulus
+9943123004,Sari Rahayu,P,2003,Sulawesi Selatan,Mandiri,Sains Data,2021,4,Tidak,6600000,2.95,150,0,Lulus
+9961755462,Bayu Lubis,L,2003,Riau,SNBP,Sains Data,2021,4,Prestasi,6900000,3.53,150,0,Aktif
+9984828977,Yoga Wijaya,L,2003,Lampung,SNBT,Informatika,2022,7,Tidak,13800000,3.44,141,0,Lulus
+9942239197,Fajar Simanjuntak,L,2006,Kalimantan Barat,SNBT,Rekayasa Perangkat Lunak,2024,6,Tidak,10400000,3.44,63,1,Aktif
+9911378584,Indah Sembiring,P,2006,Jawa Barat,SNBP,Sistem Informasi,2025,4,Tidak,10500000,3.16,47,0,Aktif
+9969357182,Mega Permana,P,2006,Jawa Barat,SNBT,Sistem Informasi,2023,4,Tidak,7700000,2.75,130,0,Aktif
+9925689114,Made Rahayu,L,2003,Jawa Barat,Beasiswa Daerah,Sains Data,2021,3,Daerah,2300000,3.11,150,0,Aktif
+9996429570,Salsa Gunawan,P,2007,Jawa Timur,Mandiri,Teknologi Informasi,2025,3,Tidak,11400000,3.22,22,0,Drop Out
+9955546388,Dedi Situmorang,L,2004,DKI Jakarta,SNBP,Sains Data,2023,5,Tidak,14200000,3.23,147,2,Cuti
+9951512075,Lutfi Purnama,L,2005,Riau,Mandiri,Teknologi Informasi,2023,2,KIP-K,6300000,2.95,112,0,Aktif
+9987113857,Teguh Lestari,L,2001,Jawa Barat,SNBT,Sistem Informasi,2021,6,Tidak,9900000,3.04,150,0,Aktif
+9939980671,Bunga Hakim,P,2004,Jawa Tengah,SNBT,Sains Data,2023,1,Tidak,3000000,3.33,115,0,Aktif
+9903541865,Fitri Wibowo,P,2003,Jawa Barat,SNBP,Teknologi Informasi,2023,3,Tidak,5300000,3.14,121,0,Aktif
+9941032660,Nadia Gunawan,P,2005,Nusa Tenggara Timur,SNBP,Rekayasa Perangkat Lunak,2024,4,Tidak,10100000,3.74,57,0,Aktif
+9932439076,Bunga Maulana,P,2007,Banten,SNBT,Sistem Informasi,2024,7,Tidak,29700000,3.1,92,0,Aktif
+9920030309,Arief Kusuma,L,2007,Kalimantan Barat,Mandiri,Sistem Informasi,2025,4,Tidak,8900000,3.35,43,0,Aktif
+9972024713,Dewi Sembiring,P,2004,Jawa Barat,SNBT,Sains Data,2023,1,Tidak,3800000,2.83,129,0,Aktif
+9931682490,Sandi Hutapea,L,2004,Jawa Barat,Mandiri,Teknologi Informasi,2022,6,Tidak,16800000,2.74,150,0,Aktif
+9957382403,Yoga Lestari,L,2003,Jawa Barat,SNBP,Informatika,2022,2,Tidak,3600000,3.35,150,0,Lulus
+9958049832,Mega Situmorang,P,2002,Jawa Tengah,Mandiri,Rekayasa Perangkat Lunak,2022,3,Tidak,9200000,2.96,150,0,Lulus
+9906115510,Dimas Siregar,L,2004,Sumatera Utara,SNBT,Teknologi Informasi,2022,4,Tidak,12900000,2.92,150,1,Cuti
+9911589108,Anisa Ramadhan,P,2004,Sumatera Barat,SNBP,Informatika,2024,1,KIP-K,3300000,3.6,74,0,Aktif
+9994742994,Nanda Purnama,L,2006,Jawa Barat,Mandiri,Sistem Informasi,2023,5,Tidak,7700000,3.26,122,0,Aktif
+9917396265,Hendra Saputra,L,2002,Banten,SNBP,Teknologi Informasi,2020,7,Tidak,15600000,3.72,150,0,Aktif
+9961308213,Joko Kusuma,L,2004,Maluku,SNBP,Sains Data,2022,4,Tidak,7500000,3.31,150,0,Lulus
+9963715431,Nadia Anggraini,P,2003,Sumatera Barat,SNBT,Informatika,2022,3,Tidak,6500000,3.4,150,1,Lulus
+9981953968,Rina Simanjuntak,P,2003,Lampung,SNBP,Teknologi Informasi,2022,4,Tidak,6100000,3.78,150,0,Lulus
+9916074745,Joko Lestari,L,2002,Sumatera Utara,SNBT,Informatika,2021,2,KIP-K,3500000,3.5,150,0,Lulus
+9956648179,Krisna Suryadi,L,2004,Jawa Barat,SNBT,Sistem Informasi,2023,6,KIP-K,11100000,3.29,120,0,Aktif
+9917950945,Wulan Hutapea,P,2005,Jawa Timur,Mandiri,Rekayasa Perangkat Lunak,2024,6,Tidak,18400000,3.24,78,0,Aktif
+9967515004,Hendra Utami,L,2003,Jawa Timur,Beasiswa Daerah,Teknologi Informasi,2022,1,Daerah,2900000,2.84,150,0,Aktif
+9981487004,Sari Nasution,P,2003,DKI Jakarta,Mandiri,Informatika,2022,8,Tidak,25500000,2.79,150,2,Cuti
+9973229292,Vina Permana,P,2002,Jawa Barat,SNBP,Teknologi Informasi,2021,7,Tidak,22100000,3.57,150,0,Lulus
+9900020984,Sandi Siregar,L,2005,Jawa Barat,SNBP,Sains Data,2023,2,KIP-K,3600000,2.51,108,0,Aktif
+9916154522,Sari Ramadhan,P,2004,Jawa Barat,SNBT,Teknologi Informasi,2022,7,Tidak,25700000,3.11,146,0,Aktif
+9937232205,Hendra Pratama,L,2007,DKI Jakarta,Mandiri,Teknologi Informasi,2025,3,Tidak,7200000,3.5,45,1,Aktif
+9998511408,Salsa Kusuma,P,2006,Kalimantan Timur,Mandiri,Sains Data,2024,5,Prestasi,14400000,2.91,89,0,Aktif
+9986322090,Agus Sembiring,L,2001,Lampung,SNBP,Rekayasa Perangkat Lunak,2020,7,Tidak,23100000,3.53,150,0,Aktif
+9997591517,Hana Purnama,P,2004,Sumatera Utara,SNBT,Sains Data,2023,1,KIP-K,1800000,2.89,118,0,Aktif
+9966392272,Irfan Purnama,L,2006,Kalimantan Timur,SNBT,Sistem Informasi,2025,5,Prestasi,21400000,3.79,48,0,Aktif
+9952840849,Cahyo Hakim,L,2005,Lampung,SNBT,Informatika,2024,2,KIP-K,5700000,2.91,95,1,Aktif
+9993206672,Dinda Suryadi,P,2005,Banten,SNBP,Informatika,2024,6,Tidak,19500000,2.91,83,1,Aktif
+9907027739,Lutfi Hidayat,L,2007,Sulawesi Selatan,SNBP,Sains Data,2025,4,Tidak,6000000,3.68,36,0,Aktif
+9970974194,Joko Rahman,L,2003,DKI Jakarta,SNBT,Informatika,2023,4,Tidak,3500000,3.44,103,0,Aktif
+9920198831,Dimas Tambunan,L,2004,Jawa Barat,Mandiri,Rekayasa Perangkat Lunak,2022,5,Tidak,8800000,2.74,141,0,Aktif
+9937124741,Nanda Suryadi,L,2001,DKI Jakarta,Mandiri,Teknologi Informasi,2020,3,Tidak,7400000,3.07,150,0,Lulus
+9943775123,Putri Maulana,P,2005,Jawa Barat,Mandiri,Informatika,2023,6,Tidak,16500000,3.55,141,0,Aktif
+9934064026,Tiara Rahayu,P,2005,Sumatera Utara,SNBT,Teknologi Informasi,2022,4,Tidak,7400000,3.24,150,0,Aktif
+9976687248,Intan Kusuma,P,2005,Jawa Barat,SNBP,Informatika,2025,4,Prestasi,8200000,3.26,40,0,Aktif
+9906358541,Joko Permana,L,2005,Jawa Barat,Mandiri,Teknologi Informasi,2025,6,Tidak,18100000,3.4,39,0,Aktif
+9930278148,Yoga Permana,L,2004,Sumatera Utara,Beasiswa Daerah,Rekayasa Perangkat Lunak,2023,6,Daerah,12300000,2.54,150,1,Aktif
+9942698906,Arief Hidayat,L,2004,Jawa Timur,SNBT,Informatika,2022,6,Tidak,17900000,2.62,150,0,Aktif
+9916286810,Eko Nasution,L,2001,Jawa Tengah,SNBT,Teknologi Informasi,2021,2,KIP-K,3000000,3.09,150,1,Lulus
+9997276118,Dewi Tambunan,P,2005,Jawa Barat,SNBT,Sains Data,2023,5,Tidak,10500000,3.28,112,0,Aktif
+9999821565,Nanda Firmansyah,L,2006,Sumatera Utara,SNBT,Teknologi Informasi,2024,6,Tidak,12500000,3.66,101,0,Aktif
+9929212280,Lestari Lestari,P,2002,Jawa Barat,Beasiswa Daerah,Teknologi Informasi,2021,3,Daerah,7000000,3.4,150,0,Lulus
+9964395435,Rina Sembiring,P,2003,Jawa Barat,Mandiri,Sistem Informasi,2021,1,Tidak,3700000,3.16,150,0,Aktif
+9968973032,Rizky Anggraini,L,2002,Jawa Tengah,SNBP,Teknologi Informasi,2021,5,Tidak,18600000,2.83,150,0,Aktif
+9975968432,Umar Hidayat,L,2004,Jawa Barat,Mandiri,Teknologi Informasi,2021,4,Prestasi,6100000,2.86,150,0,Aktif
+9941782111,Dimas Lestari,L,2006,Sumatera Utara,Mandiri,Sains Data,2025,4,Tidak,4100000,2.61,28,0,Aktif
+9916578712,Ayu Rahman,P,2002,Jawa Timur,SNBT,Rekayasa Perangkat Lunak,2020,4,Tidak,5900000,2.9,150,0,Aktif
+9969376489,Dewi Hutapea,P,2003,Jawa Timur,Mandiri,Sistem Informasi,2022,4,Tidak,9000000,3.48,150,0,Aktif
+9987248253,Bunga Syahputra,P,2006,Jawa Barat,Mandiri,Sistem Informasi,2025,4,Tidak,11200000,3.1,31,2,Cuti
+9924309271,Salsa Pratama,P,2002,Sulawesi Selatan,Mandiri,Informatika,2021,6,Tidak,19600000,3.67,150,0,Lulus
+9919820383,Bunga Gunawan,P,2005,Jawa Barat,SNBP,Teknologi Informasi,2024,6,KIP-K,22200000,3.36,75,0,Aktif
+9979920691,Bayu Nugroho,L,2005,Banten,SNBP,Teknologi Informasi,2022,5,Tidak,6800000,3.52,150,0,Lulus
+9981788577,Putri Simanjuntak,P,2006,Jawa Barat,SNBP,Teknologi Informasi,2024,4,Tidak,7400000,2.54,73,0,Aktif
+9925858322,Faisal Hidayat,L,2006,Jawa Barat,SNBP,Teknologi Informasi,2025,1,Tidak,2100000,2.99,48,0,Aktif
+9949824423,Budi Santoso,L,2003,Sumatera Barat,Mandiri,Informatika,2023,5,Tidak,10000000,3.27,119,0,Aktif
+9935724430,Okta Gunawan,P,2007,Nusa Tenggara Timur,Mandiri,Rekayasa Perangkat Lunak,2025,4,Tidak,10500000,3.49,41,0,Aktif
+9949773064,Wahyu Suryadi,L,2003,Jawa Barat,SNBT,Informatika,2022,3,Tidak,6800000,3.56,150,0,Lulus
+9978917164,Ilham Sembiring,L,2006,Jawa Barat,SNBT,Informatika,2024,6,Tidak,18600000,3.18,95,0,Aktif
+9923006614,Ayu Ramadhan,P,2002,Jawa Barat,SNBT,Sistem Informasi,2021,5,KIP-K,11700000,2.88,150,0,Aktif
+9977936800,Hendra Sembiring,L,2004,Jawa Barat,SNBT,Sains Data,2022,3,Tidak,6400000,2.81,140,0,Aktif
+9982155355,Putra Lestari,L,2003,Jawa Barat,Mandiri,Informatika,2022,6,KIP-K,22500000,2.92,150,0,Aktif
+9961897630,Putra Rahayu,L,2005,Lampung,Beasiswa Daerah,Sistem Informasi,2024,3,Daerah,6800000,3.82,79,0,Aktif
+9925360482,Krisna Nasution,L,2002,Lampung,Beasiswa Daerah,Teknologi Informasi,2021,4,Daerah,4100000,3.49,150,0,Aktif
+9949312305,Lestari Gunawan,P,2006,Jawa Barat,SNBT,Informatika,2025,2,Tidak,3600000,2.57,44,0,Aktif
+9959337090,Kartika Rahayu,P,2004,Bali,SNBT,Teknologi Informasi,2022,4,Tidak,10000000,2.58,146,0,Aktif
+9955207578,Made Kusuma,L,2001,Riau,SNBP,Rekayasa Perangkat Lunak,2021,8,Tidak,52400000,3.01,150,0,Aktif
+9932273120,Tika Anggraini,P,2004,Jawa Barat,SNBP,Sains Data,2024,4,Tidak,9300000,2.92,75,0,Aktif
+9925679150,Teguh Hakim,L,2007,Jawa Barat,SNBP,Informatika,2025,3,Tidak,3000000,2.66,38,0,Aktif
+9994225994,Putri Gunawan,P,2005,Banten,SNBT,Sains Data,2023,3,Tidak,8800000,3.26,137,0,Aktif
+9969385816,Zahra Santoso,P,2006,Jawa Barat,Mandiri,Rekayasa Perangkat Lunak,2025,3,Tidak,2900000,2.99,30,0,Aktif
+9980671042,Hana Pratama,P,2004,Banten,SNBT,Teknologi Informasi,2022,4,Tidak,9900000,3.65,150,0,Lulus
+9916221440,Hendra Permana,L,2003,Jawa Barat,Mandiri,Rekayasa Perangkat Lunak,2024,6,Tidak,8600000,2.82,40,0,Drop Out
+9951829656,Sari Firmansyah,P,2004,Jawa Tengah,Mandiri,Informatika,2023,7,Tidak,17200000,3.53,108,0,Aktif
+9900538303,Krisna Rahayu,L,2005,Jawa Barat,SNBP,Informatika,2023,4,Tidak,8600000,2.84,118,0,Aktif
+9979006606,Citra Nugroho,P,2004,Sulawesi Selatan,Mandiri,Sistem Informasi,2024,4,Prestasi,4600000,4.0,83,0,Aktif
+9980798506,Zahra Lestari,P,2004,DKI Jakarta,SNBP,Sains Data,2023,4,Tidak,10200000,3.12,135,0,Aktif
+9946110186,Bunga Santoso,P,2004,Jawa Tengah,SNBT,Informatika,2023,6,Tidak,19800000,3.2,150,0,Aktif
+9966087485,Nadia Purnama,P,2004,Jawa Timur,SNBT,Informatika,2022,1,Tidak,3200000,2.95,150,0,Lulus
+9947528224,Okta Hutapea,P,2004,Kalimantan Timur,SNBP,Informatika,2022,1,Tidak,2500000,3.13,150,0,Aktif
+9972114055,Bayu Hutapea,L,2004,DKI Jakarta,Mandiri,Informatika,2023,1,KIP-K,2000000,3.22,125,0,Aktif
+9999111880,Laras Hidayat,P,2002,Jawa Tengah,Mandiri,Sains Data,2021,5,Prestasi,12400000,3.78,150,0,Aktif
+9906870185,Dedi Suryadi,L,2004,Jawa Barat,Mandiri,Sains Data,2023,5,Tidak,13400000,3.82,117,0,Aktif
+9918499973,Sari Nugroho,P,2006,Sulawesi Selatan,Mandiri,Sains Data,2025,5,Tidak,9600000,4.0,39,1,Aktif
+9900051957,Dewi Gunawan,P,2004,Jawa Timur,Beasiswa Daerah,Sistem Informasi,2022,7,Daerah,27400000,3.19,150,0,Lulus
+9956286098,Krisna Rahayu,L,2004,Kalimantan Timur,SNBP,Informatika,2022,3,Tidak,9100000,3.27,150,0,Aktif
+9919425675,Laras Nugroho,P,2003,Jawa Barat,SNBP,Sistem Informasi,2022,5,Tidak,11300000,2.36,150,0,Aktif
+9995941984,Laras Simanjuntak,P,2008,Jawa Barat,SNBP,Teknologi Informasi,2025,8,Tidak,27700000,2.81,41,0,Aktif
+9991201410,Yoga Syahputra,L,2004,Sumatera Barat,Mandiri,Informatika,2023,4,Tidak,7800000,3.01,97,0,Aktif
+9922108255,Yusuf Situmorang,L,2005,Banten,SNBT,Sains Data,2023,1,KIP-K,1900000,2.46,143,0,Aktif
+9977947620,Tiara Saputra,P,2006,Jawa Timur,SNBP,Informatika,2024,6,Tidak,30100000,3.49,84,0,Aktif
+9927902808,Zaki Syahputra,L,2006,Jawa Barat,SNBT,Teknologi Informasi,2024,6,Tidak,15200000,3.42,85,0,Aktif
+9980555484,Ayu Wijaya,P,2006,Jawa Tengah,SNBT,Sistem Informasi,2025,5,Tidak,5900000,3.3,44,0,Aktif
+9957967511,Kartika Kusuma,P,2004,Sumatera Utara,SNBT,Informatika,2022,3,Tidak,4100000,3.2,150,0,Aktif
+9920816077,Putra Suryadi,L,2001,Jawa Tengah,SNBT,Sains Data,2021,6,Tidak,26700000,3.12,150,1,Aktif
+9989209065,Sari Lubis,P,2004,Bali,SNBP,Rekayasa Perangkat Lunak,2023,3,Tidak,3200000,3.13,122,0,Aktif
+9973070969,Hafiz Situmorang,L,2006,Jawa Barat,Mandiri,Sistem Informasi,2025,3,Tidak,4900000,2.94,41,0,Aktif
+9925224505,Dedi Lubis,L,2006,Banten,SNBP,Informatika,2025,7,Tidak,17500000,3.25,36,0,Aktif
+9907224326,Wulan Wijaya,P,2006,Jawa Barat,SNBP,Teknologi Informasi,2024,2,KIP-K,6800000,3.16,57,0,Aktif
+9915320435,Lutfi Situmorang,L,2006,Sulawesi Selatan,SNBP,Informatika,2025,7,Tidak,14400000,3.93,42,0,Aktif
+9909275525,Krisna Kusuma,L,2001,DKI Jakarta,SNBT,Informatika,2020,3,Tidak,7900000,2.66,150,0,Aktif
+9959834719,Gita Saputra,P,2003,Jawa Barat,SNBT,Sistem Informasi,2023,3,Tidak,4900000,3.3,108,0,Aktif
+9914855305,Gita Wijaya,P,2006,DKI Jakarta,SNBT,Rekayasa Perangkat Lunak,2025,3,Tidak,4400000,3.15,42,0,Aktif
+9936366217,Hafiz Rahman,L,2006,Jawa Barat,Mandiri,Sains Data,2025,4,Tidak,6300000,2.94,45,0,Aktif
+9999103551,Putri Kurniawan,P,2007,DKI Jakarta,Mandiri,Rekayasa Perangkat Lunak,2025,4,Tidak,8500000,3.05,37,0,Aktif
+9931506426,Dinda Pratama,P,2006,Sumatera Utara,Mandiri,Sistem Informasi,2024,6,KIP-K,18400000,4.0,93,0,Aktif
+9973398449,Okta Siregar,P,2002,Sumatera Barat,SNBT,Teknologi Informasi,2021,2,KIP-K,6300000,3.33,150,0,Lulus
+9954704426,Jihan Kurniawan,P,2007,Sumatera Barat,SNBT,Sistem Informasi,2025,6,Prestasi,25400000,3.18,46,0,Aktif
+9951014793,Putri Sembiring,P,2005,DKI Jakarta,SNBT,Sains Data,2024,4,Tidak,4900000,2.66,54,0,Drop Out
+9946232559,Made Rahman,L,2005,Jawa Barat,Mandiri,Rekayasa Perangkat Lunak,2024,6,Tidak,13600000,3.03,92,0,Aktif
+9949240304,Sandi Siregar,L,2006,Sumatera Utara,SNBT,Teknologi Informasi,2025,1,KIP-K,4300000,3.89,47,0,Aktif
+9941461422,Cahyo Nasution,L,2004,Sumatera Utara,SNBT,Informatika,2023,7,Tidak,23500000,3.11,124,0,Aktif
+9976802216,Yusuf Simanjuntak,L,2003,Jawa Barat,Mandiri,Sistem Informasi,2022,5,Tidak,16900000,3.47,150,2,Cuti
+9902150962,Vina Pratama,P,2003,Kalimantan Timur,Mandiri,Informatika,2022,2,KIP-K,4800000,3.12,150,0,Lulus
+9984908659,Dimas Lestari,L,2002,Sumatera Utara,Mandiri,Teknologi Informasi,2021,4,Tidak,7000000,3.43,150,0,Lulus
+9990299072,Fitri Pratama,P,2005,Jawa Barat,Mandiri,Sains Data,2022,7,Tidak,16100000,3.27,150,0,Aktif
+9952537964,Hana Lestari,P,2003,Maluku,SNBP,Teknologi Informasi,2023,4,Tidak,12700000,3.18,129,0,Aktif
+9921827275,Okta Hutapea,P,2004,Lampung,SNBP,Rekayasa Perangkat Lunak,2022,8,Tidak,54200000,3.05,150,0,Lulus
+9974655048,Intan Nasution,P,2007,Banten,SNBT,Sains Data,2025,4,Tidak,13600000,3.84,38,0,Aktif
+9990563603,Anisa Hakim,P,2002,Jawa Barat,Mandiri,Rekayasa Perangkat Lunak,2021,8,Tidak,26700000,3.15,150,0,Aktif
+9954318127,Nanda Kusuma,L,2005,Jawa Barat,SNBT,Sains Data,2024,2,KIP-K,3500000,2.97,95,0,Aktif
+9930354782,Dimas Hidayat,L,2001,Jawa Timur,SNBP,Informatika,2021,3,Tidak,3400000,3.51,150,0,Lulus
+9991323122,Dinda Nasution,P,2002,Jawa Barat,Mandiri,Sains Data,2021,2,KIP-K,3300000,3.8,150,0,Lulus
+9965205325,Vina Hakim,P,2003,Jawa Barat,SNBP,Teknologi Informasi,2022,2,KIP-K,2900000,2.89,150,0,Aktif
+9968271282,Teguh Syahputra,L,2003,Jawa Tengah,Mandiri,Sains Data,2022,4,Tidak,6800000,3.3,150,0,Lulus
+9921334728,Lestari Nugroho,P,2005,Kalimantan Barat,Mandiri,Rekayasa Perangkat Lunak,2023,2,KIP-K,4800000,3.17,134,0,Aktif
+9993721552,Vina Suryadi,P,2004,Riau,Mandiri,Sains Data,2022,2,KIP-K,6800000,3.18,150,0,Aktif
+9953879861,Ilham Rahayu,L,2005,Nusa Tenggara Timur,Mandiri,Sains Data,2023,8,Tidak,27100000,4.0,108,0,Aktif
+9964604125,Taufik Tambunan,L,2001,Jawa Barat,Beasiswa Daerah,Informatika,2020,6,Daerah,14600000,3.27,150,0,Lulus
+9957506104,Putra Nasution,L,2001,Jawa Barat,Mandiri,Sistem Informasi,2021,1,Tidak,3100000,3.14,150,0,Lulus
+9990664986,Vina Wijaya,P,2004,DKI Jakarta,Mandiri,Sains Data,2023,3,KIP-K,3900000,3.47,101,2,Cuti
+9940749042,Dimas Santoso,L,2005,Jawa Barat,Mandiri,Informatika,2025,5,Tidak,18500000,3.88,40,0,Aktif
+9983910776,Dewi Maulana,P,2002,DKI Jakarta,SNBT,Informatika,2021,8,Tidak,30700000,2.95,150,0,Aktif
+9924994900,Bayu Maulana,L,2006,Banten,SNBP,Informatika,2024,6,Tidak,8800000,3.0,75,0,Aktif
+9943650772,Nadia Wibowo,P,2006,Jawa Barat,SNBP,Sistem Informasi,2024,6,Tidak,18100000,3.32,82,0,Aktif
+9925503223,Gita Gunawan,P,2006,DKI Jakarta,SNBT,Rekayasa Perangkat Lunak,2024,3,Tidak,6900000,4.0,71,0,Aktif
+9980664504,Hana Gunawan,P,2005,Riau,Mandiri,Sains Data,2024,4,KIP-K,9300000,2.75,92,0,Aktif
+9936488660,Rangga Sembiring,L,2004,Lampung,SNBP,Informatika,2023,5,Tidak,18100000,3.15,141,0,Aktif
+9972951422,Yusuf Maulana,L,2001,DKI Jakarta,SNBP,Rekayasa Perangkat Lunak,2021,4,Tidak,9500000,3.4,150,0,Aktif
+9964682214,Dimas Ramadhan,L,2003,Jawa Barat,Mandiri,Informatika,2022,7,Tidak,6600000,2.28,148,0,Aktif
+9952142452,Wahyu Saputra,L,2006,Maluku,Mandiri,Sistem Informasi,2024,2,KIP-K,4800000,3.7,83,0,Aktif
+9975537773,Dedi Lestari,L,2005,Banten,SNBP,Sistem Informasi,2024,4,KIP-K,5900000,3.33,67,1,Cuti
+9964450055,Tiara Sembiring,P,2004,Jawa Barat,SNBP,Teknologi Informasi,2022,7,Tidak,22300000,3.15,150,1,Cuti
+9985246427,Wulan Siregar,P,2004,Jawa Barat,Mandiri,Sains Data,2023,3,Tidak,5800000,3.69,111,1,Aktif
+9968320749,Eko Wijaya,L,2005,Kalimantan Timur,SNBT,Informatika,2024,5,Tidak,19200000,4.0,87,0,Aktif
+9917126557,Mega Nasution,P,2005,DKI Jakarta,Mandiri,Sains Data,2024,7,Tidak,32000000,3.0,78,0,Aktif
+9908979690,Ilham Ramadhan,L,2003,Lampung,SNBP,Informatika,2022,4,KIP-K,6000000,3.58,150,0,Aktif
+9954803147,Irfan Lubis,L,2004,DKI Jakarta,SNBT,Sains Data,2023,2,KIP-K,6300000,2.88,102,0,Aktif
+9967451579,Ilham Lubis,L,2006,Sumatera Utara,Mandiri,Teknologi Informasi,2023,5,Prestasi,6200000,3.08,123,0,Aktif
+9941260137,Hendra Kurniawan,L,2004,Jawa Barat,SNBP,Informatika,2021,2,Tidak,4400000,2.54,150,0,Aktif
+9969828354,Nurul Anggraini,P,2006,Jawa Barat,SNBT,Rekayasa Perangkat Lunak,2025,8,Tidak,26700000,3.39,45,0,Aktif
+9978186725,Faisal Rahayu,L,2002,Jawa Timur,Mandiri,Sistem Informasi,2021,4,Prestasi,5500000,3.5,150,0,Aktif
+9968088322,Oki Wijaya,L,2006,Jawa Barat,SNBT,Sains Data,2025,5,Tidak,13800000,3.25,34,0,Aktif
+9985897471,Sandi Firmansyah,L,2003,Nusa Tenggara Timur,Mandiri,Teknologi Informasi,2021,5,Tidak,9100000,3.25,150,0,Aktif
+9933941157,Yoga Santoso,L,2000,Jawa Barat,SNBT,Sains Data,2020,8,Prestasi,32500000,3.57,150,0,Aktif
+9925318510,Eka Siregar,P,2003,Jawa Barat,SNBT,Sains Data,2021,7,Tidak,29500000,3.7,150,0,Lulus
+9909447165,Tika Syahputra,P,2003,Maluku,SNBT,Teknologi Informasi,2021,4,Tidak,10000000,3.2,150,0,Aktif
+9919233018,Dedi Lubis,L,2005,Sulawesi Selatan,Mandiri,Sistem Informasi,2024,7,Tidak,13200000,3.01,84,1,Aktif
+9934148616,Fajar Maulana,L,2003,Lampung,SNBT,Informatika,2023,1,KIP-K,2700000,3.02,129,0,Aktif
+9974355860,Cahyo Nasution,L,2002,Sulawesi Selatan,SNBT,Rekayasa Perangkat Lunak,2021,7,Tidak,19000000,2.65,150,0,Aktif
+9941801411,Made Hutapea,L,2005,Jawa Barat,Mandiri,Rekayasa Perangkat Lunak,2024,3,Prestasi,7100000,2.94,97,0,Aktif
+9928727207,Intan Kusuma,P,2003,Sumatera Utara,SNBT,Teknologi Informasi,2022,3,Tidak,6000000,3.47,150,0,Lulus
+9946608280,Jihan Lubis,P,2003,Banten,Mandiri,Teknologi Informasi,2022,6,Tidak,10900000,3.2,150,0,Lulus
+9930980330,Yuni Permana,P,2003,Banten,SNBP,Sains Data,2021,5,Tidak,6300000,2.72,150,0,Aktif
+9916530421,Jihan Purnama,P,2003,Jawa Barat,Mandiri,Sistem Informasi,2021,7,Tidak,24700000,3.09,150,0,Aktif
+9914561042,Yoga Firmansyah,L,2005,Bali,Mandiri,Rekayasa Perangkat Lunak,2024,4,Tidak,9600000,3.96,94,1,Cuti
+9935166776,Wulan Wijaya,P,2004,Jawa Timur,SNBP,Teknologi Informasi,2022,1,KIP-K,3100000,2.78,150,0,Aktif
+9942341572,Fajar Wibowo,L,2005,Jawa Timur,SNBP,Informatika,2024,6,Tidak,13800000,3.12,73,0,Aktif
+9917302864,Rangga Kurniawan,L,2007,Lampung,Mandiri,Informatika,2025,3,Tidak,3300000,3.42,33,0,Aktif
+9984083778,Ilham Tambunan,L,2004,Banten,Mandiri,Teknologi Informasi,2023,2,KIP-K,4600000,3.83,129,0,Aktif
+9926367668,Fajar Hidayat,L,2005,Jawa Barat,Mandiri,Teknologi Informasi,2023,4,Tidak,10700000,3.39,108,0,Aktif
+9956536148,Teguh Santoso,L,2004,Jawa Barat,SNBP,Rekayasa Perangkat Lunak,2023,5,Tidak,9900000,3.0,105,0,Aktif
+9963188033,Made Setiawan,L,2003,Jawa Barat,Mandiri,Teknologi Informasi,2020,6,Tidak,12800000,2.91,150,0,Aktif
+9952102003,Made Utami,L,2004,Bali,Mandiri,Teknologi Informasi,2022,5,Tidak,17700000,3.26,150,0,Lulus
+9961039343,Nurul Firmansyah,P,2003,Sumatera Utara,Beasiswa Daerah,Informatika,2022,5,Daerah,12100000,3.08,150,0,Lulus
+9934709583,Lutfi Gunawan,L,2007,Jawa Barat,SNBP,Sains Data,2025,2,KIP-K,2300000,3.46,38,0,Aktif
+9972268790,Umar Hutapea,L,2001,Maluku,SNBT,Sistem Informasi,2020,3,Prestasi,6300000,2.94,150,0,Lulus
+9903075569,Ratna Lestari,P,2005,Jawa Barat,SNBT,Rekayasa Perangkat Lunak,2025,6,Prestasi,19900000,2.84,37,0,Aktif
+9996375386,Agus Situmorang,L,2004,Sulawesi Selatan,Mandiri,Informatika,2023,6,Tidak,10400000,3.49,115,0,Aktif
+9964346296,Wulan Pratama,P,2007,Sumatera Utara,Mandiri,Rekayasa Perangkat Lunak,2025,6,Tidak,16600000,2.49,32,0,Aktif
+9944315281,Putri Syahputra,P,2005,Jawa Barat,SNBT,Sistem Informasi,2024,6,Tidak,19800000,3.35,85,0,Aktif
+9987220699,Joko Firmansyah,L,2002,Jawa Tengah,SNBT,Informatika,2022,3,Tidak,3700000,3.3,135,0,Lulus
+9969475170,Fajar Santoso,L,2007,Jawa Tengah,SNBP,Teknologi Informasi,2024,3,Tidak,4500000,3.76,70,0,Aktif
+9953929185,Arief Hutapea,L,2007,Bali,SNBP,Informatika,2025,6,Tidak,22900000,3.59,41,1,Aktif
+9942293390,Putra Kurniawan,L,2004,Jawa Tengah,SNBT,Rekayasa Perangkat Lunak,2022,2,Tidak,5500000,3.03,150,0,Aktif
+9980991331,Rangga Wibowo,L,2006,Jawa Timur,Mandiri,Sistem Informasi,2023,2,KIP-K,3300000,3.11,46,0,Drop Out
+9929621259,Lestari Purnama,P,2003,Riau,Mandiri,Sistem Informasi,2022,7,KIP-K,23300000,3.46,143,0,Aktif
+9986018173,Sandi Maulana,L,2003,Nusa Tenggara Timur,Mandiri,Sistem Informasi,2021,4,Tidak,16000000,3.42,150,0,Lulus
+9938245735,Krisna Nugroho,L,2004,Banten,SNBP,Sains Data,2022,5,Tidak,11000000,3.56,147,1,Aktif
+9976029988,Fitri Lubis,P,2006,Jawa Timur,SNBP,Rekayasa Perangkat Lunak,2023,3,Tidak,6700000,3.55,134,1,Aktif
+9976206496,Arief Pratama,L,2001,Jawa Tengah,SNBP,Informatika,2020,6,Tidak,14500000,3.42,150,0,Lulus
+9986513426,Putra Rahayu,L,2006,Banten,SNBT,Rekayasa Perangkat Lunak,2024,5,Tidak,13500000,2.6,47,0,Drop Out
+9901838224,Rizky Nasution,L,2004,DKI Jakarta,Mandiri,Sains Data,2022,5,Tidak,14200000,2.7,131,0,Aktif
+9924126609,Cahyo Hidayat,L,2002,Kalimantan Timur,SNBT,Sains Data,2022,3,Tidak,11600000,2.81,150,0,Aktif
+9939490046,Made Situmorang,L,2005,Jawa Timur,Mandiri,Informatika,2024,6,Tidak,16100000,2.83,90,0,Aktif
+9923175748,Ilham Gunawan,L,2006,Jawa Tengah,Mandiri,Informatika,2024,4,Prestasi,8500000,3.46,67,1,Aktif
+9993011807,Yusuf Ramadhan,L,2004,Jawa Timur,Mandiri,Informatika,2023,3,Tidak,5900000,3.0,123,0,Aktif
+9983993969,Anisa Firmansyah,P,2007,Sumatera Barat,Beasiswa Daerah,Sistem Informasi,2025,8,Daerah,32900000,2.77,43,0,Aktif
+9911414876,Budi Kurniawan,L,2005,Jawa Barat,Mandiri,Teknologi Informasi,2024,5,Tidak,14700000,2.86,82,0,Aktif
+9981735775,Arief Utami,L,2005,DKI Jakarta,SNBP,Teknologi Informasi,2023,4,Tidak,8000000,3.63,136,0,Aktif
+9924907281,Cahyo Wijaya,L,2005,Bali,Mandiri,Sains Data,2024,5,Tidak,12800000,2.81,82,0,Aktif
+9996125725,Nanda Ramadhan,L,2004,Jawa Barat,SNBT,Rekayasa Perangkat Lunak,2023,4,Tidak,6600000,3.29,112,2,Cuti
+9922599483,Dedi Siregar,L,2006,Sumatera Barat,SNBP,Sains Data,2025,3,Tidak,6600000,3.61,40,0,Aktif
+9914766311,Dedi Maulana,L,2004,Kalimantan Timur,Mandiri,Sistem Informasi,2023,5,Tidak,16900000,2.6,127,0,Aktif
+9914514165,Hafiz Gunawan,L,2005,Jawa Barat,SNBT,Informatika,2024,7,Tidak,31000000,3.77,74,0,Aktif
+9960666198,Putri Maulana,P,2004,Jawa Timur,SNBT,Informatika,2023,5,Tidak,9200000,3.23,125,0,Aktif
+9902224561,Salsa Saputra,P,2004,Jawa Timur,Mandiri,Informatika,2022,2,KIP-K,3800000,3.79,150,0,Aktif
+9915891409,Joko Hakim,L,2005,Jawa Barat,Mandiri,Sains Data,2024,6,Tidak,12600000,3.43,77,0,Aktif
+9963996283,Budi Kusuma,L,2002,Jawa Timur,Mandiri,Informatika,2020,3,Tidak,4800000,2.42,150,0,Aktif
+9958147812,Rina Anggraini,P,2003,Jawa Barat,SNBT,Informatika,2021,6,Tidak,24100000,3.58,150,0,Lulus
+9987505490,Umar Santoso,L,2004,Banten,SNBT,Rekayasa Perangkat Lunak,2023,6,Tidak,13200000,3.85,121,0,Aktif
+9931657059,Dedi Maulana,L,2002,Bali,Mandiri,Informatika,2022,6,Tidak,12100000,3.19,150,0,Lulus
+9994954016,Hafiz Suryadi,L,2005,DKI Jakarta,Mandiri,Rekayasa Perangkat Lunak,2024,5,KIP-K,8900000,3.32,95,0,Aktif
+9932344058,Gilang Hutapea,L,2005,Sumatera Barat,SNBP,Sains Data,2024,4,KIP-K,10100000,3.25,113,0,Aktif
+9976186973,Fajar Santoso,L,2004,Jawa Barat,Beasiswa Daerah,Teknologi Informasi,2022,4,Daerah,9100000,2.66,150,0,Aktif
+9994356332,Lestari Kusuma,P,2004,Bali,SNBT,Rekayasa Perangkat Lunak,2025,3,Tidak,5900000,3.69,43,1,Aktif
+9929822791,Faisal Lestari,L,2001,Kalimantan Barat,Mandiri,Teknologi Informasi,2020,5,Tidak,19200000,3.17,150,0,Lulus
+9973952156,Rina Kurniawan,P,2003,Sumatera Barat,Mandiri,Teknologi Informasi,2022,7,Tidak,16200000,3.53,150,0,Lulus
+9985943936,Nurul Saputra,P,2005,Jawa Barat,Mandiri,Informatika,2022,4,Tidak,5300000,2.68,124,0,Aktif
+9929180286,Made Nugroho,L,2003,Lampung,SNBP,Sistem Informasi,2022,4,Afirmasi,5500000,3.65,150,0,Aktif
+9918798851,Budi Purnama,L,2005,Jawa Barat,SNBT,Informatika,2025,2,Tidak,3100000,3.54,55,0,Aktif
+9926844209,Anisa Utami,P,2002,Jawa Barat,Beasiswa Daerah,Rekayasa Perangkat Lunak,2023,6,Daerah,21800000,3.27,126,0,Aktif
+9963640327,Dimas Purnama,L,2006,Sumatera Barat,Mandiri,Sistem Informasi,2025,4,Tidak,7000000,2.98,28,2,Cuti
+9994696753,Made Kusuma,L,2000,Sumatera Utara,SNBP,Informatika,2021,5,Tidak,14200000,3.03,150,0,Lulus
+9963695192,Hana Permana,P,2002,Riau,SNBT,Sains Data,2021,4,Tidak,8400000,3.32,150,0,Aktif
+9934399955,Sari Hidayat,P,2008,Jawa Barat,SNBP,Teknologi Informasi,2025,4,Tidak,9600000,2.68,34,0,Aktif
+9916022239,Agus Hutapea,L,2006,Jawa Barat,Mandiri,Teknologi Informasi,2024,6,KIP-K,12100000,3.66,80,0,Aktif
+9952084401,Fajar Kurniawan,L,2006,Banten,SNBT,Informatika,2024,2,KIP-K,2900000,3.23,82,0,Aktif
+9947603064,Cahyo Rahman,L,2004,Kalimantan Timur,SNBT,Informatika,2022,7,Tidak,26600000,2.93,150,1,Lulus
+9902263850,Teguh Siregar,L,2003,Kalimantan Timur,SNBT,Informatika,2020,3,Tidak,11800000,3.18,150,1,Lulus
+9998140558,Oki Hutapea,L,2004,Sulawesi Selatan,SNBT,Informatika,2022,3,Tidak,5500000,3.65,142,0,Aktif
+9979829986,Sari Gunawan,P,2005,Jawa Barat,Mandiri,Sains Data,2023,6,Tidak,17300000,2.84,109,0,Aktif
+9986419648,Fitri Anggraini,P,2002,Jawa Barat,Mandiri,Informatika,2021,5,Tidak,18300000,3.57,150,0,Lulus
+9944471274,Yusuf Anggraini,L,2003,Riau,SNBP,Sains Data,2022,6,Tidak,21500000,3.96,150,0,Lulus
+9960500015,Jihan Gunawan,P,2004,DKI Jakarta,Mandiri,Sistem Informasi,2023,2,KIP-K,2800000,3.39,102,0,Aktif
+9948594411,Nurul Simanjuntak,P,2004,Jawa Barat,Mandiri,Sistem Informasi,2023,6,Prestasi,14700000,4.0,103,0,Aktif
+9923581391,Fajar Rahman,L,2004,Jawa Barat,SNBT,Informatika,2022,4,Tidak,4500000,3.73,150,0,Lulus
+9920027648,Oki Pratama,L,2001,Jawa Barat,Mandiri,Teknologi Informasi,2021,6,Tidak,16100000,3.21,150,0,Aktif
+9978292517,Faisal Hutapea,L,2003,Banten,SNBT,Informatika,2021,7,Tidak,18000000,2.98,102,0,Drop Out
+9954060651,Gilang Saputra,L,2002,Lampung,SNBT,Teknologi Informasi,2021,3,Prestasi,4600000,3.16,150,0,Aktif
+9936406841,Cahyo Kusuma,L,2004,Jawa Timur,Mandiri,Sains Data,2022,1,Tidak,2500000,3.07,150,0,Lulus
+9936781489,Fitri Rahayu,P,2006,Jawa Barat,SNBT,Sains Data,2023,5,Tidak,15200000,2.73,128,0,Aktif
+9904706676,Arief Gunawan,L,2004,DKI Jakarta,SNBP,Teknologi Informasi,2021,7,Tidak,29100000,3.26,150,0,Aktif
+9996894241,Mega Nugroho,P,2004,Jawa Tengah,SNBP,Teknologi Informasi,2023,8,Tidak,27900000,2.84,135,1,Aktif
+9903468281,Dimas Gunawan,L,2004,Jawa Barat,Mandiri,Informatika,2023,2,KIP-K,4400000,2.77,135,0,Aktif
+9921141542,Wahyu Wibowo,L,2005,Jawa Barat,SNBT,Sistem Informasi,2023,7,Tidak,16800000,3.07,124,1,Aktif
+9953949989,Ilham Wibowo,L,2005,Jawa Barat,SNBT,Sains Data,2024,4,Tidak,7500000,2.92,71,0,Aktif
+9965439562,Putri Pratama,P,2004,Jawa Barat,SNBP,Sistem Informasi,2023,4,Tidak,8700000,3.52,130,0,Aktif
+9968444587,Teguh Maulana,L,2007,Jawa Barat,Mandiri,Informatika,2025,4,Prestasi,5800000,3.06,41,0,Aktif
+9936184540,Nurul Simanjuntak,P,2005,Jawa Barat,SNBP,Informatika,2024,5,Tidak,11600000,3.02,64,0,Aktif
+9992961853,Cahyo Pratama,L,2002,DKI Jakarta,SNBP,Sains Data,2021,5,Tidak,15800000,2.95,150,0,Lulus
+9921551785,Nanda Sembiring,L,2005,Sumatera Utara,Mandiri,Informatika,2024,2,KIP-K,3300000,3.05,80,0,Aktif
+9910521863,Sandi Lubis,L,2007,Jawa Barat,Beasiswa Daerah,Teknologi Informasi,2025,4,Daerah,8100000,2.89,36,0,Aktif
+9992520249,Yuni Anggraini,P,2004,Jawa Barat,SNBT,Informatika,2023,7,Tidak,10700000,2.7,145,1,Cuti
+9926509962,Putri Wijaya,P,2003,DKI Jakarta,Mandiri,Sains Data,2024,5,Tidak,16000000,3.25,86,0,Aktif
+9944457088,Intan Maulana,P,2007,Nusa Tenggara Timur,SNBT,Informatika,2025,4,Tidak,11000000,3.35,39,0,Aktif
+9906061054,Wahyu Gunawan,L,2003,Jawa Timur,SNBT,Teknologi Informasi,2021,4,Prestasi,10200000,3.89,150,0,Lulus
+9909879702,Lestari Rahman,P,2004,Sulawesi Selatan,SNBP,Rekayasa Perangkat Lunak,2023,5,Tidak,12900000,3.24,115,0,Aktif
+9976625884,Salsa Kurniawan,P,2003,Sulawesi Selatan,Mandiri,Rekayasa Perangkat Lunak,2021,1,Tidak,2800000,3.64,150,0,Lulus
+9941438772,Gita Tambunan,P,2004,Nusa Tenggara Timur,Beasiswa Daerah,Informatika,2024,5,Daerah,6300000,2.9,67,0,Aktif
+9918868210,Umar Siregar,L,2005,Jawa Barat,Mandiri,Sains Data,2024,5,Tidak,13100000,3.0,80,1,Cuti
+9951765387,Putra Nasution,L,2006,Sulawesi Selatan,SNBT,Sains Data,2024,4,Tidak,10800000,3.09,84,1,Aktif
+9928813845,Yusuf Anggraini,L,2005,DKI Jakarta,SNBT,Sains Data,2024,3,KIP-K,5300000,3.49,87,0,Aktif
+9984068364,Vina Wijaya,P,2007,Banten,SNBT,Rekayasa Perangkat Lunak,2024,6,Tidak,12400000,2.77,82,0,Aktif
+9930245371,Umar Nugroho,L,2005,Jawa Barat,Mandiri,Teknologi Informasi,2022,5,Tidak,8400000,3.72,150,0,Aktif
+9943138868,Mega Kurniawan,P,2004,DKI Jakarta,SNBP,Sains Data,2024,7,Prestasi,16200000,3.73,69,0,Aktif
+9987446079,Laras Wibowo,P,2003,Sumatera Utara,Beasiswa Daerah,Teknologi Informasi,2022,3,Daerah,10200000,3.26,150,0,Aktif

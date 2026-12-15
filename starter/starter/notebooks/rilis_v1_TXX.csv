@@ -1,0 +1,401 @@
+jenis_kelamin,umur_bin,pendidikan,departemen,level_jabatan,kota_kantor,masa_kerja_tahun_bin,status_kontrak,gaji_pokok_bin,tunjangan_bin,skor_kinerja_bin,hari_sakit_setahun_bin,resign_12_bulan
+L,"[18, 25)",S2,Hukum,Senior Staf,Balikpapan,"[0, 1)",PKWT,"[0, 5e+06)","[500000, 1e+06)","[2, 2.5)","[0, 1)",Tidak
+L,"[18, 25)",S1,Hukum,Senior Staf,Balikpapan,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[1, 2)","[0, 1)",Tidak
+P,"[18, 25)",SMA/SMK,Hukum,Staf,Balikpapan,"[0, 1)",PKWT,"[0, 5e+06)","[0, 500000)","[2, 2.5)","[1, 3)",Tidak
+L,"[18, 25)",S2,Hukum,Senior Staf,Balikpapan,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[1, 2)","[0, 1)",Tidak
+L,"[18, 25)",S1,Hukum,Senior Staf,Balikpapan,"[0, 1)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[1, 2)","[0, 1)",Tidak
+L,"[18, 25)",S2,Hukum,Senior Staf,Balikpapan,"[0, 1)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[2, 2.5)","[0, 1)",Tidak
+L,"[18, 25)",SMA/SMK,Hukum,Senior Staf,Balikpapan,"[0, 1)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[2, 2.5)","[0, 1)",Tidak
+L,"[18, 25)",SMA/SMK,Hukum,Senior Staf,Balikpapan,"[0, 1)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[2, 2.5)","[0, 1)",Tidak
+P,"[18, 25)",S1,Hukum,Staf,Balikpapan,"[0, 1)",PKWT,"[0, 5e+06)","[0, 500000)","[2, 2.5)","[1, 3)",Tidak
+P,"[18, 25)",SMA/SMK,Hukum,Staf,Balikpapan,"[0, 1)",PKWT,"[0, 5e+06)","[0, 500000)","[2, 2.5)","[1, 3)",Tidak
+L,"[18, 25)",S1,Hukum,Senior Staf,Balikpapan,"[0, 1)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[2, 2.5)","[0, 1)",Tidak
+L,"[18, 25)",D3,Hukum,Senior Staf,Balikpapan,"[0, 1)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[2, 2.5)","[0, 1)",Tidak
+P,"[18, 25)",S1,Hukum,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[0, 500000)","[2, 2.5)","[0, 1)",Tidak
+L,"[18, 25)",SMA/SMK,Hukum,Staf,Balikpapan,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2, 2.5)","[0, 1)",Tidak
+L,"[18, 25)",S2,Hukum,Staf,Balikpapan,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2, 2.5)","[0, 1)",Tidak
+L,"[18, 25)",D3,Hukum,Staf,Balikpapan,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[18, 25)",SMA/SMK,Hukum,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[18, 25)",S1,Hukum,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[18, 25)",S1,Keuangan,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[18, 25)",S2,Keuangan,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[18, 25)",S1,Keuangan,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[18, 25)",D3,Keuangan,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[18, 25)",S2,Keuangan,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[18, 25)",S1,Keuangan,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[18, 25)",S2,Keuangan,Staf,Bandung,"[0, 1)",PKWT,"[0, 5e+06)","[500000, 1e+06)","[2, 2.5)","[1, 3)",Tidak
+L,"[18, 25)",S2,Keuangan,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[18, 25)",S1,Keuangan,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[25, 30)",S1,Keuangan,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[25, 30)",S2,Keuangan,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[45, 50)",S1,Keuangan,Staf,Bandung,"[0, 1)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[0, 1)",Tidak
+L,"[18, 25)",S2,Keuangan,Staf,Bandung,"[0, 1)",PKWT,"[0, 5e+06)","[500000, 1e+06)","[2, 2.5)","[1, 3)",Tidak
+L,"[18, 25)",S1,Keuangan,Manajer,Bandung,"[1, 3)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[18, 25)",S2,Keuangan,Manajer,Bandung,"[1, 3)",PKWT,"[0, 5e+06)","[500000, 1e+06)","[2, 2.5)","[1, 3)",Tidak
+L,"[25, 30)",S1,Keuangan,Senior Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[2, 2.5)","[1, 3)",Ya
+L,"[18, 25)",S1,Keuangan,Manajer,Bandung,"[1, 3)",Tetap,"[0, 5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[18, 25)",S2,Keuangan,Manajer,Bandung,"[1, 3)",Tetap,"[0, 5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[18, 25)",S2,Keuangan,Manajer,Bandung,"[1, 3)",Tetap,"[0, 5e+06)","[1.5e+06, 2e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[18, 25)",D3,Keuangan,Manajer,Bandung,"[1, 3)",Tetap,"[0, 5e+06)","[1.5e+06, 2e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[18, 25)",S1,Keuangan,Manajer,Bandung,"[1, 3)",Tetap,"[0, 5e+06)","[1.5e+06, 2e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[18, 25)",S1,Keuangan,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[18, 25)",S1,Keuangan,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[18, 25)",S1,Keuangan,Senior Staf,Bandung,"[1, 3)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2, 2.5)","[1, 3)",Tidak
+L,"[25, 30)",SMA/SMK,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[18, 25)",S1,Operasional,Senior Staf,Bandung,"[1, 3)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2, 2.5)","[1, 3)",Tidak
+L,"[18, 25)",S1,Operasional,Senior Staf,Bandung,"[1, 3)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2, 2.5)","[1, 3)",Tidak
+L,"[25, 30)",SMA/SMK,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",SMA/SMK,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[18, 25)",S2,Operasional,Staf,Bandung,"[1, 3)",PKWT,"[0, 5e+06)","[500000, 1e+06)","[2, 2.5)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",D3,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Staf,Bandung,"[1, 3)",PKWT,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S2,Keuangan,Senior Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2, 2.5)","[1, 3)",Ya
+L,"[25, 30)",SMA/SMK,Operasional,Staf,Bandung,"[1, 3)",PKWT,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",D3,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S2,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S2,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S2,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Staf,Bandung,"[1, 3)",PKWT,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S2,Operasional,Staf,Bandung,"[1, 3)",PKWT,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S2,Operasional,Staf,Bandung,"[1, 3)",PKWT,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",D3,Operasional,Staf,Bandung,"[1, 3)",PKWT,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S2,Operasional,Senior Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+P,"[25, 30)",D3,Operasional,Staf,Bandung,"[1, 3)",PKWT,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+P,"[25, 30)",S1,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+P,"[25, 30)",S2,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+P,"[25, 30)",S1,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[0, 5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+P,"[25, 30)",S1,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[30, 35)",S1,Operasional,Supervisor,Bandung,"[1, 3)",PKWT,"[7.5e+06, 1e+07)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+P,"[25, 30)",S1,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+P,"[25, 30)",S1,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+P,"[25, 30)",S1,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+P,"[25, 30)",S1,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+P,"[25, 30)",S1,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+P,"[25, 30)",SMA/SMK,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[500000, 1e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S2,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2, 2.5)","[1, 3)",Ya
+L,"[30, 35)",S2,Operasional,Supervisor,Bandung,"[1, 3)",PKWT,"[7.5e+06, 1e+07)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[25, 30)",SMA/SMK,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[30, 35)",D3,Operasional,Staf,Bandung,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[30, 35)",SMA/SMK,Operasional,Staf,Jakarta,"[1, 3)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[30, 35)",D3,Operasional,Supervisor,Jakarta,"[1, 3)",Tetap,"[7.5e+06, 1e+07)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[30, 35)",SMA/SMK,Operasional,Supervisor,Jakarta,"[1, 3)",Tetap,"[7.5e+06, 1e+07)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[30, 35)",S1,Operasional,Supervisor,Jakarta,"[1, 3)",Tetap,"[7.5e+06, 1e+07)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Tidak
+L,"[30, 35)",S1,Operasional,Supervisor,Jakarta,"[1, 3)",Tetap,"[7.5e+06, 1e+07)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[25, 30)",S2,Operasional,Senior Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2, 2.5)","[1, 3)",Ya
+L,"[30, 35)",S1,Operasional,Supervisor,Jakarta,"[1, 3)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S2,Operasional,Supervisor,Jakarta,"[1, 3)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[50, 55)",S1,Operasional,Supervisor,Jakarta,"[1, 3)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[25, 30)",D3,Operasional,Senior Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[25, 30)",S2,Operasional,Senior Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[25, 30)",S2,Operasional,Senior Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[25, 30)",S2,Operasional,Senior Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[25, 30)",S2,Operasional,Senior Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S2,Operasional,Senior Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[25, 30)",S2,Operasional,Senior Staf,Bandung,"[3, 5)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Operasional,Senior Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Operasional,Senior Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",SMA/SMK,Operasional,Senior Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S2,Operasional,Senior Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[25, 30)",S1,Operasional,Senior Staf,Bandung,"[3, 5)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S2,Operasional,Senior Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Operasional,Senior Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Operasional,Senior Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Operasional,Senior Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[25, 30)",S1,Operasional,Senior Staf,Jakarta,"[3, 5)",PKWT,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Operasional,Senior Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S2,Operasional,Senior Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[2, 2.5)","[1, 3)",Ya
+L,"[30, 35)",S1,Operasional,Senior Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Operasional,Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Ya
+P,"[30, 35)",S2,Operasional,Staf,Bandung,"[3, 5)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S2,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Operasional,Staf,Bandung,"[3, 5)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",SMA/SMK,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",SMA/SMK,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Operasional,Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Ya
+P,"[35, 40)",SMA/SMK,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[35, 40)",S1,Operasional,Staf,Jakarta,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[2.5, 3)","[1, 3)",Ya
+P,"[35, 40)",S1,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[35, 40)",S2,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[35, 40)",S1,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[35, 40)",S1,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[35, 40)",S1,Operasional,Staf,Bandung,"[3, 5)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[35, 40)",S1,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[35, 40)",S1,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Operasional,Staf,Bandung,"[3, 5)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[35, 40)",SMA/SMK,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[35, 40)",S1,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[35, 40)",D3,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",SMA/SMK,Operasional,Supervisor,Jakarta,"[3, 5)",PKWT,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[45, 50)",D3,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[45, 50)",S2,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[45, 50)",S1,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[45, 50)",SMA/SMK,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[45, 50)",D3,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[45, 50)",S2,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[45, 50)",D3,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[18, 25)",S1,Operasional,Manajer,Jakarta,"[5, 10)",Tetap,"[0, 5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[25, 30)",S2,Pemasaran,Manajer,Jakarta,"[5, 10)",PKWT,"[0, 5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S2,Pemasaran,Manajer,Jakarta,"[5, 10)",Tetap,"[0, 5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",SMA/SMK,Pemasaran,Manajer,Jakarta,"[5, 10)",Tetap,"[0, 5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Pemasaran,Manajer,Jakarta,"[5, 10)",Tetap,"[0, 5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",SMA/SMK,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",SMA/SMK,Pemasaran,Senior Staf,Jakarta,"[5, 10)",PKWT,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",SMA/SMK,Operasional,Supervisor,Jakarta,"[3, 5)",PKWT,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[2, 2.5)","[1, 3)",Ya
+L,"[30, 35)",D3,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[45, 50)",S2,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Ya
+L,"[30, 35)",S1,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Pemasaran,Senior Staf,Jakarta,"[5, 10)",PKWT,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Pemasaran,Senior Staf,Jakarta,"[5, 10)",PKWT,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",D3,Pemasaran,Senior Staf,Jakarta,"[5, 10)",PKWT,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S2,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S2,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Pemasaran,Senior Staf,Bandung,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S2,Pemasaran,Senior Staf,Bandung,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",D3,Pemasaran,Senior Staf,Bandung,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Pemasaran,Senior Staf,Bandung,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Pemasaran,Senior Staf,Bandung,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Pemasaran,Senior Staf,Bandung,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Pemasaran,Senior Staf,Bandung,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Pemasaran,Senior Staf,Bandung,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",SMA/SMK,Pemasaran,Senior Staf,Bandung,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Pemasaran,Senior Staf,Bandung,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[45, 50)",S1,Operasional,Supervisor,Jakarta,"[3, 5)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3, 3.5)","[1, 3)",Ya
+L,"[30, 35)",SMA/SMK,Operasional,Supervisor,Jakarta,"[3, 5)",PKWT,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[2, 2.5)","[1, 3)",Ya
+P,"[30, 35)",S1,Pemasaran,Senior Staf,Bandung,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",SMA/SMK,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",D3,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S2,Pemasaran,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Pemasaran,Senior Staf,Jakarta,"[5, 10)",PKWT,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Penjualan,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",SMA/SMK,Penjualan,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",D3,Penjualan,Senior Staf,Jakarta,"[5, 10)",PKWT,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[3, 5)",Tidak
+P,"[30, 35)",D3,Penjualan,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+P,"[30, 35)",S1,Penjualan,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3, 3.5)","[1, 3)",Tidak
+L,"[30, 35)",S1,Penjualan,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[30, 35)",S1,Penjualan,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[30, 35)",S1,Penjualan,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[30, 35)",S1,Penjualan,Senior Staf,Jakarta,"[5, 10)",PKWT,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[30, 35)",S1,Penjualan,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[30, 35)",D3,Penjualan,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[30, 35)",S1,Penjualan,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[30, 35)",S1,Penjualan,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[30, 35)",S1,Operasional,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Ya
+L,"[30, 35)",S1,Penjualan,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[30, 35)",D3,Penjualan,Senior Staf,Jakarta,"[5, 10)",PKWT,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[30, 35)",S1,Penjualan,Senior Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[35, 40)",D3,Penjualan,Senior Staf,Jayapura,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[30, 35)",S1,Penjualan,Senior Staf,Jayapura,"[5, 10)",PKWT,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[35, 40)",SMA/SMK,Penjualan,Senior Staf,Jayapura,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[30, 35)",S1,Penjualan,Senior Staf,Jayapura,"[5, 10)",PKWT,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[35, 40)",S2,Penjualan,Senior Staf,Jayapura,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[35, 40)",S1,Penjualan,Senior Staf,Jayapura,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[30, 35)",S1,Penjualan,Senior Staf,Jayapura,"[5, 10)",PKWT,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[35, 40)",S1,Penjualan,Senior Staf,Jayapura,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[30, 35)",S1,Penjualan,Senior Staf,Makassar,"[5, 10)",PKWT,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3, 3.5)","[3, 5)",Tidak
+P,"[30, 35)",S1,Penjualan,Staf,Jakarta,"[5, 10)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[3, 5)",Tidak
+P,"[30, 35)",SMA/SMK,Penjualan,Staf,Jakarta,"[5, 10)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[35, 40)",SMA/SMK,Penjualan,Senior Staf,Makassar,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[35, 40)",S2,Penjualan,Senior Staf,Makassar,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[30, 35)",S1,Penjualan,Staf,Jakarta,"[5, 10)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[35, 40)",S1,Penjualan,Senior Staf,Makassar,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[35, 40)",D3,Penjualan,Senior Staf,Makassar,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[35, 40)",S2,Penjualan,Senior Staf,Makassar,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[35, 40)",D3,Penjualan,Senior Staf,Makassar,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[30, 35)",S1,Penjualan,Staf,Jakarta,"[5, 10)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[3, 5)",Tidak
+L,"[35, 40)",SMA/SMK,Penjualan,Senior Staf,Makassar,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[35, 40)",S2,Penjualan,Senior Staf,Makassar,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[35, 40)",S2,Penjualan,Senior Staf,Makassar,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[30, 35)",S2,Penjualan,Staf,Jakarta,"[5, 10)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[3, 5)",Tidak
+P,"[30, 35)",S2,Penjualan,Staf,Jakarta,"[5, 10)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[35, 40)",SMA/SMK,Penjualan,Senior Staf,Makassar,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",SMA/SMK,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[30, 35)",S1,Penjualan,Staf,Jakarta,"[5, 10)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[30, 35)",SMA/SMK,Penjualan,Staf,Jakarta,"[5, 10)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",S1,Operasional,Staf,Jakarta,"[5, 10)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3, 3.5)","[3, 5)",Ya
+P,"[35, 40)",D3,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[30, 35)",S1,Penjualan,Staf,Jakarta,"[5, 10)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[30, 35)",S1,Penjualan,Staf,Jakarta,"[5, 10)",PKWT,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",S2,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",S1,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[5e+06, 7.5e+06)","[1e+06, 1.5e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",S1,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[30, 35)",S1,Penjualan,Supervisor,Makassar,"[5, 10)",PKWT,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",D3,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",S2,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[30, 35)",S1,Pemasaran,Supervisor,Makassar,"[5, 10)",PKWT,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[2, 2.5)","[3, 5)",Ya
+L,"[35, 40)",D3,Pemasaran,Staf,Makassar,"[5, 10)",Tetap,"[5e+06, 7.5e+06)","[1.5e+06, 2e+06)","[3, 3.5)","[3, 5)",Ya
+P,"[35, 40)",S1,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",D3,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",S1,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",D3,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",S1,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",S1,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",S2,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[35, 40)",S2,Penjualan,Supervisor,Makassar,"[5, 10)",PKWT,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",SMA/SMK,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",S1,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[40, 45)",S2,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[40, 45)",S1,Penjualan,Staf,Jakarta,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[35, 40)",S1,Penjualan,Supervisor,Medan,"[5, 10)",PKWT,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[40, 45)",S1,Penjualan,Staf,Medan,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[40, 45)",S1,Pemasaran,Staf,Medan,"[5, 10)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Ya
+L,"[40, 45)",S2,Penjualan,Supervisor,Medan,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[40, 45)",S1,Penjualan,Supervisor,Medan,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[40, 45)",S1,Penjualan,Supervisor,Medan,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[40, 45)",S2,Penjualan,Supervisor,Medan,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[35, 40)",S1,Penjualan,Supervisor,Medan,"[5, 10)",PKWT,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[40, 45)",SMA/SMK,Penjualan,Supervisor,Medan,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[40, 45)",S1,Penjualan,Supervisor,Medan,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[40, 45)",D3,Penjualan,Supervisor,Semarang,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[40, 45)",S1,Penjualan,Supervisor,Semarang,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[40, 45)",S2,Penjualan,Supervisor,Semarang,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[35, 40)",S2,Penjualan,Supervisor,Semarang,"[5, 10)",PKWT,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[40, 45)",D3,Riset,Supervisor,Semarang,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[40, 45)",S2,Riset,Supervisor,Jakarta,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[40, 45)",D3,Riset,Supervisor,Jakarta,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[35, 40)",D3,Riset,Supervisor,Jakarta,"[5, 10)",PKWT,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[40, 45)",S2,Riset,Supervisor,Jakarta,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[40, 45)",S1,Riset,Supervisor,Jakarta,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[40, 45)",S1,Riset,Supervisor,Jakarta,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[40, 45)",D3,Riset,Supervisor,Jakarta,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[40, 45)",SMA/SMK,Riset,Supervisor,Jakarta,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[40, 45)",S1,Pemasaran,Supervisor,Semarang,"[5, 10)",PKWT,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[2, 2.5)","[5, 10)",Ya
+P,"[40, 45)",S2,Riset,Supervisor,Jakarta,"[5, 10)",PKWT,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[40, 45)",S1,Riset,Supervisor,Jakarta,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[40, 45)",SMA/SMK,Pemasaran,Supervisor,Jakarta,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Ya
+P,"[40, 45)",D3,Riset,Supervisor,Jakarta,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[2e+06, 3e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[40, 45)",SMA/SMK,Riset,Supervisor,Semarang,"[5, 10)",Tetap,"[1e+07, 1.25e+07)","[3e+06, 5e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[50, 55)",S2,Riset,Supervisor,Semarang,"[5, 10)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[50, 55)",S1,Riset,Supervisor,Semarang,"[5, 10)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[50, 55)",S1,Riset,Supervisor,Semarang,"[5, 10)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[25, 30)",D3,Riset,Manajer,Jakarta,"[10, 15)",Tetap,"[0, 5e+06)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+P,"[25, 30)",S1,Riset,Manajer,Jakarta,"[10, 15)",Tetap,"[0, 5e+06)","[1.5e+06, 2e+06)","[3.5, 4)","[3, 5)",Tidak
+L,"[50, 55)",S1,Pemasaran,Supervisor,Semarang,"[5, 10)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[3.5, 4)","[3, 5)",Ya
+L,"[35, 40)",SMA/SMK,Riset,Manajer,Semarang,"[10, 15)",Tetap,"[0, 5e+06)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[35, 40)",S1,Riset,Manajer,Semarang,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[35, 40)",SMA/SMK,Riset,Manajer,Semarang,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[35, 40)",S1,Riset,Manajer,Semarang,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[25, 30)",S1,Riset,Manajer,Semarang,"[10, 15)",PKWT,"[7.5e+06, 1e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[35, 40)",S2,Riset,Manajer,Semarang,"[10, 15)",Tetap,"[1e+07, 1.25e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[35, 40)",S1,Riset,Manajer,Semarang,"[10, 15)",Tetap,"[1e+07, 1.25e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[35, 40)",S1,Riset,Manajer,Surabaya,"[10, 15)",Tetap,"[1.5e+07, 2e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[35, 40)",S1,Riset,Manajer,Surabaya,"[10, 15)",Tetap,"[1.5e+07, 2e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[35, 40)",S1,Riset,Manajer,Surabaya,"[10, 15)",Tetap,"[1.5e+07, 2e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S1,Riset,Senior Manajer,Jakarta,"[10, 15)",Tetap,"[1.5e+07, 2e+07)","[500000, 1e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S1,SDM,Senior Manajer,Jakarta,"[10, 15)",Tetap,"[1.5e+07, 2e+07)","[500000, 1e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",D3,SDM,Senior Staf,Jakarta,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S1,SDM,Senior Staf,Jakarta,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S1,SDM,Senior Staf,Jakarta,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[18, 25)",S1,Penjualan,Manajer,Surabaya,"[25, 40)",Tetap,"[1.5e+07, 2e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Ya
+P,"[35, 40)",S1,SDM,Senior Staf,Jakarta,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S1,SDM,Senior Staf,Jakarta,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",D3,SDM,Senior Staf,Jakarta,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S1,SDM,Senior Staf,Jayapura,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S1,SDM,Senior Staf,Jayapura,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S2,SDM,Senior Staf,Jayapura,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",SMA/SMK,SDM,Senior Staf,Jayapura,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S2,SDM,Senior Manajer,Makassar,"[10, 15)",PKWT,"[1.5e+07, 2e+07)","[500000, 1e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S2,SDM,Senior Staf,Makassar,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",D3,SDM,Senior Manajer,Makassar,"[10, 15)",PKWT,"[1.5e+07, 2e+07)","[1.5e+06, 2e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S1,SDM,Senior Staf,Makassar,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S1,SDM,Senior Manajer,Makassar,"[10, 15)",PKWT,"[3e+07, 4e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",SMA/SMK,SDM,Senior Manajer,Makassar,"[10, 15)",PKWT,"[3e+07, 4e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S1,SDM,Senior Staf,Makassar,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",D3,SDM,Staf,Makassar,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S1,SDM,Staf,Medan,"[10, 15)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[35, 40)",S2,SDM,Staf,Surabaya,"[10, 15)",Tetap,"[2e+07, 2.5e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[35, 40)",S1,SDM,Supervisor,Surabaya,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[40, 45)",S1,SDM,Supervisor,Surabaya,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[40, 45)",S2,SDM,Supervisor,Surabaya,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+P,"[35, 40)",S2,SDM,Senior Manajer,Medan,"[10, 15)",PKWT,"[3e+07, 4e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[40, 45)",D3,SDM,Supervisor,Surabaya,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[18, 25)",S1,Riset,Staf,Surabaya,"[25, 40)",Tetap,"[2.5e+07, 3e+07)","[5e+06, 7.5e+06)","[3.5, 4)","[5, 10)",Ya
+P,"[35, 40)",S1,SDM,Senior Staf,Medan,"[10, 15)",PKWT,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[18, 25)",S1,Riset,Staf,Surabaya,"[25, 40)",Tetap,"[2.5e+07, 3e+07)","[5e+06, 7.5e+06)","[3.5, 4)","[5, 10)",Ya
+L,"[40, 45)",S1,SDM,Supervisor,Surabaya,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Tidak
+L,"[18, 25)",D3,SDM,Manajer,Surabaya,"[25, 40)",PKWT,"[1.5e+07, 2e+07)","[3e+06, 5e+06)","[3.5, 4)","[5, 10)",Ya
+L,"[40, 45)",S1,SDM,Supervisor,Surabaya,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+L,"[40, 45)",SMA/SMK,SDM,Supervisor,Surabaya,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+L,"[40, 45)",D3,SDM,Supervisor,Surabaya,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[35, 40)",S1,SDM,Senior Staf,Medan,"[10, 15)",PKWT,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[4, 4.5)","[5, 10)",Tidak
+L,"[40, 45)",S2,SDM,Supervisor,Surabaya,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+L,"[40, 45)",S1,SDM,Supervisor,Surabaya,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+L,"[35, 40)",S1,SDM,Staf,Surabaya,"[10, 15)",PKWT,"[2.5e+07, 3e+07)","[5e+06, 7.5e+06)","[4, 4.5)","[5, 10)",Tidak
+L,"[40, 45)",S1,SDM,Supervisor,Surabaya,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+L,"[40, 45)",SMA/SMK,TI,Supervisor,Surabaya,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[35, 40)",D3,TI,Supervisor,Medan,"[10, 15)",PKWT,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[40, 45)",S2,TI,Supervisor,Semarang,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[40, 45)",D3,TI,Supervisor,Semarang,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[40, 45)",D3,TI,Supervisor,Semarang,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[40, 45)",S1,TI,Supervisor,Semarang,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[40, 45)",SMA/SMK,TI,Supervisor,Semarang,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[40, 45)",D3,TI,Supervisor,Semarang,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[45, 50)",D3,TI,Supervisor,Semarang,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[40, 45)",S1,TI,Supervisor,Semarang,"[10, 15)",PKWT,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[45, 50)",S1,TI,Supervisor,Semarang,"[10, 15)",Tetap,"[1.25e+07, 1.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[45, 50)",S2,TI,Supervisor,Semarang,"[10, 15)",Tetap,"[2e+07, 2.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[45, 50)",S2,TI,Supervisor,Semarang,"[10, 15)",Tetap,"[2e+07, 2.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[45, 50)",S1,TI,Supervisor,Semarang,"[10, 15)",Tetap,"[2e+07, 2.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[45, 50)",S2,TI,Supervisor,Semarang,"[10, 15)",Tetap,"[2e+07, 2.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[40, 45)",SMA/SMK,TI,Supervisor,Semarang,"[10, 15)",PKWT,"[2e+07, 2.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[15, 20)",Tidak
+P,"[40, 45)",S1,TI,Supervisor,Semarang,"[10, 15)",PKWT,"[2e+07, 2.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[15, 20)",Tidak
+P,"[40, 45)",SMA/SMK,TI,Manajer,Semarang,"[15, 20)",PKWT,"[1.5e+07, 2e+07)","[3e+06, 5e+06)","[4, 4.5)","[15, 20)",Tidak
+P,"[40, 45)",S1,TI,Manajer,Semarang,"[15, 20)",Tetap,"[1.5e+07, 2e+07)","[3e+06, 5e+06)","[4, 4.5)","[5, 10)",Tidak
+L,"[40, 45)",D3,TI,Manajer,Surabaya,"[15, 20)",Tetap,"[1.5e+07, 2e+07)","[5e+06, 7.5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[40, 45)",S1,TI,Senior Manajer,Semarang,"[15, 20)",PKWT,"[3e+07, 4e+07)","[2e+06, 3e+06)","[4, 4.5)","[15, 20)",Tidak
+L,"[40, 45)",S1,TI,Manajer,Surabaya,"[15, 20)",Tetap,"[1.5e+07, 2e+07)","[5e+06, 7.5e+06)","[4, 4.5)","[5, 10)",Tidak
+L,"[40, 45)",S1,TI,Manajer,Surabaya,"[15, 20)",Tetap,"[1.5e+07, 2e+07)","[5e+06, 7.5e+06)","[4, 4.5)","[5, 10)",Tidak
+L,"[40, 45)",S1,TI,Manajer,Surabaya,"[15, 20)",Tetap,"[1.5e+07, 2e+07)","[5e+06, 7.5e+06)","[4, 4.5)","[5, 10)",Tidak
+L,"[40, 45)",S1,TI,Manajer,Surabaya,"[15, 20)",Tetap,"[1.5e+07, 2e+07)","[5e+06, 7.5e+06)","[4, 4.5)","[5, 10)",Tidak
+L,"[40, 45)",S1,TI,Manajer,Surabaya,"[15, 20)",Tetap,"[1.5e+07, 2e+07)","[5e+06, 7.5e+06)","[4, 4.5)","[5, 10)",Tidak
+P,"[40, 45)",S1,TI,Manajer,Semarang,"[15, 20)",Tetap,"[1.5e+07, 2e+07)","[7.5e+06, 1e+07)","[4, 4.5)","[5, 10)",Tidak
+P,"[40, 45)",S1,TI,Manajer,Surabaya,"[15, 20)",Tetap,"[1.5e+07, 2e+07)","[7.5e+06, 1e+07)","[4, 4.5)","[10, 15)",Tidak
+P,"[45, 50)",D3,TI,Senior Manajer,Surabaya,"[15, 20)",Tetap,"[3e+07, 4e+07)","[3e+06, 5e+06)","[4, 4.5)","[10, 15)",Tidak
+P,"[45, 50)",S1,TI,Senior Staf,Surabaya,"[15, 20)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[4, 4.5)","[10, 15)",Tidak
+P,"[45, 50)",S1,TI,Senior Staf,Surabaya,"[15, 20)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[4, 4.5)","[10, 15)",Tidak
+P,"[45, 50)",D3,TI,Supervisor,Surabaya,"[15, 20)",Tetap,"[2e+07, 2.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[10, 15)",Tidak
+P,"[45, 50)",S2,TI,Supervisor,Surabaya,"[15, 20)",Tetap,"[2e+07, 2.5e+07)","[3e+06, 5e+06)","[4, 4.5)","[10, 15)",Tidak
+P,"[45, 50)",S2,TI,Supervisor,Surabaya,"[15, 20)",Tetap,"[3e+07, 4e+07)","[3e+06, 5e+06)","[4, 4.5)","[10, 15)",Tidak
+P,"[40, 45)",D3,TI,Senior Manajer,Surabaya,"[15, 20)",PKWT,"[3e+07, 4e+07)","[7.5e+06, 1e+07)","[4, 4.5)","[15, 20)",Tidak
+P,"[50, 55)",S1,TI,Supervisor,Surabaya,"[15, 20)",Tetap,"[3e+07, 4e+07)","[3e+06, 5e+06)","[4.5, 5.1)","[10, 15)",Tidak
+P,"[50, 55)",S1,TI,Supervisor,Surabaya,"[15, 20)",PKWT,"[3e+07, 4e+07)","[7.5e+06, 1e+07)","[4, 4.5)","[15, 20)",Tidak
+P,"[25, 30)",S2,TI,Senior Staf,Surabaya,"[20, 25)",PKWT,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[4, 4.5)","[15, 20)",Tidak
+P,"[25, 30)",S1,TI,Senior Staf,Surabaya,"[20, 25)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[4.5, 5.1)","[10, 15)",Tidak
+P,"[25, 30)",S1,TI,Senior Staf,Surabaya,"[20, 25)",Tetap,"[7.5e+06, 1e+07)","[2e+06, 3e+06)","[4.5, 5.1)","[10, 15)",Tidak
+L,"[25, 30)",S1,TI,Staf,Surabaya,"[20, 25)",PKWT,"[2.5e+07, 3e+07)","[5e+06, 7.5e+06)","[4, 4.5)","[15, 20)",Tidak
+L,"[30, 35)",S1,TI,Staf,Surabaya,"[25, 40)",Tetap,"[2.5e+07, 3e+07)","[5e+06, 7.5e+06)","[3.5, 4)","[10, 15)",Ya
+P,"[25, 30)",S1,TI,Senior Staf,Surabaya,"[20, 25)",Tetap,"[1.5e+07, 2e+07)","[2e+06, 3e+06)","[4.5, 5.1)","[15, 20)",Tidak
+P,"[25, 30)",S1,TI,Senior Staf,Surabaya,"[20, 25)",Tetap,"[3e+07, 4e+07)","[2e+06, 3e+06)","[4.5, 5.1)","[15, 20)",Tidak
+P,"[25, 30)",S1,TI,Staf,Surabaya,"[20, 25)",Tetap,"[2.5e+07, 3e+07)","[7.5e+06, 1e+07)","[4.5, 5.1)","[15, 20)",Tidak
+P,"[25, 30)",S1,TI,Staf,Surabaya,"[20, 25)",Tetap,"[2.5e+07, 3e+07)","[7.5e+06, 1e+07)","[4.5, 5.1)","[15, 20)",Tidak
+P,"[40, 45)",SMA/SMK,TI,Staf,Surabaya,"[25, 40)",Tetap,"[2.5e+07, 3e+07)","[7.5e+06, 1e+07)","[4.5, 5.1)","[15, 20)",Tidak
+P,"[40, 45)",S1,TI,Supervisor,Surabaya,"[25, 40)",Tetap,"[3e+07, 4e+07)","[7.5e+06, 1e+07)","[4.5, 5.1)","[15, 20)",Tidak

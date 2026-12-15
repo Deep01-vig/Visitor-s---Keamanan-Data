@@ -1,0 +1,6 @@
+generator,kualitas_sdmetrics,TSTR_bal_acc,TRTR_bal_acc,exact_match,DCR_train,DCR_holdout,MIA_AUC,detik_eval
+gaussian_copula,0.842,0.5,0.5,0.0,1.1061,1.1362,0.482,2.1
+ctgan,0.768,0.495,0.5,0.0,1.1982,1.1845,0.534,2.2
+dp_aim_eps1.0,0.886,0.5,0.5,0.0,1.5596,1.598,0.521,9.0
+dp_aim_eps5.0,0.974,0.492,0.5,0.0,1.5442,1.5388,0.471,1.1
+smote,0.907,0.467,0.5,0.0,1.0288,1.0383,0.619,3.2

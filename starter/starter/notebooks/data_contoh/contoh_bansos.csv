@@ -1,0 +1,501 @@
+nik,nama_kepala_keluarga,jenis_kelamin,umur,desa,rw,jumlah_anggota_keluarga,pekerjaan,penghasilan_bulanan,status_rumah,jenis_lantai,anggota_disabilitas,desil_kesejahteraan,penerima_bantuan
+9995700226826191,Dinda Maulana,P,32,Bojongsoang,7,4,Wiraswasta,3050000,Milik Sendiri,Keramik,Ya,4,Tidak
+9989044410017033,Wahyu Permana,L,56,Dayeuhkolot,4,4,Buruh Harian,2400000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9905498067172411,Fitri Setiawan,P,36,Cipagalo,9,4,Karyawan Swasta,3900000,Milik Sendiri,Semen,Tidak,8,Tidak
+9930973748995033,Oki Lestari,L,64,Sukapura,9,5,Tidak Bekerja,300000,Sewa,Tanah,Tidak,1,PKH
+9953068826710274,Rizky Siregar,L,38,Dayeuhkolot,9,5,Tidak Bekerja,600000,Milik Sendiri,Keramik,Tidak,2,Tidak
+9920042826408370,Nanda Syahputra,L,37,Dayeuhkolot,11,5,Tidak Bekerja,950000,Milik Sendiri,Keramik,Tidak,4,PKH
+9941983943472349,Joko Kusuma,L,45,Pasawahan,5,3,Ojek Daring,3750000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9978350515224120,Cahyo Anggraini,L,36,Tegalluar,7,4,Wiraswasta,5600000,Sewa,Keramik,Tidak,9,BLT Desa
+9953558108770134,Dimas Santoso,L,28,Lengkong,9,3,Buruh Harian,2150000,Milik Sendiri,Keramik,Tidak,7,BLT Desa
+9951651529609396,Hafiz Purnama,L,42,Sukapura,6,4,Buruh Harian,4250000,Sewa,Keramik,Tidak,5,Tidak
+9973840643937667,Wahyu Suryadi,L,42,Lengkong,11,5,Karyawan Swasta,3050000,Milik Sendiri,Semen,Tidak,4,PKH
+9994125714089756,Fajar Ramadhan,L,57,Pasawahan,7,5,Tidak Bekerja,1100000,Milik Sendiri,Tanah,Tidak,1,PKH
+9972668626625555,Ayu Kurniawan,P,38,Bojongsari,5,2,Ojek Daring,3850000,Milik Sendiri,Semen,Tidak,9,Tidak
+9995496724055292,Eka Simanjuntak,P,55,Bojongsoang,4,3,Pedagang,3250000,Sewa,Tanah,Tidak,5,Tidak
+9946674473973190,Gilang Wijaya,L,63,Buahbatu,9,4,Karyawan Swasta,4200000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9976951603849715,Umar Tambunan,L,63,Tegalluar,5,3,Buruh Harian,3000000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9963195565518305,Rangga Saputra,L,35,Margahayu,10,3,Pedagang,5500000,Sewa,Semen,Tidak,9,Tidak
+9946947214552102,Ratna Pratama,P,45,Pasawahan,4,3,Wiraswasta,3200000,Milik Sendiri,Keramik,Tidak,9,BLT Desa
+9984849223763701,Nadia Kusuma,P,53,Pasawahan,8,5,Pedagang,2350000,Milik Sendiri,Semen,Ya,4,PKH
+9988101592030942,Dimas Kusuma,L,40,Pasawahan,7,4,Karyawan Swasta,2500000,Sewa,Semen,Tidak,2,BPNT
+9945656142196110,Tiara Wijaya,P,60,Lengkong,4,4,Buruh Harian,2600000,Sewa,Semen,Tidak,5,Tidak
+9977438655275926,Lutfi Kurniawan,L,52,Bojongsari,6,2,Ojek Daring,2100000,Menumpang,Keramik,Tidak,4,BPNT
+9971271903293588,Yusuf Sembiring,L,33,Tegalluar,3,4,Petani,2350000,Milik Sendiri,Semen,Tidak,7,Tidak
+9952774047157231,Rizky Lubis,L,31,Sukamenak,4,4,Buruh Harian,2200000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9981125031660139,Irfan Maulana,L,63,Cangkuang,12,5,Buruh Harian,2200000,Milik Sendiri,Semen,Tidak,5,Tidak
+9915157464086388,Wahyu Purnama,L,53,Tegalluar,11,8,Pedagang,2250000,Milik Sendiri,Semen,Tidak,6,Tidak
+9982333799007698,Hendra Simanjuntak,L,28,Cipagalo,12,2,Karyawan Swasta,4000000,Sewa,Keramik,Tidak,10,Tidak
+9984608461083632,Putra Purnama,L,61,Cipagalo,11,3,Pedagang,2550000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9976180229599671,Salsa Hidayat,P,34,Bojongsoang,7,4,Wiraswasta,2850000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9928472726914482,Eka Utami,P,60,Margahayu,9,6,PNS/TNI/Polri,6250000,Sewa,Keramik,Tidak,6,Tidak
+9912196845253554,Citra Lestari,P,28,Margahayu,5,2,Pedagang,2550000,Sewa,Keramik,Tidak,8,Tidak
+9975190731848724,Oki Rahayu,L,44,Pasawahan,11,6,Buruh Harian,1600000,Menumpang,Keramik,Tidak,2,Tidak
+9962010922450901,Nanda Hidayat,L,49,Cipagalo,12,5,Buruh Harian,2550000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9935881959964717,Wulan Utami,P,59,Citeureup,1,3,Karyawan Swasta,3500000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9964139347564147,Joko Tambunan,L,54,Buahbatu,11,4,PNS/TNI/Polri,6400000,Sewa,Keramik,Tidak,9,Tidak
+9911454224261093,Wahyu Firmansyah,L,58,Sukamenak,1,4,Pedagang,2600000,Milik Sendiri,Semen,Tidak,4,Tidak
+9966742561908913,Budi Hidayat,L,69,Sukamenak,3,2,Tidak Bekerja,550000,Sewa,Keramik,Ya,1,PKH
+9917161685039489,Made Hidayat,L,65,Bojongsari,7,5,PNS/TNI/Polri,3600000,Sewa,Semen,Tidak,3,BPNT
+9970842687399568,Zaki Pratama,L,41,Sukamenak,12,5,Buruh Harian,1950000,Menumpang,Keramik,Tidak,3,Tidak
+9954113485378703,Anisa Setiawan,P,32,Bojongsari,7,3,Karyawan Swasta,4450000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9949595092456861,Dinda Utami,P,46,Bojongsoang,2,3,Petani,1400000,Milik Sendiri,Semen,Tidak,4,Tidak
+9936474840945702,Ratna Permana,P,68,Bojongsari,9,5,Petani,1400000,Sewa,Tanah,Tidak,1,PKH
+9914930209498939,Putri Gunawan,P,35,Bojongsari,12,5,Pedagang,3700000,Milik Sendiri,Semen,Tidak,7,Tidak
+9942134874829108,Joko Purnama,L,41,Lengkong,7,5,Buruh Harian,1550000,Milik Sendiri,Tanah,Tidak,4,Tidak
+9989756660260349,Lestari Tambunan,P,54,Pasawahan,7,3,Pedagang,2650000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9948801885988391,Yusuf Siregar,L,60,Bojongsoang,7,4,Karyawan Swasta,5250000,Sewa,Keramik,Tidak,9,Tidak
+9997460814611262,Rangga Maulana,L,25,Citeureup,2,5,Karyawan Swasta,5750000,Sewa,Semen,Tidak,8,Tidak
+9987551921334247,Maya Suryadi,P,25,Lengkong,3,4,Wiraswasta,3900000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9962228057515240,Sandi Wibowo,L,39,Cangkuang,12,4,Petani,2300000,Sewa,Semen,Tidak,3,Tidak
+9909399141596286,Ayu Setiawan,P,64,Citeureup,9,6,Karyawan Swasta,3300000,Milik Sendiri,Semen,Tidak,5,Tidak
+9925175095398817,Anisa Situmorang,P,56,Buahbatu,11,5,Pedagang,4200000,Menumpang,Keramik,Ya,6,Tidak
+9993445517902951,Krisna Ramadhan,L,59,Bojongsari,2,6,Buruh Harian,3100000,Menumpang,Keramik,Tidak,3,BPNT
+9984181632116878,Ilham Situmorang,L,41,Dayeuhkolot,3,3,Wiraswasta,3900000,Sewa,Keramik,Tidak,9,Tidak
+9981032452997839,Cahyo Hidayat,L,40,Tegalluar,12,4,Pedagang,2150000,Milik Sendiri,Semen,Ya,2,PKH
+9975117350829133,Arief Saputra,L,48,Cipagalo,6,3,Petani,1900000,Milik Sendiri,Semen,Tidak,6,Tidak
+9940907247663323,Umar Purnama,L,34,Bojongsari,1,3,Pedagang,3450000,Milik Sendiri,Semen,Tidak,8,Tidak
+9984812036081422,Dimas Nugroho,L,47,Bojongsoang,5,4,Karyawan Swasta,4800000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9908115863894195,Rangga Tambunan,L,35,Sukapura,7,4,Karyawan Swasta,3500000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9943286937974219,Zaki Permana,L,51,Margahayu,10,3,Buruh Harian,1650000,Sewa,Keramik,Tidak,3,BLT Desa
+9964568367112108,Zaki Syahputra,L,63,Cipagalo,10,3,Tidak Bekerja,450000,Milik Sendiri,Keramik,Tidak,3,Tidak
+9924166506240829,Dewi Purnama,P,39,Bojongsoang,5,2,Wiraswasta,1800000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9924482480503804,Putri Setiawan,P,57,Tegalluar,3,4,Buruh Harian,1050000,Milik Sendiri,Semen,Tidak,2,PKH
+9979981612374103,Sari Hutapea,P,53,Sukamenak,4,4,Pedagang,4650000,Menumpang,Keramik,Tidak,8,Tidak
+9925581969710862,Gilang Purnama,L,29,Cangkuang,12,4,Wiraswasta,2900000,Milik Sendiri,Semen,Tidak,7,Tidak
+9977371769850470,Fitri Kurniawan,P,40,Citeureup,1,7,Pedagang,2400000,Milik Sendiri,Semen,Tidak,6,Tidak
+9948972173430679,Vina Lestari,P,59,Buahbatu,9,7,Buruh Harian,2650000,Milik Sendiri,Tanah,Tidak,1,BPNT
+9903657733177995,Eko Rahman,L,41,Buahbatu,1,3,Tidak Bekerja,800000,Milik Sendiri,Semen,Tidak,2,PKH
+9919874436646020,Gilang Santoso,L,35,Citeureup,11,6,Buruh Harian,1900000,Milik Sendiri,Semen,Tidak,4,PKH
+9935037485373614,Gilang Purnama,L,40,Dayeuhkolot,9,2,Petani,1300000,Milik Sendiri,Semen,Ya,3,BPNT
+9919809659621427,Teguh Anggraini,L,38,Sukapura,10,4,Tidak Bekerja,250000,Milik Sendiri,Semen,Tidak,2,PKH
+9934006534332247,Gilang Situmorang,L,57,Bojongsari,12,5,Pedagang,3850000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9917150644064412,Dinda Tambunan,P,29,Margahayu,5,4,Tidak Bekerja,550000,Milik Sendiri,Semen,Tidak,2,BPNT
+9944366811830988,Oki Hakim,L,48,Dayeuhkolot,2,6,Ojek Daring,2700000,Sewa,Keramik,Tidak,3,PKH
+9924746908817457,Anisa Santoso,P,42,Lengkong,5,3,Buruh Harian,3200000,Milik Sendiri,Semen,Ya,8,Tidak
+9989803357980783,Yusuf Wijaya,L,40,Bojongsari,6,6,Karyawan Swasta,5100000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9998501363165166,Irfan Anggraini,L,38,Buahbatu,4,1,Buruh Harian,2250000,Milik Sendiri,Semen,Tidak,10,Tidak
+9994259360064589,Eko Saputra,L,35,Cipagalo,9,6,Pedagang,3150000,Milik Sendiri,Semen,Tidak,4,Tidak
+9950492894889680,Citra Kurniawan,P,42,Citeureup,5,6,Karyawan Swasta,6100000,Milik Sendiri,Semen,Tidak,9,Tidak
+9993345572147087,Lestari Kurniawan,P,36,Lengkong,8,4,Buruh Harian,2050000,Sewa,Keramik,Tidak,3,Tidak
+9976338048577147,Anisa Nasution,P,32,Bojongsoang,11,4,Pedagang,2750000,Milik Sendiri,Semen,Tidak,7,Tidak
+9944113872508849,Hendra Nasution,L,43,Pasawahan,11,4,Karyawan Swasta,3800000,Sewa,Keramik,Tidak,9,Tidak
+9937657872165716,Sandi Gunawan,L,45,Tegalluar,9,6,Tidak Bekerja,600000,Milik Sendiri,Semen,Tidak,2,PKH
+9911389535319279,Nadia Rahman,P,40,Lengkong,2,3,Wiraswasta,3100000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9944497675493911,Wulan Siregar,P,39,Lengkong,6,3,Buruh Harian,1750000,Milik Sendiri,Keramik,Tidak,4,BPNT
+9903907573538809,Yuni Utami,P,46,Bojongsoang,10,2,Tidak Bekerja,700000,Milik Sendiri,Tanah,Tidak,1,BPNT
+9956132378885884,Rina Wijaya,P,41,Lengkong,10,3,Buruh Harian,2300000,Sewa,Keramik,Tidak,5,Tidak
+9950636998047596,Faisal Lubis,L,46,Tegalluar,12,7,Buruh Harian,2350000,Sewa,Tanah,Tidak,1,BPNT
+9911197409760465,Teguh Anggraini,L,46,Sukapura,9,3,Petani,1700000,Milik Sendiri,Semen,Tidak,8,Tidak
+9977775062398978,Oki Rahayu,L,59,Tegalluar,4,2,Ojek Daring,3100000,Sewa,Keramik,Tidak,8,Tidak
+9968089070326952,Gilang Wibowo,L,38,Bojongsoang,10,6,Petani,1800000,Milik Sendiri,Semen,Tidak,4,Tidak
+9937114348958035,Intan Situmorang,P,42,Dayeuhkolot,1,4,Nelayan,1750000,Milik Sendiri,Semen,Tidak,3,Tidak
+9985696227521293,Zaki Simanjuntak,L,44,Margahayu,11,4,Wiraswasta,4400000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9977978830259910,Rangga Santoso,L,40,Bojongsari,6,4,Buruh Harian,2600000,Milik Sendiri,Semen,Tidak,8,Tidak
+9997295621352731,Maya Wijaya,P,42,Dayeuhkolot,5,2,Pedagang,3850000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9988664272958357,Bayu Santoso,L,41,Tegalluar,10,4,Tidak Bekerja,400000,Milik Sendiri,Semen,Tidak,4,Tidak
+9937484234302904,Nurul Nugroho,P,34,Lengkong,9,6,Tidak Bekerja,950000,Milik Sendiri,Tanah,Tidak,1,PKH
+9901743444345922,Hafiz Purnama,L,60,Sukamenak,7,5,PNS/TNI/Polri,5100000,Menumpang,Keramik,Tidak,8,Tidak
+9939116070615530,Dedi Santoso,L,47,Lengkong,3,4,Wiraswasta,2800000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9931856218576916,Irfan Hutapea,L,20,Buahbatu,10,2,Buruh Harian,2700000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9901705263053358,Faisal Nugroho,L,38,Cangkuang,1,5,Karyawan Swasta,5150000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9983689751575341,Citra Nasution,P,19,Tegalluar,1,5,Pedagang,1800000,Sewa,Semen,Tidak,2,Tidak
+9936084100368013,Oki Permana,L,38,Cipagalo,5,5,Karyawan Swasta,6050000,Sewa,Keramik,Tidak,7,Tidak
+9908247057724022,Rizky Tambunan,L,34,Margahayu,7,6,Buruh Harian,2150000,Sewa,Semen,Tidak,4,PKH
+9916575479080823,Nadia Hutapea,P,47,Bojongsari,3,3,Buruh Harian,1700000,Sewa,Tanah,Ya,1,PKH
+9987636595197302,Yoga Nasution,L,50,Cilame,7,6,Petani,1550000,Menumpang,Tanah,Tidak,1,PKH
+9978351122155522,Dimas Firmansyah,L,31,Bojongsoang,10,2,Karyawan Swasta,8000000,Milik Sendiri,Keramik,Tidak,10,BLT Desa
+9978800115912827,Hendra Lubis,L,19,Cipagalo,10,4,Buruh Harian,2400000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9964712284165728,Teguh Rahayu,L,25,Margahayu,7,5,Karyawan Swasta,3650000,Menumpang,Semen,Ya,1,PKH
+9966897710959815,Hana Purnama,P,39,Sukamenak,6,5,Karyawan Swasta,3650000,Milik Sendiri,Semen,Tidak,4,BPNT
+9912987735854140,Putri Kurniawan,P,38,Cipagalo,11,2,Tidak Bekerja,1000000,Sewa,Semen,Ya,3,BPNT
+9945932691058545,Umar Wijaya,L,57,Cipagalo,7,3,Tidak Bekerja,450000,Milik Sendiri,Tanah,Tidak,2,PKH
+9999919937101105,Sari Ramadhan,P,48,Sukapura,2,5,Buruh Harian,2800000,Menumpang,Keramik,Tidak,5,Tidak
+9980237020163957,Rangga Pratama,L,36,Dayeuhkolot,9,5,Karyawan Swasta,6650000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9974671703453469,Nurul Santoso,P,49,Lengkong,4,4,Tidak Bekerja,650000,Milik Sendiri,Tanah,Tidak,1,BPNT
+9936547528340641,Rangga Lestari,L,36,Cipagalo,6,3,Pedagang,2700000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9979027772048197,Nanda Tambunan,L,39,Dayeuhkolot,11,3,Buruh Harian,2950000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9952354259256844,Ayu Anggraini,P,56,Sukapura,1,6,Pedagang,4800000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9984105283938316,Ratna Nasution,P,34,Citeureup,10,3,Pedagang,3250000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9984359712934987,Rangga Permana,L,50,Margahayu,6,4,Pedagang,1350000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9986871469604920,Agus Utami,L,56,Dayeuhkolot,1,5,Wiraswasta,2450000,Menumpang,Tanah,Tidak,1,PKH
+9998213850559499,Yoga Sembiring,L,57,Lengkong,11,4,Karyawan Swasta,5100000,Milik Sendiri,Semen,Tidak,9,Tidak
+9980382650562826,Taufik Nasution,L,26,Lengkong,8,5,Pedagang,3700000,Sewa,Semen,Tidak,4,Tidak
+9993636581089061,Hendra Firmansyah,L,39,Sukapura,11,4,Tidak Bekerja,950000,Milik Sendiri,Semen,Tidak,3,BPNT
+9979619599028170,Sandi Utami,L,41,Lengkong,6,3,Tidak Bekerja,400000,Milik Sendiri,Keramik,Tidak,2,PKH
+9935333132844408,Bayu Purnama,L,38,Margahayu,1,4,Ojek Daring,2800000,Milik Sendiri,Semen,Tidak,6,Tidak
+9926582820202460,Hendra Rahman,L,55,Cipagalo,4,3,Buruh Harian,2000000,Sewa,Keramik,Tidak,6,Tidak
+9930892396200482,Dimas Simanjuntak,L,47,Buahbatu,11,5,Tidak Bekerja,500000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9955258404437516,Fitri Wijaya,P,43,Margahayu,8,4,Pedagang,2550000,Menumpang,Semen,Tidak,5,Tidak
+9963154146948033,Cahyo Gunawan,L,27,Tegalluar,4,5,Pedagang,2900000,Menumpang,Keramik,Tidak,1,PKH
+9926047775628075,Yuni Wijaya,P,28,Citeureup,9,5,Pedagang,2050000,Milik Sendiri,Semen,Tidak,5,Tidak
+9977412107931037,Nanda Nugroho,L,40,Cangkuang,7,4,Petani,2000000,Sewa,Semen,Tidak,3,BPNT
+9931842943118223,Cahyo Kusuma,L,54,Bojongsari,5,6,Wiraswasta,5500000,Milik Sendiri,Semen,Tidak,8,Tidak
+9974502075062959,Maya Nugroho,P,40,Buahbatu,2,3,Buruh Harian,2450000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9908109912213995,Ilham Wijaya,L,34,Bojongsoang,6,6,Ojek Daring,4050000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9947498407599604,Lestari Purnama,P,44,Pasawahan,1,5,Wiraswasta,2350000,Sewa,Tanah,Tidak,1,PKH
+9969898301021445,Arief Kurniawan,L,44,Buahbatu,2,5,Buruh Harian,1900000,Milik Sendiri,Keramik,Tidak,4,Tidak
+9934360203765114,Dinda Pratama,P,47,Cilame,5,4,Ojek Daring,3700000,Sewa,Keramik,Tidak,5,Tidak
+9917063351332912,Teguh Syahputra,L,29,Cipagalo,5,4,Ojek Daring,2650000,Menumpang,Keramik,Tidak,3,BPNT
+9969863557432659,Nanda Hakim,L,40,Cangkuang,7,2,Buruh Harian,1750000,Menumpang,Keramik,Tidak,6,Tidak
+9924630302312059,Teguh Simanjuntak,L,46,Lengkong,5,2,Petani,950000,Menumpang,Keramik,Tidak,4,BLT Desa
+9957353004455277,Mega Tambunan,P,47,Cipagalo,1,5,Tidak Bekerja,500000,Milik Sendiri,Semen,Tidak,1,BPNT
+9902068718599486,Anisa Sembiring,P,37,Lengkong,6,3,Karyawan Swasta,4350000,Sewa,Semen,Tidak,8,Tidak
+9974213312252518,Lestari Syahputra,P,53,Dayeuhkolot,6,7,PNS/TNI/Polri,3050000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9990127755492041,Zaki Permana,L,53,Bojongsoang,8,2,Petani,950000,Milik Sendiri,Tanah,Tidak,4,Tidak
+9908607323396511,Dinda Santoso,P,61,Bojongsari,2,5,Petani,1850000,Sewa,Semen,Tidak,3,BPNT
+9915085899049536,Arief Utami,L,49,Cipagalo,10,5,Petani,1750000,Sewa,Semen,Tidak,4,PKH
+9955544235944158,Dewi Pratama,P,33,Pasawahan,5,4,Buruh Harian,2550000,Sewa,Semen,Tidak,3,BPNT
+9998730300694983,Hafiz Siregar,L,37,Tegalluar,4,3,Tidak Bekerja,500000,Sewa,Semen,Ya,1,PKH
+9984002869570940,Laras Lestari,P,57,Cipagalo,2,4,Buruh Harian,2350000,Sewa,Keramik,Tidak,3,Tidak
+9998533910079318,Citra Suryadi,P,32,Cangkuang,5,3,Pedagang,2200000,Sewa,Semen,Tidak,3,Tidak
+9998006997073751,Bayu Siregar,L,29,Cangkuang,9,2,PNS/TNI/Polri,5150000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9977496790908522,Wahyu Santoso,L,66,Pasawahan,1,2,Karyawan Swasta,3000000,Milik Sendiri,Semen,Tidak,9,Tidak
+9908339199243807,Salsa Santoso,P,26,Pasawahan,4,4,Ojek Daring,3250000,Sewa,Keramik,Tidak,4,BPNT
+9946272307166775,Rizky Lubis,L,48,Cipagalo,10,4,Karyawan Swasta,2450000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9958300736066417,Nadia Kusuma,P,28,Bojongsoang,1,6,Buruh Harian,1700000,Milik Sendiri,Tanah,Ya,1,PKH
+9958356130120821,Okta Nugroho,P,53,Lengkong,11,4,Buruh Harian,2050000,Menumpang,Semen,Tidak,3,Tidak
+9964818848170154,Arief Purnama,L,50,Cipagalo,4,4,Buruh Harian,1150000,Milik Sendiri,Tanah,Tidak,1,Tidak
+9989824348239973,Dimas Setiawan,L,36,Bojongsari,6,5,Nelayan,1500000,Sewa,Semen,Tidak,1,PKH
+9936689876334703,Yoga Permana,L,48,Pasawahan,8,5,Buruh Harian,3200000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9973453764675648,Nanda Nasution,L,21,Buahbatu,11,3,Buruh Harian,1900000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9973385463860115,Wulan Anggraini,P,49,Buahbatu,10,3,Petani,1600000,Milik Sendiri,Tanah,Tidak,2,BPNT
+9991564764451573,Ilham Rahman,L,34,Buahbatu,9,3,Pedagang,1700000,Milik Sendiri,Keramik,Tidak,4,BPNT
+9928248980923568,Taufik Purnama,L,53,Dayeuhkolot,2,5,Karyawan Swasta,5500000,Milik Sendiri,Tanah,Tidak,6,Tidak
+9925611940274728,Ayu Lubis,P,36,Lengkong,2,2,Buruh Harian,2050000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9996784622953034,Wulan Simanjuntak,P,25,Citeureup,4,2,Buruh Harian,1600000,Menumpang,Keramik,Tidak,7,Tidak
+9915036241036641,Kartika Setiawan,P,33,Dayeuhkolot,11,3,PNS/TNI/Polri,6600000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9945297743084863,Hendra Hakim,L,43,Buahbatu,11,5,Karyawan Swasta,4400000,Sewa,Keramik,Tidak,6,Tidak
+9919094163626934,Taufik Saputra,L,60,Tegalluar,12,6,Petani,2450000,Milik Sendiri,Keramik,Tidak,4,Tidak
+9984382968191272,Wahyu Saputra,L,44,Sukapura,6,5,Tidak Bekerja,600000,Sewa,Semen,Tidak,2,PKH
+9994072618513203,Faisal Rahayu,L,52,Pasawahan,7,4,Nelayan,2950000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9950055361895752,Hana Saputra,P,35,Sukamenak,10,3,Buruh Harian,1850000,Sewa,Keramik,Tidak,4,PKH
+9906906619611038,Arief Maulana,L,33,Cipagalo,3,4,Wiraswasta,2750000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9995855104247772,Hafiz Hidayat,L,68,Buahbatu,2,4,Buruh Harian,1050000,Milik Sendiri,Semen,Tidak,5,Tidak
+9960404048744754,Maya Utami,P,39,Dayeuhkolot,1,6,Karyawan Swasta,6200000,Milik Sendiri,Semen,Tidak,6,Tidak
+9990527522125214,Nanda Purnama,L,34,Bojongsoang,12,3,Tidak Bekerja,250000,Sewa,Semen,Tidak,1,PKH
+9985147900292900,Wahyu Kurniawan,L,43,Dayeuhkolot,1,5,Petani,1700000,Sewa,Keramik,Tidak,2,PKH
+9928559613137652,Rizky Kusuma,L,56,Cilame,9,4,Petani,2450000,Milik Sendiri,Keramik,Tidak,3,BPNT
+9929900050461583,Hendra Suryadi,L,30,Margahayu,8,3,Pedagang,1900000,Milik Sendiri,Semen,Tidak,7,Tidak
+9965178412583997,Rizky Anggraini,L,45,Bojongsoang,8,3,Buruh Harian,950000,Menumpang,Keramik,Ya,2,PKH
+9905195966516522,Lestari Wibowo,P,66,Lengkong,1,6,Buruh Harian,2100000,Milik Sendiri,Semen,Tidak,2,PKH
+9922209769378236,Nadia Santoso,P,27,Citeureup,3,4,Petani,1350000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9963321639129732,Putri Hutapea,P,39,Dayeuhkolot,11,5,Pedagang,3200000,Menumpang,Semen,Tidak,4,Tidak
+9935914169928155,Ilham Wibowo,L,50,Pasawahan,11,6,PNS/TNI/Polri,6700000,Menumpang,Keramik,Tidak,7,Tidak
+9993925581396884,Putra Tambunan,L,40,Bojongsoang,12,5,Karyawan Swasta,3000000,Milik Sendiri,Semen,Tidak,7,Tidak
+9939725000696327,Sandi Wijaya,L,51,Buahbatu,1,4,Buruh Harian,3650000,Milik Sendiri,Semen,Tidak,8,Tidak
+9982606424681243,Bayu Purnama,L,71,Sukapura,6,4,Tidak Bekerja,900000,Menumpang,Keramik,Tidak,1,PKH
+9911563678916251,Agus Santoso,L,57,Sukamenak,2,3,PNS/TNI/Polri,6750000,Milik Sendiri,Semen,Tidak,10,Tidak
+9926856546539600,Okta Suryadi,P,39,Bojongsoang,2,3,Karyawan Swasta,5850000,Sewa,Keramik,Tidak,9,Tidak
+9926100235087658,Eka Nugroho,P,35,Cipagalo,8,6,Pedagang,1400000,Milik Sendiri,Keramik,Tidak,2,PKH
+9982115651276945,Salsa Rahman,P,44,Dayeuhkolot,7,4,Ojek Daring,3250000,Milik Sendiri,Keramik,Tidak,9,BLT Desa
+9998290622262747,Salsa Permana,P,54,Tegalluar,2,6,Wiraswasta,5150000,Milik Sendiri,Semen,Tidak,7,Tidak
+9902210687515550,Zaki Situmorang,L,46,Lengkong,10,4,Buruh Harian,2100000,Milik Sendiri,Tanah,Ya,2,BPNT
+9990218624373113,Teguh Lestari,L,41,Margahayu,8,4,Buruh Harian,2050000,Milik Sendiri,Semen,Tidak,4,Tidak
+9971639440539218,Dinda Hutapea,P,38,Tegalluar,12,5,Buruh Harian,2100000,Sewa,Semen,Tidak,3,Tidak
+9906177136188480,Tiara Wibowo,P,48,Cipagalo,6,3,Buruh Harian,2600000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9989017738708687,Rizky Tambunan,L,49,Citeureup,1,2,Ojek Daring,2450000,Sewa,Keramik,Tidak,8,Tidak
+9996010867263637,Yuni Syahputra,P,40,Tegalluar,9,6,Ojek Daring,2700000,Milik Sendiri,Semen,Ya,1,Tidak
+9919208302420264,Agus Anggraini,L,53,Tegalluar,12,4,Karyawan Swasta,4050000,Menumpang,Keramik,Tidak,5,Tidak
+9920165522178334,Intan Santoso,P,52,Cangkuang,8,3,Petani,1550000,Milik Sendiri,Keramik,Ya,5,Tidak
+9938533370565723,Yusuf Hidayat,L,46,Cipagalo,8,6,Karyawan Swasta,5800000,Sewa,Semen,Tidak,5,Tidak
+9920559259874203,Laras Simanjuntak,P,41,Bojongsoang,5,6,Buruh Harian,1400000,Menumpang,Keramik,Tidak,1,Tidak
+9949205374182863,Ilham Hakim,L,45,Bojongsoang,6,4,Tidak Bekerja,450000,Sewa,Tanah,Tidak,1,PKH
+9900365008729793,Lestari Siregar,P,44,Bojongsari,1,5,Karyawan Swasta,2750000,Sewa,Semen,Tidak,3,BPNT
+9916173711681289,Putri Setiawan,P,52,Lengkong,12,2,Pedagang,4150000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9955683989296437,Zaki Wibowo,L,50,Bojongsari,3,4,Wiraswasta,4100000,Milik Sendiri,Keramik,Ya,7,Tidak
+9919893289412467,Rina Lestari,P,49,Buahbatu,3,4,Buruh Harian,2650000,Milik Sendiri,Semen,Tidak,7,Tidak
+9904065336474718,Arief Hakim,L,66,Cilame,12,2,Wiraswasta,5450000,Milik Sendiri,Semen,Tidak,10,Tidak
+9976365018383089,Wulan Nugroho,P,68,Cangkuang,3,3,Petani,1500000,Milik Sendiri,Semen,Tidak,4,Tidak
+9938771066228087,Maya Utami,P,61,Lengkong,1,5,Buruh Harian,1550000,Sewa,Keramik,Ya,1,Tidak
+9925514777379117,Fitri Siregar,P,41,Dayeuhkolot,2,5,Pedagang,5250000,Milik Sendiri,Semen,Tidak,9,Tidak
+9924955691933805,Arief Siregar,L,19,Pasawahan,2,4,Pedagang,1900000,Sewa,Tanah,Tidak,1,BPNT
+9949176794525118,Cahyo Rahman,L,60,Pasawahan,9,3,Ojek Daring,3050000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9918907329423679,Mega Wibowo,P,68,Buahbatu,6,4,Tidak Bekerja,500000,Sewa,Tanah,Tidak,1,Tidak
+9944767051015964,Umar Hutapea,L,46,Bojongsoang,5,3,Buruh Harian,3200000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9970126992785566,Irfan Tambunan,L,40,Bojongsoang,2,4,Tidak Bekerja,500000,Menumpang,Keramik,Tidak,1,Tidak
+9919458354091222,Salsa Anggraini,P,40,Bojongsari,10,4,Petani,1850000,Milik Sendiri,Semen,Tidak,5,Tidak
+9911544236507754,Intan Pratama,P,36,Pasawahan,8,6,Wiraswasta,4750000,Sewa,Keramik,Tidak,3,Tidak
+9950818152677537,Wulan Hakim,P,32,Sukapura,10,2,Karyawan Swasta,6650000,Sewa,Keramik,Tidak,10,Tidak
+9989962056035115,Joko Siregar,L,30,Sukapura,8,5,Karyawan Swasta,3600000,Menumpang,Keramik,Ya,2,Tidak
+9950526938866887,Teguh Nugroho,L,31,Bojongsari,12,5,PNS/TNI/Polri,4750000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9915062336261141,Fajar Utami,L,39,Citeureup,4,4,Buruh Harian,4150000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9913710575006470,Sandi Anggraini,L,54,Tegalluar,10,4,PNS/TNI/Polri,4200000,Milik Sendiri,Semen,Tidak,7,Tidak
+9961567725327166,Yusuf Pratama,L,36,Buahbatu,2,1,Tidak Bekerja,300000,Milik Sendiri,Semen,Tidak,5,Tidak
+9942480914129015,Taufik Wibowo,L,35,Citeureup,7,5,Ojek Daring,5600000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9918827262650840,Bayu Gunawan,L,43,Lengkong,7,4,Petani,1750000,Menumpang,Tanah,Tidak,2,PKH
+9922434056778047,Arief Wibowo,L,55,Bojongsoang,11,6,Karyawan Swasta,6550000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9981054736518312,Eka Situmorang,P,54,Dayeuhkolot,10,5,Karyawan Swasta,3150000,Sewa,Keramik,Ya,3,Tidak
+9944521483667956,Sandi Suryadi,L,58,Cilame,3,3,Pedagang,2900000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9915613137933660,Budi Utami,L,45,Pasawahan,6,3,Buruh Harian,1850000,Sewa,Keramik,Tidak,3,Tidak
+9974755870254012,Wulan Hidayat,P,68,Tegalluar,5,7,Buruh Harian,2950000,Milik Sendiri,Semen,Tidak,3,Tidak
+9982180059363116,Rizky Simanjuntak,L,37,Tegalluar,11,6,Buruh Harian,2950000,Sewa,Tanah,Tidak,1,PKH
+9990112922679773,Ratna Hidayat,P,52,Bojongsari,10,1,Buruh Harian,2050000,Sewa,Keramik,Tidak,9,Tidak
+9991458998902736,Yoga Santoso,L,37,Pasawahan,12,4,Buruh Harian,1100000,Milik Sendiri,Semen,Tidak,2,BPNT
+9951101373877601,Arief Nugroho,L,51,Cilame,9,3,Karyawan Swasta,3350000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9928545158974551,Sari Pratama,P,38,Cipagalo,4,2,Karyawan Swasta,3150000,Sewa,Keramik,Tidak,8,Tidak
+9901080927824838,Oki Saputra,L,50,Tegalluar,3,5,Karyawan Swasta,2850000,Milik Sendiri,Semen,Tidak,5,Tidak
+9922891226356290,Nadia Simanjuntak,P,49,Cangkuang,1,3,Petani,1500000,Milik Sendiri,Semen,Tidak,4,Tidak
+9911523140456356,Yusuf Gunawan,L,53,Dayeuhkolot,6,2,Pedagang,1850000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9915321524407875,Putri Hutapea,P,36,Pasawahan,8,3,Karyawan Swasta,3250000,Sewa,Keramik,Tidak,8,Tidak
+9971473054085800,Hendra Situmorang,L,39,Cipagalo,2,5,Karyawan Swasta,6450000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9975189169610899,Rina Pratama,P,33,Sukapura,5,5,Nelayan,2100000,Menumpang,Keramik,Tidak,3,BPNT
+9903418441430081,Made Utami,L,45,Sukapura,2,7,Buruh Harian,2000000,Sewa,Semen,Tidak,3,PKH
+9966524722774435,Nanda Hutapea,L,61,Bojongsari,10,3,Nelayan,1050000,Sewa,Keramik,Tidak,2,PKH
+9942941673690796,Sari Santoso,P,54,Bojongsoang,9,3,Pedagang,3400000,Milik Sendiri,Semen,Tidak,9,Tidak
+9982534508342838,Yoga Maulana,L,50,Bojongsari,7,2,Tidak Bekerja,300000,Menumpang,Tanah,Tidak,1,PKH
+9929139344470699,Gita Kurniawan,P,73,Dayeuhkolot,11,5,Tidak Bekerja,850000,Milik Sendiri,Keramik,Tidak,3,BLT Desa
+9951232427260926,Lestari Permana,P,60,Lengkong,4,4,Karyawan Swasta,4800000,Menumpang,Keramik,Tidak,7,Tidak
+9930421843223130,Maya Purnama,P,22,Cipagalo,1,3,Wiraswasta,3850000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9945656827791361,Putri Maulana,P,40,Cilame,4,4,Pedagang,2000000,Milik Sendiri,Semen,Tidak,6,Tidak
+9905324767737636,Salsa Purnama,P,38,Buahbatu,2,3,Petani,2050000,Sewa,Keramik,Tidak,3,BPNT
+9924112625223450,Lestari Setiawan,P,54,Cipagalo,6,6,Ojek Daring,2050000,Milik Sendiri,Keramik,Tidak,2,PKH
+9956988885115447,Mega Wibowo,P,19,Dayeuhkolot,12,6,Tidak Bekerja,600000,Milik Sendiri,Semen,Tidak,2,PKH
+9929577071117735,Putri Hidayat,P,47,Buahbatu,9,6,Pedagang,2350000,Milik Sendiri,Semen,Tidak,6,Tidak
+9923929603988831,Ayu Hutapea,P,62,Cipagalo,5,4,Pedagang,1350000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9934037106630810,Ayu Kurniawan,P,29,Cipagalo,8,3,Ojek Daring,5750000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9951297998095256,Bayu Kusuma,L,41,Lengkong,2,4,Buruh Harian,2250000,Sewa,Keramik,Tidak,3,BPNT
+9928628967423965,Teguh Sembiring,L,55,Dayeuhkolot,2,1,PNS/TNI/Polri,7300000,Sewa,Keramik,Tidak,10,Tidak
+9955465720352477,Lestari Gunawan,P,22,Bojongsari,8,4,Tidak Bekerja,600000,Milik Sendiri,Semen,Tidak,2,PKH
+9914952404232351,Rangga Ramadhan,L,32,Pasawahan,12,5,Buruh Harian,3900000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9908347767815112,Teguh Hutapea,L,49,Cipagalo,7,4,Karyawan Swasta,4850000,Menumpang,Keramik,Tidak,9,Tidak
+9987111968952573,Cahyo Situmorang,L,46,Cipagalo,4,6,Karyawan Swasta,9550000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9996925142980421,Nadia Rahman,P,63,Margahayu,9,2,Tidak Bekerja,400000,Milik Sendiri,Keramik,Tidak,3,PKH
+9903297568105253,Rina Nugroho,P,47,Cipagalo,8,4,Pedagang,2400000,Milik Sendiri,Keramik,Tidak,4,PKH
+9969088647433353,Okta Simanjuntak,P,56,Lengkong,11,6,Tidak Bekerja,650000,Milik Sendiri,Semen,Ya,1,BPNT
+9935391942332462,Sandi Wibowo,L,66,Margahayu,4,2,Buruh Harian,2100000,Sewa,Semen,Tidak,7,Tidak
+9926813659447206,Mega Situmorang,P,33,Cangkuang,12,3,Buruh Harian,1600000,Milik Sendiri,Keramik,Tidak,4,Tidak
+9975596537429896,Hafiz Rahman,L,62,Bojongsoang,2,4,Karyawan Swasta,3750000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9975451230808373,Yusuf Nugroho,L,45,Cipagalo,8,3,Pedagang,2550000,Menumpang,Semen,Tidak,6,Tidak
+9999270296117082,Teguh Saputra,L,54,Cipagalo,1,5,Buruh Harian,3900000,Milik Sendiri,Keramik,Tidak,4,BPNT
+9948943294261134,Arief Hakim,L,40,Cangkuang,7,3,Petani,3450000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9910202684239307,Dimas Hidayat,L,58,Bojongsari,7,4,Tidak Bekerja,450000,Milik Sendiri,Keramik,Tidak,3,BLT Desa
+9987619082618751,Anisa Utami,P,52,Bojongsari,7,4,PNS/TNI/Polri,5750000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9910924839620495,Rina Lubis,P,45,Tegalluar,2,2,Karyawan Swasta,2850000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9955238012483069,Citra Nugroho,P,60,Sukapura,8,3,Petani,2650000,Sewa,Semen,Tidak,6,Tidak
+9934331060236324,Budi Setiawan,L,41,Cipagalo,7,4,Buruh Harian,2550000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9969610306535752,Umar Hidayat,L,39,Bojongsari,3,6,Tidak Bekerja,600000,Milik Sendiri,Semen,Tidak,2,PKH
+9950509863294076,Bunga Wijaya,P,48,Buahbatu,8,3,Wiraswasta,5200000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9921924860335513,Ilham Maulana,L,44,Cipagalo,10,6,Buruh Harian,1550000,Sewa,Keramik,Ya,1,BPNT
+9959751131262300,Budi Simanjuntak,L,35,Margahayu,12,5,Karyawan Swasta,6800000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9979988933937134,Yuni Syahputra,P,73,Sukamenak,3,5,Pedagang,2900000,Milik Sendiri,Tanah,Tidak,3,Tidak
+9963018103425032,Maya Tambunan,P,47,Bojongsoang,7,3,Pedagang,2250000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9983947082227196,Teguh Sembiring,L,43,Margahayu,5,4,Wiraswasta,4500000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9964589034802533,Krisna Sembiring,L,46,Margahayu,7,5,Karyawan Swasta,4150000,Sewa,Semen,Tidak,5,Tidak
+9991452324927515,Irfan Firmansyah,L,25,Margahayu,6,4,PNS/TNI/Polri,8950000,Milik Sendiri,Keramik,Ya,10,Tidak
+9989441834866225,Nanda Maulana,L,35,Buahbatu,12,4,Tidak Bekerja,500000,Milik Sendiri,Keramik,Tidak,2,Tidak
+9923349620766222,Rizky Saputra,L,39,Bojongsoang,11,4,Karyawan Swasta,3950000,Menumpang,Keramik,Tidak,5,Tidak
+9933461742827503,Irfan Setiawan,L,19,Sukapura,11,2,PNS/TNI/Polri,9250000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9991581374605574,Rangga Pratama,L,54,Margahayu,7,3,Pedagang,2400000,Sewa,Keramik,Tidak,6,Tidak
+9978343756191519,Dimas Syahputra,L,46,Sukapura,12,1,Pedagang,2600000,Milik Sendiri,Keramik,Tidak,10,BLT Desa
+9985326589379504,Dewi Anggraini,P,40,Bojongsari,11,3,Ojek Daring,4950000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9997274103619383,Indah Hidayat,P,32,Buahbatu,3,6,Wiraswasta,2000000,Sewa,Semen,Tidak,2,PKH
+9932369382341836,Anisa Saputra,P,50,Sukapura,4,3,Wiraswasta,3300000,Sewa,Keramik,Tidak,8,BLT Desa
+9959038642346357,Sari Maulana,P,30,Cangkuang,12,3,Buruh Harian,1300000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9965041056273583,Okta Purnama,P,29,Tegalluar,6,3,Karyawan Swasta,5450000,Menumpang,Keramik,Ya,9,Tidak
+9921217091938160,Wulan Wijaya,P,50,Cipagalo,2,5,Buruh Harian,1750000,Sewa,Keramik,Tidak,1,Tidak
+9973444089274119,Jihan Setiawan,P,55,Pasawahan,12,3,Karyawan Swasta,3300000,Sewa,Semen,Tidak,6,Tidak
+9930152661550464,Dedi Suryadi,L,20,Sukapura,2,1,Pedagang,3300000,Sewa,Keramik,Tidak,10,Tidak
+9954175454636760,Dedi Sembiring,L,57,Margahayu,8,5,Buruh Harian,3800000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9939801852181031,Ilham Santoso,L,30,Tegalluar,4,3,Ojek Daring,2400000,Sewa,Keramik,Tidak,5,Tidak
+9953132196232841,Okta Rahman,P,31,Cangkuang,7,3,Tidak Bekerja,550000,Sewa,Keramik,Tidak,1,PKH
+9904973113800023,Indah Ramadhan,P,27,Pasawahan,9,4,Karyawan Swasta,4700000,Menumpang,Semen,Tidak,6,Tidak
+9904281478636680,Sari Lubis,P,48,Margahayu,6,3,Petani,2250000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9986014227908777,Nanda Utami,L,36,Citeureup,12,4,Wiraswasta,1750000,Milik Sendiri,Semen,Tidak,5,Tidak
+9917900509426936,Putra Situmorang,L,59,Dayeuhkolot,4,6,Pedagang,2150000,Sewa,Semen,Tidak,4,Tidak
+9989299590370508,Hendra Anggraini,L,51,Bojongsari,12,5,Tidak Bekerja,300000,Milik Sendiri,Semen,Tidak,2,BPNT
+9999937683715031,Bayu Tambunan,L,64,Tegalluar,1,6,Buruh Harian,1200000,Sewa,Semen,Tidak,2,PKH
+9920782511962606,Yuni Gunawan,P,41,Bojongsoang,10,1,Tidak Bekerja,350000,Milik Sendiri,Keramik,Tidak,3,Tidak
+9905801874798005,Dimas Sembiring,L,43,Cangkuang,11,4,Pedagang,3100000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9988958855688896,Sari Maulana,P,42,Cangkuang,8,3,Karyawan Swasta,5800000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9980103243456674,Bayu Firmansyah,L,26,Cangkuang,10,1,Petani,1100000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9939953441140473,Fitri Siregar,P,63,Margahayu,5,5,Petani,2650000,Sewa,Semen,Tidak,3,PKH
+9949276454363890,Bayu Sembiring,L,50,Cipagalo,9,5,Wiraswasta,2150000,Sewa,Semen,Tidak,1,Tidak
+9967150673018993,Joko Sembiring,L,52,Cangkuang,2,2,Petani,2100000,Sewa,Keramik,Tidak,6,Tidak
+9918367636160101,Laras Maulana,P,51,Tegalluar,7,5,Karyawan Swasta,6100000,Sewa,Keramik,Tidak,8,Tidak
+9951429476452748,Nanda Hakim,L,46,Pasawahan,3,5,Petani,2600000,Milik Sendiri,Semen,Tidak,7,Tidak
+9960858859726351,Ilham Anggraini,L,43,Pasawahan,12,5,Petani,1200000,Milik Sendiri,Semen,Tidak,2,PKH
+9973895437201708,Bayu Kurniawan,L,31,Cangkuang,3,4,Tidak Bekerja,450000,Sewa,Keramik,Tidak,1,PKH
+9931646248931138,Nurul Hutapea,P,46,Buahbatu,9,1,Buruh Harian,2600000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9933999891630182,Hendra Rahayu,L,50,Pasawahan,7,4,Ojek Daring,2050000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9998724152585297,Dedi Sembiring,L,29,Pasawahan,6,3,Wiraswasta,2000000,Sewa,Semen,Tidak,5,Tidak
+9987182228403137,Agus Nugroho,L,55,Sukapura,2,2,Pedagang,4150000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9927542743575638,Rangga Hidayat,L,37,Lengkong,9,5,Buruh Harian,1950000,Milik Sendiri,Semen,Tidak,4,Tidak
+9979682808348570,Indah Utami,P,65,Cilame,12,6,Pedagang,5950000,Milik Sendiri,Semen,Tidak,6,Tidak
+9905773431498590,Zaki Situmorang,L,58,Citeureup,7,5,Pedagang,3750000,Menumpang,Keramik,Tidak,7,Tidak
+9925008929960860,Hana Gunawan,P,41,Lengkong,4,6,Tidak Bekerja,1000000,Milik Sendiri,Keramik,Tidak,1,PKH
+9990338131378513,Rangga Suryadi,L,37,Sukapura,6,3,Karyawan Swasta,6450000,Milik Sendiri,Semen,Tidak,10,Tidak
+9963416813079224,Oki Santoso,L,54,Lengkong,10,5,Ojek Daring,2200000,Sewa,Tanah,Tidak,1,BPNT
+9947087340367569,Dewi Suryadi,P,53,Sukapura,3,4,Karyawan Swasta,2550000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9934919763604763,Mega Situmorang,P,41,Sukapura,11,4,Pedagang,2750000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9984806916339524,Maya Nasution,P,19,Cangkuang,5,4,Buruh Harian,2150000,Milik Sendiri,Semen,Ya,5,Tidak
+9941452317738189,Rangga Maulana,L,36,Bojongsoang,11,3,Wiraswasta,8250000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9975353958954073,Indah Kurniawan,P,48,Bojongsari,8,4,Wiraswasta,4150000,Sewa,Keramik,Tidak,9,Tidak
+9989672640655095,Irfan Suryadi,L,29,Buahbatu,7,4,PNS/TNI/Polri,4250000,Sewa,Keramik,Tidak,9,Tidak
+9927366881736508,Dinda Purnama,P,37,Bojongsari,3,4,Pedagang,1750000,Milik Sendiri,Semen,Tidak,4,PKH
+9910614245230882,Dimas Pratama,L,44,Margahayu,10,4,Wiraswasta,3400000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9933473326226599,Dewi Rahman,P,43,Cangkuang,12,4,Pedagang,2900000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9936059305268187,Rangga Wijaya,L,30,Cangkuang,1,6,Petani,2300000,Sewa,Semen,Tidak,2,PKH
+9930983164727117,Zahra Purnama,P,45,Pasawahan,7,5,PNS/TNI/Polri,6500000,Milik Sendiri,Semen,Tidak,9,Tidak
+9934289186616173,Cahyo Hutapea,L,48,Cipagalo,12,3,Ojek Daring,2700000,Sewa,Semen,Tidak,8,Tidak
+9956014912319476,Fajar Utami,L,53,Bojongsoang,6,3,Buruh Harian,1800000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9932943393876033,Rizky Simanjuntak,L,30,Cipagalo,5,6,Wiraswasta,6150000,Sewa,Semen,Tidak,6,Tidak
+9902066407932503,Yuni Nasution,P,63,Dayeuhkolot,5,3,Wiraswasta,4700000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9976203103590458,Okta Rahayu,P,49,Tegalluar,3,5,Buruh Harian,2100000,Sewa,Keramik,Tidak,3,Tidak
+9930877370397984,Agus Sembiring,L,50,Cipagalo,2,4,Pedagang,4300000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9970125131642353,Krisna Rahman,L,29,Cipagalo,12,5,Wiraswasta,2400000,Milik Sendiri,Semen,Tidak,7,BLT Desa
+9915115606761177,Yuni Pratama,P,42,Tegalluar,6,4,Pedagang,2400000,Menumpang,Keramik,Tidak,5,Tidak
+9907709597833525,Mega Santoso,P,27,Tegalluar,6,6,Buruh Harian,1950000,Milik Sendiri,Tanah,Tidak,2,PKH
+9943108489010027,Yoga Simanjuntak,L,31,Bojongsari,10,6,Petani,1700000,Milik Sendiri,Semen,Tidak,5,BLT Desa
+9995113468077973,Okta Lubis,P,56,Dayeuhkolot,6,7,Ojek Daring,1400000,Milik Sendiri,Tanah,Tidak,1,BPNT
+9998846471490046,Rina Tambunan,P,20,Cipagalo,4,3,Ojek Daring,2500000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9993870483925628,Taufik Hidayat,L,48,Buahbatu,11,1,Buruh Harian,2300000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9990712972304766,Tiara Setiawan,P,36,Lengkong,10,3,Wiraswasta,4600000,Milik Sendiri,Keramik,Tidak,9,BLT Desa
+9976828275205058,Gita Permana,P,55,Sukapura,11,4,Karyawan Swasta,3600000,Menumpang,Keramik,Tidak,7,Tidak
+9911921912712990,Dewi Nugroho,P,43,Pasawahan,8,3,Pedagang,2100000,Milik Sendiri,Semen,Tidak,7,Tidak
+9916999212843230,Taufik Setiawan,L,35,Bojongsoang,7,6,Ojek Daring,1650000,Milik Sendiri,Semen,Tidak,4,Tidak
+9923455776529071,Teguh Wijaya,L,19,Cangkuang,8,5,Petani,2600000,Milik Sendiri,Tanah,Tidak,2,PKH
+9945165921361431,Taufik Nugroho,L,61,Bojongsari,1,5,Tidak Bekerja,850000,Sewa,Semen,Tidak,1,BPNT
+9999461085247494,Made Syahputra,L,43,Lengkong,6,3,Buruh Harian,2650000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9962702235411539,Umar Saputra,L,21,Pasawahan,10,3,Tidak Bekerja,700000,Milik Sendiri,Semen,Tidak,3,PKH
+9913080023344841,Eko Maulana,L,52,Dayeuhkolot,3,2,Tidak Bekerja,900000,Sewa,Tanah,Tidak,1,PKH
+9961089627842165,Bayu Sembiring,L,65,Lengkong,8,5,Petani,2400000,Sewa,Semen,Tidak,4,Tidak
+9992878113467930,Intan Setiawan,P,46,Lengkong,1,6,Petani,3050000,Milik Sendiri,Semen,Tidak,3,Tidak
+9957012661826244,Gita Situmorang,P,40,Cangkuang,6,4,Wiraswasta,4250000,Sewa,Keramik,Tidak,7,Tidak
+9942862804441834,Ilham Saputra,L,56,Cipagalo,8,4,Ojek Daring,1650000,Sewa,Keramik,Ya,3,BLT Desa
+9940865995089674,Oki Hidayat,L,38,Lengkong,12,4,Buruh Harian,2300000,Milik Sendiri,Semen,Tidak,5,Tidak
+9987355082484045,Gita Wibowo,P,75,Lengkong,9,5,Tidak Bekerja,1050000,Milik Sendiri,Tanah,Tidak,1,BPNT
+9937560991497526,Ilham Hidayat,L,33,Tegalluar,8,4,Pedagang,2600000,Milik Sendiri,Semen,Tidak,6,Tidak
+9979603443687599,Cahyo Ramadhan,L,42,Lengkong,9,4,Karyawan Swasta,2150000,Milik Sendiri,Semen,Tidak,5,Tidak
+9948171603274623,Nanda Rahayu,L,38,Cilame,10,4,Petani,1650000,Milik Sendiri,Semen,Tidak,3,Tidak
+9943764007180213,Anisa Santoso,P,33,Lengkong,9,3,Petani,3100000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9993110258827554,Nanda Utami,L,51,Cipagalo,4,4,Petani,2250000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9948143446578413,Taufik Simanjuntak,L,42,Cipagalo,3,1,Pedagang,2000000,Menumpang,Keramik,Tidak,10,Tidak
+9910496533300497,Nurul Setiawan,P,53,Sukapura,7,4,Karyawan Swasta,9200000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9936050558551840,Zaki Kusuma,L,54,Bojongsoang,8,5,Pedagang,1850000,Milik Sendiri,Semen,Tidak,4,Tidak
+9935072353506354,Okta Rahman,P,68,Bojongsoang,3,3,Buruh Harian,1700000,Sewa,Semen,Tidak,3,BLT Desa
+9925536552821621,Putri Santoso,P,57,Pasawahan,10,4,Wiraswasta,1850000,Milik Sendiri,Semen,Tidak,4,Tidak
+9939439637255662,Dimas Anggraini,L,36,Dayeuhkolot,9,5,Ojek Daring,1850000,Menumpang,Semen,Tidak,1,PKH
+9974817839826119,Yusuf Kusuma,L,46,Sukamenak,3,4,Tidak Bekerja,800000,Sewa,Tanah,Tidak,1,PKH
+9915674631641600,Faisal Nugroho,L,19,Bojongsari,2,3,Wiraswasta,3200000,Sewa,Keramik,Tidak,8,Tidak
+9939419392157026,Ayu Tambunan,P,45,Lengkong,1,2,Petani,1800000,Milik Sendiri,Semen,Tidak,6,Tidak
+9918896587184996,Citra Nugroho,P,37,Tegalluar,3,3,PNS/TNI/Polri,6550000,Sewa,Semen,Tidak,10,Tidak
+9953396678403099,Agus Nasution,L,35,Buahbatu,4,1,Buruh Harian,3150000,Menumpang,Semen,Tidak,10,Tidak
+9996338470531548,Dedi Kusuma,L,48,Pasawahan,11,3,PNS/TNI/Polri,7350000,Menumpang,Keramik,Tidak,10,Tidak
+9925788620139521,Cahyo Pratama,L,54,Cipagalo,5,5,Petani,1550000,Sewa,Keramik,Tidak,1,BPNT
+9969212114518815,Cahyo Hutapea,L,44,Sukamenak,2,5,Petani,1700000,Sewa,Semen,Tidak,2,PKH
+9997162390136350,Okta Ramadhan,P,32,Margahayu,2,3,Karyawan Swasta,3700000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9989098642913842,Joko Pratama,L,41,Lengkong,9,2,PNS/TNI/Polri,4700000,Milik Sendiri,Semen,Tidak,10,Tidak
+9939530067072254,Joko Lestari,L,38,Lengkong,3,6,Buruh Harian,2600000,Milik Sendiri,Keramik,Tidak,4,Tidak
+9914467724195500,Bunga Lubis,P,44,Sukapura,12,2,Karyawan Swasta,4300000,Sewa,Keramik,Tidak,10,Tidak
+9960612858374527,Ayu Santoso,P,55,Cipagalo,3,3,Wiraswasta,5100000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9960788012193262,Maya Nugroho,P,67,Bojongsari,11,4,Wiraswasta,3850000,Milik Sendiri,Semen,Tidak,8,Tidak
+9930316807248676,Rangga Sembiring,L,63,Cilame,1,4,Wiraswasta,4200000,Menumpang,Tanah,Tidak,2,PKH
+9914938415409922,Mega Nugroho,P,38,Buahbatu,5,5,Petani,2150000,Milik Sendiri,Semen,Tidak,5,Tidak
+9948125402115986,Cahyo Maulana,L,50,Cangkuang,4,4,Karyawan Swasta,9450000,Sewa,Keramik,Tidak,10,Tidak
+9970743255725372,Nurul Santoso,P,28,Tegalluar,12,5,Petani,1650000,Milik Sendiri,Keramik,Tidak,4,BLT Desa
+9930939718292606,Ilham Maulana,L,42,Sukamenak,6,5,Buruh Harian,3850000,Milik Sendiri,Semen,Tidak,6,Tidak
+9901733986592016,Gilang Situmorang,L,46,Citeureup,7,4,PNS/TNI/Polri,9350000,Menumpang,Keramik,Tidak,10,Tidak
+9912276062126611,Yusuf Purnama,L,48,Bojongsoang,4,5,Petani,2700000,Sewa,Semen,Tidak,5,Tidak
+9930739370184538,Yuni Simanjuntak,P,21,Sukamenak,4,4,Nelayan,3650000,Menumpang,Semen,Ya,6,Tidak
+9995995788497052,Vina Nasution,P,32,Bojongsoang,9,6,Petani,1900000,Milik Sendiri,Semen,Tidak,3,Tidak
+9946104077315715,Yuni Simanjuntak,P,55,Tegalluar,10,3,Wiraswasta,4250000,Milik Sendiri,Semen,Tidak,9,Tidak
+9963444066819571,Rizky Sembiring,L,31,Lengkong,6,3,PNS/TNI/Polri,4200000,Sewa,Keramik,Tidak,9,Tidak
+9938101001346792,Rizky Utami,L,48,Dayeuhkolot,6,4,PNS/TNI/Polri,4850000,Menumpang,Keramik,Tidak,8,Tidak
+9982904152357778,Mega Siregar,P,51,Tegalluar,2,5,PNS/TNI/Polri,4500000,Sewa,Tanah,Tidak,2,Tidak
+9969560248701156,Laras Nugroho,P,40,Dayeuhkolot,3,6,Buruh Harian,2100000,Milik Sendiri,Keramik,Tidak,3,PKH
+9914198043530765,Rizky Santoso,L,48,Bojongsoang,5,3,Karyawan Swasta,3950000,Milik Sendiri,Tanah,Ya,8,Tidak
+9976652438485505,Krisna Situmorang,L,37,Lengkong,12,3,PNS/TNI/Polri,7350000,Menumpang,Semen,Tidak,10,Tidak
+9943785998916905,Gilang Santoso,L,38,Margahayu,10,3,Pedagang,4050000,Sewa,Semen,Tidak,8,Tidak
+9915157459705278,Yusuf Lubis,L,47,Bojongsari,12,6,PNS/TNI/Polri,5050000,Sewa,Keramik,Tidak,6,Tidak
+9935578730297567,Wulan Wibowo,P,49,Buahbatu,4,4,Ojek Daring,1900000,Menumpang,Semen,Tidak,3,Tidak
+9902994702495476,Fitri Suryadi,P,63,Pasawahan,11,4,Petani,2600000,Sewa,Semen,Tidak,3,Tidak
+9959837536284614,Gilang Pratama,L,42,Lengkong,6,3,Karyawan Swasta,3050000,Milik Sendiri,Keramik,Tidak,4,Tidak
+9956976244547507,Yusuf Setiawan,L,47,Margahayu,10,4,Buruh Harian,1800000,Milik Sendiri,Semen,Ya,1,BPNT
+9932685164021626,Dimas Tambunan,L,52,Bojongsoang,6,1,Wiraswasta,2350000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9976817549835694,Rizky Rahman,L,54,Buahbatu,1,8,Buruh Harian,3050000,Milik Sendiri,Semen,Tidak,6,Tidak
+9918166842983749,Dedi Hakim,L,34,Buahbatu,10,5,Karyawan Swasta,3350000,Milik Sendiri,Keramik,Tidak,4,Tidak
+9960366748450961,Fajar Santoso,L,58,Buahbatu,3,6,Ojek Daring,3350000,Milik Sendiri,Semen,Tidak,8,Tidak
+9965899684410193,Teguh Suryadi,L,57,Tegalluar,8,3,Wiraswasta,2550000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9940366891165172,Yusuf Syahputra,L,42,Sukamenak,7,1,Buruh Harian,1300000,Menumpang,Keramik,Tidak,6,Tidak
+9963676048710354,Yoga Sembiring,L,54,Cangkuang,5,1,Ojek Daring,3300000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9998185365524109,Dinda Kusuma,P,32,Bojongsoang,9,5,Wiraswasta,7400000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9946086760815223,Teguh Lestari,L,36,Tegalluar,4,4,Karyawan Swasta,2550000,Menumpang,Keramik,Tidak,3,Tidak
+9997789855222352,Yusuf Wibowo,L,67,Dayeuhkolot,2,5,Karyawan Swasta,4250000,Sewa,Keramik,Tidak,5,Tidak
+9984133883838307,Putri Hakim,P,58,Cangkuang,4,5,Buruh Harian,2500000,Milik Sendiri,Keramik,Tidak,3,BPNT
+9905400758104884,Maya Lubis,P,50,Buahbatu,8,3,Karyawan Swasta,5100000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9975647721535483,Hendra Pratama,L,54,Bojongsari,1,5,Ojek Daring,4350000,Menumpang,Keramik,Tidak,4,BPNT
+9961345245071527,Sandi Kurniawan,L,45,Margahayu,9,4,Wiraswasta,3800000,Milik Sendiri,Tanah,Tidak,7,Tidak
+9907356459452009,Taufik Lubis,L,37,Buahbatu,10,5,Nelayan,3250000,Sewa,Keramik,Tidak,5,Tidak
+9910229107727914,Salsa Purnama,P,32,Lengkong,10,4,Pedagang,1400000,Sewa,Semen,Tidak,2,PKH
+9995551495325154,Bayu Situmorang,L,49,Lengkong,7,2,Pedagang,3700000,Milik Sendiri,Keramik,Ya,9,Tidak
+9934788225664029,Indah Wibowo,P,61,Lengkong,6,3,Pedagang,2750000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9961513176877825,Agus Hutapea,L,62,Citeureup,10,5,Karyawan Swasta,5200000,Menumpang,Keramik,Tidak,7,BLT Desa
+9991366949727578,Eko Permana,L,44,Bojongsari,4,5,Karyawan Swasta,2900000,Sewa,Semen,Tidak,6,Tidak
+9906011044897887,Hana Kurniawan,P,56,Lengkong,10,4,Buruh Harian,1850000,Sewa,Keramik,Tidak,5,Tidak
+9985246029765023,Nadia Santoso,P,53,Cilame,6,4,Pedagang,1900000,Menumpang,Semen,Tidak,4,Tidak
+9971396428360730,Dinda Maulana,P,19,Citeureup,10,3,Buruh Harian,2450000,Milik Sendiri,Keramik,Tidak,4,BPNT
+9933921183639146,Anisa Santoso,P,34,Tegalluar,8,5,Petani,2400000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9964325629574886,Zaki Kusuma,L,61,Bojongsari,6,5,Buruh Harian,1350000,Milik Sendiri,Semen,Tidak,4,BPNT
+9954459423144000,Hendra Sembiring,L,36,Cangkuang,6,5,Ojek Daring,3850000,Menumpang,Keramik,Tidak,7,Tidak
+9943207324104886,Mega Sembiring,P,48,Dayeuhkolot,4,6,Wiraswasta,3650000,Sewa,Keramik,Tidak,3,BLT Desa
+9904454716217925,Sandi Wijaya,L,24,Tegalluar,4,5,Buruh Harian,1950000,Sewa,Tanah,Tidak,1,PKH
+9914464916559798,Dewi Suryadi,P,60,Pasawahan,3,3,Karyawan Swasta,4600000,Milik Sendiri,Semen,Tidak,10,BLT Desa
+9975501870729334,Krisna Kusuma,L,55,Buahbatu,8,4,Karyawan Swasta,5300000,Sewa,Keramik,Tidak,9,Tidak
+9975876280036664,Krisna Hakim,L,48,Cipagalo,1,4,Buruh Harian,1900000,Milik Sendiri,Semen,Ya,6,Tidak
+9924601536408087,Hafiz Lubis,L,50,Sukapura,7,2,Buruh Harian,2950000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9992149317672997,Bunga Hutapea,P,23,Sukamenak,2,3,Buruh Harian,1850000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9995121893932051,Arief Setiawan,L,42,Margahayu,12,3,Buruh Harian,1550000,Sewa,Semen,Tidak,5,Tidak
+9909594962500845,Joko Wijaya,L,45,Citeureup,6,4,Pedagang,2850000,Menumpang,Keramik,Ya,2,PKH
+9978189136585691,Dimas Pratama,L,53,Cipagalo,2,5,Pedagang,2950000,Menumpang,Semen,Ya,2,Tidak
+9923023176972118,Rangga Situmorang,L,37,Sukapura,11,3,Wiraswasta,1800000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9940504648419881,Made Tambunan,L,30,Bojongsoang,6,3,Buruh Harian,1800000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9925162265587534,Krisna Nugroho,L,30,Bojongsoang,3,2,Buruh Harian,2650000,Sewa,Keramik,Tidak,9,Tidak
+9939378996895921,Intan Hakim,P,58,Dayeuhkolot,4,4,Tidak Bekerja,700000,Sewa,Semen,Tidak,1,PKH
+9941533937488962,Zaki Setiawan,L,46,Cipagalo,4,2,PNS/TNI/Polri,5500000,Sewa,Keramik,Tidak,10,Tidak
+9909663935066301,Sari Siregar,P,47,Sukamenak,4,4,Buruh Harian,900000,Milik Sendiri,Tanah,Tidak,2,BPNT
+9951936436580924,Faisal Santoso,L,19,Pasawahan,12,4,Karyawan Swasta,2250000,Milik Sendiri,Semen,Tidak,2,BPNT
+9998089932892073,Rizky Anggraini,L,32,Cipagalo,4,4,Buruh Harian,2300000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9906086655331233,Bunga Sembiring,P,47,Pasawahan,7,4,Buruh Harian,1900000,Menumpang,Semen,Tidak,4,Tidak
+9945537071108218,Taufik Siregar,L,50,Sukamenak,8,4,Karyawan Swasta,4000000,Sewa,Keramik,Tidak,8,Tidak
+9933065819791533,Eka Simanjuntak,P,43,Bojongsari,5,5,Petani,1400000,Sewa,Keramik,Tidak,2,PKH
+9994165075772294,Rangga Simanjuntak,L,24,Pasawahan,11,6,Karyawan Swasta,2900000,Milik Sendiri,Semen,Tidak,6,Tidak
+9967675108789332,Gilang Saputra,L,34,Lengkong,2,7,Karyawan Swasta,4750000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9951280005945770,Dewi Situmorang,P,45,Cipagalo,12,6,PNS/TNI/Polri,4650000,Menumpang,Semen,Tidak,4,Tidak
+9945474536087626,Ilham Rahman,L,24,Margahayu,1,4,Wiraswasta,3800000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9991733111766692,Intan Utami,P,55,Sukapura,10,3,Wiraswasta,2300000,Sewa,Keramik,Tidak,7,Tidak
+9918660520726412,Gilang Anggraini,L,48,Bojongsoang,10,5,PNS/TNI/Polri,7050000,Sewa,Semen,Tidak,8,Tidak
+9962298504473346,Gilang Permana,L,19,Sukapura,1,6,Wiraswasta,4400000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9961689471651795,Teguh Pratama,L,49,Sukapura,1,1,Wiraswasta,4400000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9920477303187165,Gilang Gunawan,L,42,Cipagalo,10,5,Karyawan Swasta,4850000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9951241725843119,Salsa Gunawan,P,33,Tegalluar,3,3,Pedagang,2550000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9921851845879783,Lestari Maulana,P,65,Margahayu,7,4,Buruh Harian,1550000,Menumpang,Keramik,Tidak,4,Tidak
+9992936858980801,Sandi Simanjuntak,L,40,Buahbatu,7,5,Buruh Harian,1350000,Milik Sendiri,Semen,Tidak,6,Tidak
+9991124623086294,Irfan Hutapea,L,36,Sukamenak,8,5,PNS/TNI/Polri,7800000,Menumpang,Semen,Tidak,8,Tidak
+9916423363895811,Indah Ramadhan,P,59,Cangkuang,10,4,Tidak Bekerja,650000,Menumpang,Semen,Tidak,2,Tidak
+9901231487577309,Putri Rahman,P,37,Lengkong,3,5,PNS/TNI/Polri,5150000,Milik Sendiri,Semen,Tidak,8,Tidak
+9920735726140537,Hana Saputra,P,54,Buahbatu,6,3,Petani,2050000,Menumpang,Keramik,Tidak,5,Tidak
+9932913547807456,Krisna Nugroho,L,62,Tegalluar,12,4,Petani,2550000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9942062645470593,Joko Siregar,L,62,Cipagalo,9,5,Ojek Daring,4700000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9935994333296244,Ratna Gunawan,P,47,Sukamenak,4,3,Pedagang,3150000,Milik Sendiri,Keramik,Tidak,9,Tidak
+9966616973544605,Citra Utami,P,30,Lengkong,7,4,PNS/TNI/Polri,7300000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9930276218274182,Eka Hutapea,P,46,Bojongsoang,4,5,Buruh Harian,1800000,Sewa,Keramik,Tidak,2,PKH
+9974617340719395,Sari Firmansyah,P,55,Sukamenak,1,6,Karyawan Swasta,4450000,Sewa,Keramik,Tidak,7,Tidak
+9967528017488434,Lutfi Anggraini,L,39,Tegalluar,12,4,Karyawan Swasta,5750000,Sewa,Keramik,Tidak,9,Tidak
+9968597511513303,Hana Santoso,P,35,Lengkong,1,6,Pedagang,2200000,Milik Sendiri,Semen,Tidak,6,Tidak
+9988248859597003,Okta Firmansyah,P,30,Cipagalo,12,5,Buruh Harian,2050000,Milik Sendiri,Keramik,Tidak,3,Tidak
+9963854558783905,Intan Utami,P,27,Cangkuang,10,4,Tidak Bekerja,650000,Milik Sendiri,Semen,Tidak,4,PKH
+9934015358073174,Yusuf Pratama,L,63,Lengkong,10,4,Buruh Harian,4450000,Milik Sendiri,Keramik,Tidak,8,Tidak
+9923254678214385,Yoga Firmansyah,L,37,Lengkong,2,2,Buruh Harian,3650000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9920500195333843,Irfan Tambunan,L,62,Margahayu,8,4,PNS/TNI/Polri,4900000,Milik Sendiri,Semen,Tidak,8,BLT Desa
+9921236611669166,Dimas Saputra,L,32,Cilame,12,5,Pedagang,2200000,Milik Sendiri,Semen,Tidak,2,PKH
+9919260009190755,Dewi Purnama,P,61,Bojongsari,5,5,Pedagang,3800000,Milik Sendiri,Keramik,Tidak,6,Tidak
+9981015251582877,Dewi Hidayat,P,41,Bojongsari,10,1,Buruh Harian,1650000,Milik Sendiri,Semen,Tidak,9,Tidak
+9925874259650005,Hendra Kusuma,L,30,Bojongsoang,8,3,Karyawan Swasta,5950000,Milik Sendiri,Keramik,Tidak,10,Tidak
+9907669574850069,Putra Rahman,L,53,Bojongsari,12,6,Karyawan Swasta,2100000,Sewa,Keramik,Tidak,1,PKH
+9966579268768138,Wahyu Syahputra,L,58,Tegalluar,6,3,Nelayan,2600000,Sewa,Tanah,Tidak,2,BPNT
+9902907175331276,Rangga Hutapea,L,46,Cipagalo,8,5,Tidak Bekerja,900000,Milik Sendiri,Keramik,Tidak,5,Tidak
+9922885905914585,Eka Situmorang,P,46,Tegalluar,5,4,Karyawan Swasta,3250000,Milik Sendiri,Keramik,Tidak,7,Tidak
+9929423031372547,Wahyu Kurniawan,L,45,Citeureup,1,3,Buruh Harian,1250000,Milik Sendiri,Semen,Ya,2,PKH
+9971216310144443,Nanda Purnama,L,52,Buahbatu,7,5,Petani,1650000,Sewa,Keramik,Tidak,2,BPNT
+9954692040140959,Ilham Suryadi,L,68,Cilame,8,6,Ojek Daring,2750000,Milik Sendiri,Keramik,Tidak,6,Tidak
